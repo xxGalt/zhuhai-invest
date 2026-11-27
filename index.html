@@ -98,6 +98,27 @@
 @media(prefers-reduced-motion:reduce){.hero-next,.wechat-qr-link{transition:none}}
 @media print{.hero-ambient{display:none}.hero-rework{height:auto;min-height:420px}.hero-display{font-size:70px}.final-rework{min-height:auto}.final-contact-panel,.final-rework{background:#fff;color:#111}.contact-row a,.contact-row>div{color:#111}.person-overline,.contact-row>span,.person-heading span{color:#444}}
 
+/* Progressive enhancement: the original document remains the mobile/print layout. */
+.page-dots{display:none}
+@media screen and (min-width:1024px) and (hover:hover) and (pointer:fine){
+  html.fullpage,html.fullpage body{height:100%;overflow:hidden;scroll-behavior:auto;scroll-padding:0}
+  .fullpage main{height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none;scroll-behavior:auto;overscroll-behavior:none;outline-offset:-3px}
+  .fullpage main::-webkit-scrollbar{display:none}
+  .fullpage main.is-moving{scroll-snap-type:none}
+  .fullpage main>section{height:100vh;height:100dvh;min-height:0;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scroll-snap-align:start;scroll-snap-stop:always;scrollbar-width:thin;scrollbar-color:#536477 transparent;scroll-padding-block:24px}
+  .fullpage main>.hero{display:block}
+  .fullpage .hero-stage{min-height:100%;gap:32px}
+  .fullpage main>.chapter,.fullpage main>.final{padding-top:clamp(100px,12vh,130px);padding-bottom:48px}
+  .fullpage .page-dots{display:flex;position:fixed;z-index:45;right:12px;top:50%;transform:translateY(-50%);flex-direction:column;padding:8px 2px;border:1px solid rgba(255,255,255,.12);border-radius:24px;background:rgba(7,8,11,.6);backdrop-filter:blur(12px)}
+  .page-dots button{display:grid;place-items:center;width:28px;height:30px;padding:0;border:0;background:none;color:#fff;border-radius:50%;position:relative}
+  .page-dots button::before{content:"";width:4px;height:4px;border-radius:50%;background:#8795a8;transition:transform .2s,background .2s}
+  .page-dots button[aria-current=true]::before{background:white;transform:scale(1.8)}
+  .page-dots button span{position:absolute;right:38px;white-space:nowrap;padding:6px 10px;background:#111822;border:1px solid #465569;border-radius:6px;font-size:12px;opacity:0;pointer-events:none}
+  .page-dots button:hover span,.page-dots button:focus-visible span{opacity:1}
+  .fullpage:has(.menu-cover.open) .page-dots{visibility:hidden}
+}
+@media print{.page-dots{display:none!important}}
+
 </style>
 </head>
 <body>
@@ -345,8 +366,129 @@ $("briefResult").textContent=brief;$("briefResult").classList.add("visible");$("
 $("copyBrief").addEventListener("click",function(){copy(brief)});
 $("sharePage").addEventListener("click",function(){copy(location.href.split("#")[0])});
 $("printPage").addEventListener("click",function(){window.print()});
-$("backTop").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
+$("backTop").addEventListener("click",function(){window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"instant":"smooth"})});
 })();
+</script>
+<script>
+/* Desktop pagination; no dependency and no changes to source content. */
+(function(){
+  'use strict';
+  var root=document.documentElement, main=document.querySelector('main');
+  var sections=Array.from(main.children).filter(function(el){return el.tagName==='SECTION'});
+  var desktop=matchMedia('screen and (min-width:1024px) and (hover:hover) and (pointer:fine)');
+  var reduced=matchMedia('(prefers-reduced-motion:reduce)');
+  var labels=['首页','区域价值','产业图谱','产业空间','资本与政策','人才与生活','项目对接','招商联络'];
+  var nav=document.createElement('nav');
+  nav.className='page-dots';nav.setAttribute('aria-label','页面分页');
+  sections.forEach(function(section,i){
+    var button=document.createElement('button');button.type='button';
+    button.setAttribute('aria-label','第 '+(i+1)+' 屏：'+labels[i]);
+    button.setAttribute('aria-controls',section.id);
+    var label=document.createElement('span');label.textContent=labels[i];button.append(label);
+    button.addEventListener('click',function(){go(i,true)});nav.append(button);
+  });
+  document.body.append(nav);
+  var enabled=false, active=0, moving=false, frame=0, lastWheel=0, consumed=false, total=0, direction=0;
+  var buttons=Array.from(nav.children), savedTabindex=main.getAttribute('tabindex');
+  function menuOpen(){return document.getElementById('menu').classList.contains('open')}
+  function topOf(i){return sections[i].offsetTop-main.offsetTop}
+  function mark(i){active=i;buttons.forEach(function(b,j){b.setAttribute('aria-current',String(i===j))})}
+  function resetGesture(){lastWheel=0;consumed=false;total=0;direction=0}
+  function cancel(){cancelAnimationFrame(frame);moving=false;main.classList.remove('is-moving')}
+  function go(index,focus,instant){
+    if(!enabled)return;
+    index=Math.max(0,Math.min(sections.length-1,index));cancel();
+    // A direct destination starts at its heading; reverse wheel navigation retains its bottom.
+    if(focus)sections[index].scrollTop=0;
+    var from=main.scrollTop,to=topOf(index),start=performance.now();mark(index);
+    var focused=document.activeElement;
+    if(focus||(focused&&sections.some(function(s,j){return j!==index&&s.contains(focused)})))main.focus({preventScroll:true});
+    if(instant||reduced.matches||Math.abs(from-to)<1){main.scrollTop=to;return}
+    moving=true;main.classList.add('is-moving');
+    function step(now){
+      var p=Math.min(1,(now-start)/560),ease=1-Math.pow(1-p,3);
+      main.scrollTop=from+(to-from)*ease;
+      if(p<1)frame=requestAnimationFrame(step);
+      else{main.scrollTop=to;moving=false;main.classList.remove('is-moving')}
+    }
+    frame=requestAnimationFrame(step);
+  }
+  function canScroll(el,delta){return delta>0?el.scrollTop+el.clientHeight<el.scrollHeight-2:el.scrollTop>2}
+  function scrollable(target,delta){
+    for(var el=target;el&&el!==main;el=el.parentElement){
+      if(el.scrollHeight>el.clientHeight+2&&/(auto|scroll)/.test(getComputedStyle(el).overflowY)&&canScroll(el,delta))return el;
+    }
+    return null;
+  }
+  function control(target){return target.closest('input,textarea,select,button,a,summary,[role=tab],[role=slider],[contenteditable]:not([contenteditable=false])')}
+  document.addEventListener('wheel',function(e){
+    if(!enabled||menuOpen()||e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||!e.deltaY||e.defaultPrevented)return;
+    // Native selection widgets and embedded controls own their wheel interaction.
+    if(e.target.closest('select,input,textarea,[contenteditable]:not([contenteditable=false])'))return;
+    var now=performance.now(),delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?main.clientHeight:1);
+    if(now-lastWheel>240){consumed=false;total=0;direction=0}
+    lastWheel=now;e.preventDefault();
+    if(moving){consumed=true;return}
+    if(consumed)return;
+    var scroller=scrollable(e.target,delta)|| (canScroll(sections[active],delta)?sections[active]:null);
+    if(scroller){
+      scroller.scrollTop+=delta;
+      // Consume the gesture that reaches the edge; require a fresh gesture to leave it.
+      if(!canScroll(scroller,delta))consumed=true;
+      total=0;return;
+    }
+    var sign=Math.sign(delta);if(direction!==sign){total=0;direction=sign}
+    total+=Math.abs(delta);
+    if(total<36)return;
+    consumed=true;go(active+sign,false);
+  },{passive:false});
+  document.addEventListener('keydown',function(e){
+    if(!enabled||menuOpen()||e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||control(e.target))return;
+    var delta=e.key==='ArrowDown'||e.key==='PageDown'?1:e.key==='ArrowUp'||e.key==='PageUp'?-1:0;
+    if(!delta)return;
+    e.preventDefault();if(moving||e.repeat)return;
+    var scroller=scrollable(e.target,delta)||(canScroll(sections[active],delta)?sections[active]:null);
+    if(scroller){scroller.scrollTop+=delta*(e.key.indexOf('Page')===0?scroller.clientHeight*.85:80);return}
+    go(active+delta,false);
+  });
+  document.addEventListener('click',function(e){
+    if(!enabled||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    var link=e.target.closest('a[href^="#"]');if(!link)return;
+    var target=document.getElementById(link.getAttribute('href').slice(1));
+    var index=sections.indexOf(target);if(index<0)return;
+    e.preventDefault();history.pushState(null,'','#'+target.id);resetGesture();go(index,true);
+  });
+  document.getElementById('backTop').addEventListener('click',function(){
+    if(enabled){resetGesture();go(0,true);history.replaceState(null,'',location.pathname+location.search)}
+  });
+  function fromHash(){var i=location.hash?sections.findIndex(function(s){return '#'+s.id===location.hash}):0;if(enabled&&i>=0)go(i,true)}
+  window.addEventListener('hashchange',fromHash);window.addEventListener('popstate',fromHash);
+  main.addEventListener('focusin',function(e){
+    if(!enabled)return;var i=sections.findIndex(function(s){return s.contains(e.target)});
+    if(i>=0&&i!==active)go(i,false,true);
+  });
+  main.addEventListener('scroll',function(){
+    if(!enabled||moving)return;
+    var nearest=sections.reduce(function(best,s,i){return Math.abs(topOf(i)-main.scrollTop)<Math.abs(topOf(best)-main.scrollTop)?i:best},0);
+    mark(nearest);
+  },{passive:true});
+  function configure(){
+    var next=desktop.matches;if(enabled===next)return;
+    var index=enabled?active:sections.reduce(function(best,s,i){return Math.abs(s.getBoundingClientRect().top)<Math.abs(sections[best].getBoundingClientRect().top)?i:best},0);
+    cancel();enabled=next;root.classList.toggle('fullpage',enabled);nav.hidden=!enabled;resetGesture();
+    if(enabled){main.tabIndex=-1;window.scrollTo(0,0);var hash=sections.findIndex(function(s){return '#'+s.id===location.hash});go(hash>=0?hash:index,false,true)}
+    else{
+      if(savedTabindex===null)main.removeAttribute('tabindex');else main.setAttribute('tabindex',savedTabindex);
+      main.scrollTop=0;sections.forEach(function(s){s.scrollTop=0});
+      window.scrollTo({top:sections[index].offsetTop,behavior:'instant'});
+    }
+  }
+  desktop.addEventListener('change',configure);
+  reduced.addEventListener('change',function(){if(enabled)go(active,false,true)});
+  window.addEventListener('resize',function(){if(enabled)go(active,false,true)});
+  configure();
+})();
+
 </script>
 </body>
 </html>
