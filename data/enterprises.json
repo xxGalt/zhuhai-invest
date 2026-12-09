@@ -1,0 +1,589 @@
+[
+  {
+    "id": "allwinner",
+    "shortName": "全志科技",
+    "fullName": "珠海全志科技股份有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.allwinnertech.com",
+    "logo": "assets/logos/allwinner.png",
+    "colorLogo": null,
+    "darkLogo": "assets/logos/allwinner.png",
+    "sources": [
+      "https://www.allwinnertech.com/uploads/banner_source/2026092117131206.png"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "actions",
+    "shortName": "炬芯科技",
+    "fullName": "炬芯科技股份有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.actionstech.com",
+    "logo": "assets/logos/actions.png",
+    "colorLogo": "assets/logos/actions-color.png",
+    "darkLogo": "assets/logos/actions.png",
+    "sources": [
+      "https://www.actionstech.com/res/202401/16/ffa8008b8f90a1ad.png",
+      "https://www.actionstech.com/res/202112/21/2540921d36889d1a.png"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "injoinic",
+    "shortName": "英集芯",
+    "fullName": "深圳英集芯科技股份有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.injoinic.com",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-04",
+    "shortName": "龙图光罩",
+    "fullName": "珠海市龙图光罩科技有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://permit.mee.gov.cn/register/library/registerShow.vm?enterid=06968e27-756d-4020-acaa-85b8e84d4993"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "sitech",
+    "shortName": "至纯科技",
+    "fullName": "上海至纯洁净系统科技股份有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.pncs.cn",
+    "logo": "assets/logos/sitech.svg",
+    "colorLogo": "assets/logos/sitech-color.svg",
+    "darkLogo": "assets/logos/sitech.svg",
+    "sources": [
+      "https://www.pncs.cn/skin/images/logo.svg",
+      "https://www.pncs.cn/skin/images/logoon.svg"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "innoscience",
+    "shortName": "英诺赛科",
+    "fullName": "英诺赛科（苏州）科技股份有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.innoscience.com",
+    "logo": "assets/logos/innoscience.svg",
+    "colorLogo": null,
+    "darkLogo": "assets/logos/innoscience.svg",
+    "sources": [
+      "https://www.innoscience.com/img/common/logo.svg"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-07",
+    "shortName": "华芯微电子",
+    "fullName": "珠海华芯微电子有限公司",
+    "sectors": [
+      "ic",
+      "optics"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://www.hxfoundry.com/about/"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "maxwell",
+    "shortName": "迈为科技",
+    "fullName": "迈为技术（珠海）有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.maxwell-gp.com",
+    "logo": "assets/logos/maxwell.png",
+    "colorLogo": "assets/logos/maxwell-color.png",
+    "darkLogo": "assets/logos/maxwell.png",
+    "sources": [
+      "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo.png",
+      "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo_hid.png"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "afrlaser",
+    "shortName": "光库科技",
+    "fullName": "珠海光库科技股份有限公司",
+    "sectors": [
+      "optics"
+    ],
+    "website": "https://www.afrlaser.com",
+    "logo": "assets/logos/afrlaser.png",
+    "colorLogo": "assets/logos/afrlaser-color.png",
+    "darkLogo": "assets/logos/afrlaser.png",
+    "sources": [
+      "https://www.afrlaser.com/uploads/upload/20260224/20260224/d477eceab4eec387bf83b99d92657636.png",
+      "https://www.afrlaser.com/uploads/upload/20260224/20260224/d198712531b7ee2bc50d6748aaf6aa6f.png"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-10",
+    "shortName": "三石园科技",
+    "fullName": "广东三石园科技有限公司",
+    "sectors": [
+      "optics"
+    ],
+    "website": "https://www.triple-stone.cn/",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://jy.tfswufe.edu.cn/home/index/employDetail/mcit/MDAwMDAwMDAwMJG6n3_Ed6imi4qQsMOentyKuLayyWHRoslkzdGLeKKvjqaBh8WefduOpIyww6Bs1ZC6mdOzhtGnsnOeow.html"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-11",
+    "shortName": "鼎泰芯源",
+    "fullName": "珠海鼎泰芯源晶体有限公司",
+    "sectors": [
+      "optics"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-22/ec05f62c-081f-4038-a228-735eb1e4f0d9.PDF#page=5"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-12",
+    "shortName": "普米斯",
+    "fullName": "普米斯生物技术（珠海）有限公司",
+    "sectors": [
+      "med"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://job.bitzh.edu.cn/index.php/web/Index/news-detail?id=1415"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "eswinmed",
+    "shortName": "亿胜",
+    "fullName": "珠海亿胜生物制药有限公司",
+    "sectors": [
+      "med"
+    ],
+    "website": "https://www.essex.com.cn",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "jafron",
+    "shortName": "健帆",
+    "fullName": "健帆生物科技集团股份有限公司",
+    "sectors": [
+      "med"
+    ],
+    "website": "https://www.jafron.com",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-15",
+    "shortName": "宝莱特",
+    "fullName": "广东宝莱特医用科技股份有限公司",
+    "sectors": [
+      "med"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "pusheng",
+    "shortName": "普生",
+    "fullName": "珠海普生医疗科技股份有限公司",
+    "sectors": [
+      "med"
+    ],
+    "website": "https://www.pusenmedical.com",
+    "logo": "assets/logos/pusheng.png",
+    "colorLogo": "assets/logos/pusheng-color.png",
+    "darkLogo": "assets/logos/pusheng.png",
+    "sources": [
+      "https://www.pusenmedical.com/images/logo_on.png",
+      "https://www.pusenmedical.com/images/logo.png"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-17",
+    "shortName": "金山云",
+    "fullName": null,
+    "sectors": [
+      "sw"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "unigroup",
+    "shortName": "新紫光集团",
+    "fullName": "新紫光集团有限公司",
+    "sectors": [
+      "sw"
+    ],
+    "website": "https://www.unigroup.com.cn",
+    "logo": "assets/logos/unigroup.png",
+    "colorLogo": "assets/logos/unigroup.png",
+    "darkLogo": null,
+    "sources": [
+      "https://www.unigroup.com.cn/assets/images/logo.png"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "ygsoft",
+    "shortName": "远光软件",
+    "fullName": "远光软件股份有限公司",
+    "sectors": [
+      "sw"
+    ],
+    "website": "https://www.ygsoft.com",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "sct",
+    "shortName": "汇金科技",
+    "fullName": "珠海汇金科技股份有限公司",
+    "sectors": [
+      "sw"
+    ],
+    "website": "https://www.sgsg.cc",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-21",
+    "shortName": "海通安恒",
+    "fullName": "海通安恒科技股份有限公司",
+    "sectors": [
+      "sw"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://www.zhuhai.gov.cn/xw/gsgg/content/post_3936009.html"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "cyg",
+    "shortName": "长园科技",
+    "fullName": "长园科技集团股份有限公司",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.cyg.com",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "ut",
+    "shortName": "优特科技",
+    "fullName": "珠海优特电力科技股份有限公司",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.ut.com.cn",
+    "logo": "assets/logos/ut.svg",
+    "colorLogo": null,
+    "darkLogo": "assets/logos/ut.svg",
+    "sources": [
+      "https://www.ut.com.cn/public/static/modules/cms/images/x-f-logo.svg"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "abb",
+    "shortName": "ABB",
+    "fullName": "ABB Ltd",
+    "sectors": [
+      "ai"
+    ],
+    "website": "https://www.abb.com/global/en",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "yunzhou",
+    "shortName": "云洲智能",
+    "fullName": "珠海云洲智能科技股份有限公司",
+    "sectors": [
+      "ai"
+    ],
+    "website": "https://www.yunzhou-tech.com",
+    "logo": "assets/logos/yunzhou.png",
+    "colorLogo": "assets/logos/yunzhou.png",
+    "darkLogo": null,
+    "sources": [
+      "https://www.yunzhou-tech.com/uploads/image/20220303/20220303093959_2123.png"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-26",
+    "shortName": "速必得",
+    "fullName": null,
+    "sectors": [
+      "ai"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "raysharp",
+    "shortName": "安联锐视",
+    "fullName": "珠海安联锐视科技股份有限公司",
+    "sectors": [
+      "ai"
+    ],
+    "website": "https://www.raysharp.cn",
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-28",
+    "shortName": "欧比特",
+    "fullName": null,
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-29",
+    "shortName": "亿智",
+    "fullName": "珠海亿智电子科技有限公司",
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://www.zhaopin.com/companydetail/CZ514498430.htm"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-30",
+    "shortName": "赛德雷特",
+    "fullName": "赛德雷特（珠海）航天科技有限公司",
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://www.cititic.com/qiye/co/31168-sai-de-lei-te-zhu-hai-hang-tian-ke-ji-you-xian-gong-si.htm"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-31",
+    "shortName": "骏驰智联",
+    "fullName": "珠海骏驰智联科技有限公司",
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://pccz.court.gov.cn/filedownloads/pcajxxw/202511/b4604d07791145eabde531c9a3f3f98d/6e0977e0b3874c838e402799059e19e1/6e0977e0b3874c838e402799059e19e1.pdf?fn=%EF%BC%882025%EF%BC%89%E7%B2%A404%E7%A0%B458%E5%8F%B725%E7%A0%B458%E5%8F%B7+%E9%AA%8F%E9%A9%B0+%E7%94%B3%E6%8A%A5%E5%80%BA%E6%9D%83%E5%85%AC%E5%91%8A.pdf#page=1"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-32",
+    "shortName": "谷天",
+    "fullName": "广东谷天科技创新有限公司",
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://m.zhipin.com/companys/93debddcdcd6d2231H1y2dS4F1E~.html"
+    ],
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "ziyan",
+    "shortName": "紫燕",
+    "fullName": "珠海紫燕无人飞行器有限公司",
+    "sectors": [
+      "air"
+    ],
+    "website": "https://www.ziyanuas.cn",
+    "logo": "assets/logos/ziyan.svg",
+    "colorLogo": null,
+    "darkLogo": "assets/logos/ziyan.svg",
+    "sources": [
+      "https://www.ziyanuas.cn/static/modules/cms/images/logo.svg"
+    ],
+    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-34",
+    "shortName": "旋玑科技",
+    "fullName": null,
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "lastChecked": "2026-12-06"
+  },
+  {
+    "id": "enterprise-35",
+    "shortName": "飞拍科技",
+    "fullName": "珠海市飞拍科技有限公司",
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "sources": [],
+    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "identitySources": [
+      "https://m.zhipin.com/companys/c0472def3a912dc51H1y2tq9EVs~.html"
+    ],
+    "lastChecked": "2026-12-06"
+  }
+]

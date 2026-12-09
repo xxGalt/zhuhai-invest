@@ -100,7 +100,7 @@ function configure(){
 }
 function canScroll(el,dir){return dir>0?el.scrollTop+el.clientHeight<el.scrollHeight-2:el.scrollTop>2}
 document.addEventListener('wheel',e=>{
-  if(!desktopOn||dialog.open||e.defaultPrevented||e.ctrlKey||e.target.closest('select,input,textarea,[contenteditable=true]')||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+  if(!desktopOn||dialog.open||document.documentElement.classList.contains("policy-open")||e.defaultPrevented||e.ctrlKey||e.target.closest('select,input,textarea,[contenteditable=true]')||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
   e.preventDefault();
   const now=performance.now(), d=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?main.clientHeight:1);
   if(now-lastWheel>230){consumed=false;accumulated=0;direction=0}
@@ -115,7 +115,7 @@ document.addEventListener('wheel',e=>{
 },{passive:false});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&dialog.open){closeSheet();return}
-  if(!desktopOn||dialog.open||e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
+  if(!desktopOn||dialog.open||document.documentElement.classList.contains("policy-open")||e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
   if(e.target.closest('button,input,select,textarea,summary,[contenteditable=true],a'))return;
   const steps={ArrowDown:1,ArrowRight:1,PageDown:1,ArrowUp:-1,ArrowLeft:-1,PageUp:-1};
   if(!(e.key in steps)&&e.key!=='Home'&&e.key!=='End')return;

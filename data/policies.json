@@ -1,0 +1,1643 @@
+[
+  {
+    "id": "ic",
+    "title": "珠海市促进集成电路产业发展的若干政策措施（修订版）",
+    "documentNumber": "珠府办〔2025〕8号",
+    "level": "city",
+    "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/zfgfxwj/content/post_3840921.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2025-12-01",
+    "effectiveTo": "2026-12-31",
+    "status": "verified",
+    "eligibility": [
+      "在珠海登记的集成电路产业链主营企业或相关专业服务平台。光电项目须单独满足集成电路业务条件。",
+      "Zhuhai-registered IC businesses or specialist platforms. Photonics projects qualify only through eligible IC activities."
+    ],
+    "measures": [
+      {
+        "id": "eda",
+        "sectors": [
+          "ic"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "ic": [
+            0
+          ]
+        },
+        "title": [
+          "EDA研发产业化",
+          "EDA commercialisation"
+        ],
+        "capWan": 1000,
+        "ratePercent": 30,
+        "basis": [
+          "自主开展EDA软件研发且实现产业化。按实际EDA研发费用核算，单企年度上限。",
+          "Commercialised EDA development. Annual company ceiling on eligible R&D costs."
+        ]
+      },
+      {
+        "id": "mask14",
+        "sectors": [
+          "ic",
+          "optics"
+        ],
+        "stage": 1,
+        "topic": "rd",
+        "nodes": {
+          "ic": [
+            1,
+            2
+          ],
+          "optics": [
+            1
+          ]
+        },
+        "title": [
+          "先进工艺首轮流片",
+          "Advanced-node tape-out"
+        ],
+        "capWan": 800,
+        "ratePercent": 50,
+        "basis": [
+          "完成量产前工程产品全掩膜首轮流片，按首轮费用核算，单企年度上限。采用14nm及以下工艺。",
+          "First full-mask engineering run before mass production. Annual company ceiling on tape-out costs. Process node of 14 nm or below."
+        ]
+      },
+      {
+        "id": "mask",
+        "sectors": [
+          "ic",
+          "optics"
+        ],
+        "stage": 1,
+        "topic": "rd",
+        "nodes": {
+          "ic": [
+            1,
+            2
+          ],
+          "optics": [
+            1
+          ]
+        },
+        "title": [
+          "全掩膜首轮流片",
+          "First full-mask tape-out"
+        ],
+        "capWan": 500,
+        "ratePercent": 50,
+        "basis": [
+          "完成量产前工程产品全掩膜首轮流片，按首轮费用核算，单企年度上限。一般工艺档位。",
+          "First full-mask engineering run before mass production. Annual company ceiling on tape-out costs. Standard process tier."
+        ]
+      },
+      {
+        "id": "mpw",
+        "sectors": [
+          "ic",
+          "optics"
+        ],
+        "stage": 1,
+        "topic": "rd",
+        "nodes": {
+          "ic": [
+            1,
+            2
+          ],
+          "optics": [
+            1
+          ]
+        },
+        "title": [
+          "多项目晶圆流片",
+          "Multi-project wafer"
+        ],
+        "capWan": 300,
+        "ratePercent": 70,
+        "basis": [
+          "按企业实际多项目晶圆流片费用核算，单企年度上限。",
+          "Annual company ceiling on eligible multi-project wafer costs."
+        ]
+      }
+    ],
+    "sectors": [
+      "ic",
+      "optics"
+    ]
+  },
+  {
+    "id": "sic",
+    "title": "珠海高新区促进半导体与集成电路产业高质量发展措施十条",
+    "documentNumber": "珠高科〔2025〕212号",
+    "level": "zone",
+    "source": "https://www.zhuhai-hitech.gov.cn/zwgk/zcwjjjd/qtzfwj/content/post_3806396.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": null,
+    "effectiveTo": "2028-12-31",
+    "status": "verified",
+    "eligibility": [
+      "主园区注册、纳税和纳统的半导体与集成电路主营企业，或经认定的相关机构。",
+      "Core-zone registration, tax and statistical ties, with eligible semiconductor activities or specific recognition."
+    ],
+    "measures": [
+      {
+        "id": "risc",
+        "sectors": [
+          "ic"
+        ],
+        "stage": 3,
+        "topic": "market",
+        "nodes": {
+          "ic": [
+            4
+          ]
+        },
+        "title": [
+          "RISC-V产品销售",
+          "RISC-V product sales"
+        ],
+        "capWan": 500,
+        "ratePercent": 5,
+        "basis": [
+          "单款RISC-V芯片或CPU IP核年销售达200万元，按该款销售额计。每款每年最多200万元，单企每年最多500万元。",
+          "Annual sales of one RISC-V chip or CPU IP core reach RMB 2m. Per-product ceiling RMB 2m and company ceiling RMB 5m per year."
+        ]
+      },
+      {
+        "id": "package",
+        "sectors": [
+          "ic",
+          "optics"
+        ],
+        "stage": 2,
+        "topic": "equipment",
+        "nodes": {
+          "ic": [
+            3
+          ],
+          "optics": [
+            1
+          ]
+        },
+        "title": [
+          "区内封装",
+          "Local packaging"
+        ],
+        "capWan": 100,
+        "ratePercent": 5,
+        "basis": [
+          "芯片设计企业委托高新区封装企业进行芯片、模组封装，按封装费核算，单企年度上限。",
+          "Annual company ceiling on packaging fees paid by chip designers to zone packaging firms."
+        ]
+      },
+      {
+        "id": "clean",
+        "sectors": [
+          "ic",
+          "optics"
+        ],
+        "stage": 4,
+        "topic": "space",
+        "nodes": {
+          "ic": [
+            2
+          ],
+          "optics": [
+            0,
+            1
+          ]
+        },
+        "title": [
+          "洁净车间装修",
+          "Cleanroom fit-out"
+        ],
+        "capWan": 200,
+        "ratePercent": null,
+        "basis": [
+          "区内符合标准的D、C、B、A及以上等级车间分别按200、400、800、1500元/平方米一次性核算，单企最高200万元。",
+          "One-off fit-out rates for grades D, C, B and A or better are RMB 200, 400, 800 and 1,500 per m², capped per company."
+        ]
+      },
+      {
+        "id": "icplant",
+        "sectors": [
+          "ic",
+          "optics"
+        ],
+        "stage": 4,
+        "topic": "space",
+        "nodes": {
+          "ic": [
+            2
+          ],
+          "optics": [
+            0,
+            1
+          ]
+        },
+        "title": [
+          "购置生产办公厂房",
+          "Premises purchase"
+        ],
+        "capWan": 200,
+        "ratePercent": 20,
+        "basis": [
+          "规上企业在高新区购置厂房并完成产权登记，以购买价和评估价中较低者核算，单企累计上限。",
+          "Above-designated-size firms buying zone premises with registered title. Lower of purchase price and appraisal, cumulative per company."
+        ]
+      }
+    ],
+    "startBasis": "自印发之日起施行",
+    "sectors": [
+      "ic",
+      "optics"
+    ]
+  },
+  {
+    "id": "med",
+    "title": "珠海高新区促进生物医药大健康产业高质量发展措施十条",
+    "documentNumber": "珠高科〔2025〕202号",
+    "level": "zone",
+    "source": "https://www.zhuhai-hitech.gov.cn/zwgk/zcwjjjd/qtzfwj/content/mpost_3806412.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": null,
+    "effectiveTo": "2028-12-31",
+    "status": "verified",
+    "eligibility": [
+      "唐家湾主园区注册、纳税并纳统的生物医药大健康企业，或经主管部门认定的主体。",
+      "Eligible health businesses registered, taxed and counted in the Tangjiawan core zone, or specifically recognised entities."
+    ],
+    "measures": [
+      {
+        "id": "trial",
+        "sectors": [
+          "med"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "med": [
+            1
+          ]
+        },
+        "title": [
+          "三类器械临床试验",
+          "Class III device trials"
+        ],
+        "capWan": 50,
+        "ratePercent": null,
+        "basis": [
+          "上年度取得临床试验凭证且已进入临床试验，单个产品一次性50万元，单企年度最多200万元。",
+          "Trial documentation and trial entry in the previous year. RMB 500,000 once per product, up to RMB 2m per company per year."
+        ]
+      },
+      {
+        "id": "medplant",
+        "sectors": [
+          "med"
+        ],
+        "stage": 4,
+        "topic": "space",
+        "nodes": {
+          "med": [
+            3
+          ]
+        },
+        "title": [
+          "企业购置厂房",
+          "Company premises"
+        ],
+        "capWan": 1000,
+        "ratePercent": 20,
+        "basis": [
+          "规上企业在区内购置生产办公厂房，完成产权登记，以购买价和评估价较低者核算，单企累计上限。",
+          "Above-designated-size buyers with registered title in the zone. Lower of appraisal and purchase price, cumulative per company."
+        ]
+      },
+      {
+        "id": "park",
+        "sectors": [
+          "med"
+        ],
+        "stage": 2,
+        "topic": "space",
+        "nodes": {
+          "med": [
+            3
+          ]
+        },
+        "title": [
+          "特色园区运营",
+          "Specialist park operation"
+        ],
+        "capWan": 1000,
+        "ratePercent": null,
+        "basis": [
+          "仅面向园区运营方，年度评选择优核定运营经费。入园企业须匹配各自的支持条款。",
+          "Competitive annual operating award for park operators. Tenants apply under separate provisions."
+        ]
+      },
+      {
+        "id": "globaltrial",
+        "sectors": [
+          "med"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "med": [
+            1,
+            4
+          ]
+        },
+        "title": [
+          "境外临床试验",
+          "Overseas trials"
+        ],
+        "capWan": 50,
+        "ratePercent": 10,
+        "basis": [
+          "企业在国外申请产品临床试验，按实际境外临床费用计算。",
+          "Eligible overseas product trial applications, based on actual overseas clinical expenditure."
+        ]
+      },
+      {
+        "id": "foreigncert",
+        "sectors": [
+          "med"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "med": [
+            2,
+            4
+          ]
+        },
+        "title": [
+          "境外注册检验",
+          "Overseas registration"
+        ],
+        "capWan": 3,
+        "ratePercent": 50,
+        "basis": [
+          "产品新取得境外监管认证并在区内产业化，按注册检验费计，单张证书上限。",
+          "New overseas regulatory registration with local industrialisation. Per-certificate ceiling on registration testing costs."
+        ]
+      },
+      {
+        "id": "quality",
+        "sectors": [
+          "med"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "med": [
+            2,
+            4
+          ]
+        },
+        "title": [
+          "质量体系认证",
+          "Quality certification"
+        ],
+        "capWan": 2,
+        "ratePercent": null,
+        "basis": [
+          "首次取得MDSAP、ISO 9001或ISO 13485，每项一次性补贴。",
+          "One-off award for each first MDSAP, ISO 9001 or ISO 13485 certification."
+        ]
+      },
+      {
+        "id": "nutrition",
+        "sectors": [
+          "med"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "med": [
+            0,
+            2
+          ]
+        },
+        "title": [
+          "特医食品注册",
+          "Medical nutrition registration"
+        ],
+        "capWan": 60,
+        "ratePercent": null,
+        "basis": [
+          "首次自主研发并取得特医食品注册证，每个批件最高60万元，单企年度上限120万元。",
+          "First independently developed food for special medical purposes with a registration certificate. RMB 600,000 per approval, RMB 1.2m per firm annually."
+        ]
+      },
+      {
+        "id": "sales",
+        "sectors": [
+          "med"
+        ],
+        "stage": 3,
+        "topic": "market",
+        "nodes": {
+          "med": [
+            5
+          ]
+        },
+        "title": [
+          "产品市场推广",
+          "Product market development"
+        ],
+        "capWan": 200,
+        "ratePercent": null,
+        "basis": [
+          "自主首研产品注册次年起，药品五年内、器械及大健康产品三年内，单品种年度销售达到1000万元。最多三个奖励年度依次按5%、4%、3%计算，单品种累计封顶。",
+          "From the year after first registration: five-year window for drugs, three for devices and health products. Annual sales of RMB 10m per product. Up to three rewarded years at 5%, 4% and 3%, subject to a cumulative product cap."
+        ]
+      }
+    ],
+    "startBasis": "自印发之日起施行",
+    "sectors": [
+      "med"
+    ]
+  },
+  {
+    "id": "citysw",
+    "title": "珠海市促进信息服务业高质量发展的若干政策措施",
+    "documentNumber": "珠府办〔2026〕3号",
+    "level": "city",
+    "source": "https://www.zhuhai.gov.cn/zw/wgk/jcgk/jchgk/content/post_3917219.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2026-05-21",
+    "effectiveTo": "2028-12-31",
+    "status": "verified",
+    "eligibility": [
+      "符合相应专题条件的信息服务业主体，按年度指南申报。",
+      "Information-services applicants meeting the topic requirements and annual call."
+    ],
+    "measures": [
+      {
+        "id": "swrd",
+        "sectors": [
+          "sw"
+        ],
+        "stage": 2,
+        "topic": "rd",
+        "nodes": {
+          "sw": [
+            0,
+            1
+          ]
+        },
+        "title": [
+          "原创软件产业化",
+          "Original software"
+        ],
+        "capWan": 200,
+        "ratePercent": 30,
+        "basis": [
+          "基础、工业、安全或平台软件原创攻关并实现产业化，经评审按项目软硬件购置费用核算。",
+          "Reviewed commercialisation of original foundational, industrial, security or platform software. Based on project hardware and software purchases."
+        ]
+      },
+      {
+        "id": "swplatform",
+        "sectors": [
+          "sw"
+        ],
+        "stage": 2,
+        "topic": "equipment",
+        "nodes": {
+          "sw": [
+            4
+          ]
+        },
+        "title": [
+          "公共技术平台",
+          "Technical platform"
+        ],
+        "capWan": 100,
+        "ratePercent": 30,
+        "basis": [
+          "符合条件的信息服务业公共技术服务平台，经评审按软硬件购置费用核算。",
+          "Reviewed public technical service platforms in information services. Based on hardware and software purchases."
+        ]
+      },
+      {
+        "id": "swcert",
+        "sectors": [
+          "sw"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "sw": [
+            1,
+            3
+          ]
+        },
+        "title": [
+          "软件成熟度认证",
+          "Software maturity assessment"
+        ],
+        "capWan": 10,
+        "ratePercent": null,
+        "basis": [
+          "新通过CMMI或CSMM三级及以上，按单个认证一次性核定。",
+          "One-off award for each new CMMI or CSMM certification at level 3 or above."
+        ]
+      }
+    ],
+    "sectors": [
+      "sw"
+    ]
+  },
+  {
+    "id": "ai",
+    "title": "珠海市推动人工智能与机器人产业高质量发展若干措施（修订版）",
+    "documentNumber": "珠工信〔2026〕52号",
+    "level": "city",
+    "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/bmgfxwj/content/post_3890706.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2026-03-27",
+    "effectiveTo": "2027-12-31",
+    "status": "verified",
+    "eligibility": [
+      "在珠海实际经营、能独立承担民事责任并符合信用管理要求的企业或机构。",
+      "Entities operating in Zhuhai with independent civil liability and eligible credit standing."
+    ],
+    "measures": [
+      {
+        "id": "robot",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "ai": [
+            2,
+            3
+          ]
+        },
+        "title": [
+          "机器人关键技术攻关",
+          "Robotics R&D"
+        ],
+        "capWan": 3000,
+        "ratePercent": 50,
+        "basis": [
+          "承担揭榜挂帅攻关任务，按项目设备及软件投入计。",
+          "Competitive challenge projects. Eligible project equipment and software investment."
+        ]
+      },
+      {
+        "id": "innovation",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 2,
+        "topic": "equipment",
+        "nodes": {
+          "ai": [
+            0,
+            2,
+            3
+          ]
+        },
+        "title": [
+          "创新载体建设",
+          "Innovation facilities"
+        ],
+        "capWan": 1000,
+        "ratePercent": 30,
+        "basis": [
+          "符合方向的训练场或创新中心，按设备和软件投入核算，累计上限。",
+          "Eligible training facilities or innovation centres, based on equipment and software, cumulative cap."
+        ]
+      },
+      {
+        "id": "compute",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "ai": [
+            0
+          ]
+        },
+        "title": [
+          "企业算力券",
+          "Compute vouchers"
+        ],
+        "capWan": 200,
+        "ratePercent": 50,
+        "basis": [
+          "企业购买符合条件的算力服务，按实际支出计，普通企业年度上限。专项总盘子最高5亿元；2026年第六批单企可申领上限50万元。",
+          "Eligible compute purchases, ordinary annual company cap. Programme envelope RMB 500m; round six of 2026 capped claims at RMB 500,000 per firm."
+        ]
+      },
+      {
+        "id": "priority",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "ai": [
+            0
+          ]
+        },
+        "title": [
+          "重点企业算力券",
+          "Priority compute vouchers"
+        ],
+        "capWan": 1000,
+        "ratePercent": 50,
+        "basis": [
+          "新获评国家级单项冠军、专精特新“小巨人”或承担国家级重点项目的企业，按实际算力支出核算。与普通档共享政策资金，按年度核定。",
+          "Higher annual tier for newly recognised national champions, Little Giants or national key-project contractors, based on actual compute purchases."
+        ]
+      },
+      {
+        "id": "model",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "ai": [
+            1
+          ]
+        },
+        "title": [
+          "企业模型券",
+          "Model vouchers"
+        ],
+        "capWan": 100,
+        "ratePercent": 30,
+        "basis": [
+          "按购买符合条件的大模型服务实际支出计，单企年度累计上限。全市政策总规模最高1亿元。",
+          "Eligible model-service expenditure, capped per company per year. Programme envelope RMB 100m."
+        ]
+      },
+      {
+        "id": "modelreg",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "ai": [
+            1
+          ]
+        },
+        "title": [
+          "大模型备案",
+          "Model registration"
+        ],
+        "capWan": 25,
+        "ratePercent": null,
+        "basis": [
+          "新通过国家网信办生成式人工智能服务备案，单个模型最高25万元，单企累计50万元。",
+          "New national generative-AI service filing: per model, up to RMB 500,000 cumulatively per company."
+        ]
+      },
+      {
+        "id": "algreg",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "ai": [
+            1
+          ]
+        },
+        "title": [
+          "深度合成算法备案",
+          "Algorithm registration"
+        ],
+        "capWan": 2,
+        "ratePercent": null,
+        "basis": [
+          "新通过国家网信办境内深度合成服务算法备案，单算法最高2万元，单企累计5万元。",
+          "New national domestic deep-synthesis filing: per algorithm, up to RMB 50,000 cumulatively per firm."
+        ]
+      },
+      {
+        "id": "centren",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 2,
+        "topic": "rd",
+        "nodes": {
+          "ai": [
+            2,
+            3
+          ]
+        },
+        "title": [
+          "国家制造业创新中心",
+          "National manufacturing centre"
+        ],
+        "capWan": 1000,
+        "ratePercent": null,
+        "basis": [
+          "新获评本领域国家级制造业创新中心，按称号核定配套资金。",
+          "Matching funds for a newly recognised national manufacturing innovation centre in this field."
+        ]
+      },
+      {
+        "id": "centrep",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 2,
+        "topic": "rd",
+        "nodes": {
+          "ai": [
+            2,
+            3
+          ]
+        },
+        "title": [
+          "省级制造业创新中心",
+          "Provincial manufacturing centre"
+        ],
+        "capWan": 500,
+        "ratePercent": null,
+        "basis": [
+          "新获评本领域省级制造业创新中心，按称号核定配套资金。",
+          "Matching funds for a newly recognised provincial manufacturing innovation centre in this field."
+        ]
+      },
+      {
+        "id": "terminal",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 3,
+        "topic": "market",
+        "nodes": {
+          "ai": [
+            4
+          ]
+        },
+        "title": [
+          "智能终端标杆产品",
+          "Smart terminal products"
+        ],
+        "capWan": 50,
+        "ratePercent": null,
+        "basis": [
+          "按入选产品核定，单企每年累计最高100万元。",
+          "Per selected benchmark product, up to RMB 1m per company per year."
+        ]
+      },
+      {
+        "id": "smart",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 2,
+        "topic": "equipment",
+        "nodes": {
+          "ai": [
+            4
+          ]
+        },
+        "title": [
+          "数智化标杆项目",
+          "Digital benchmark projects"
+        ],
+        "capWan": 100,
+        "ratePercent": 30,
+        "basis": [
+          "面向数字化转型程度较高的智能车间、智能工厂等项目，按项目投入额核定。",
+          "Advanced smart workshops and factories, assessed on eligible project investment."
+        ]
+      }
+    ],
+    "supportingSources": [
+      "https://www.zhsme.org.cn/newWebchatService/toLatestPolicyDetail?id=8899b636M8e25M4196M921dM5afb7a0e5a6f",
+      "https://www.zhuhai.gov.cn/gxj/gkmlpt/content/3/3949/post_3949683.html"
+    ],
+    "sectors": [
+      "ai"
+    ]
+  },
+  {
+    "id": "tech",
+    "title": "珠海市促进实体经济高质量发展专项资金（技术改造及技术创新扶持用途）管理实施细则（修订版）",
+    "documentNumber": "珠工信〔2026〕108号",
+    "level": "city",
+    "source": "https://www.zhuhai.gov.cn/xw/ztjj/zhshqzczt/content/post_3926502.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2025-01-01",
+    "effectiveTo": "2027-12-31",
+    "status": "verified",
+    "eligibility": [
+      "项目在珠海或主要在珠海实施，主体一般为工业企业。核对信用、投资期间、完工评价和同一投资财政支持情况。",
+      "Mainly Zhuhai-based projects, generally by industrial firms. Check credit, investment dates, completion and prior funding."
+    ],
+    "measures": [
+      {
+        "id": "upgrade",
+        "sectors": [
+          "energy",
+          "optics",
+          "med",
+          "general"
+        ],
+        "stage": 4,
+        "topic": "equipment",
+        "nodes": {
+          "energy": [
+            1,
+            2,
+            4
+          ],
+          "optics": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "med": [
+            3
+          ],
+          "general": [
+            0
+          ]
+        },
+        "title": [
+          "标准技术改造",
+          "Technical upgrading"
+        ],
+        "capWan": 1000,
+        "ratePercent": 15,
+        "basis": [
+          "项目备案或获批，固定资产投资≥500万元、设备投资≥200万元（不含税），备案建设期内完工并通过评价。按新设备不含税购置额计，单企（项目）上限。",
+          "Filed or approved project, fixed investment ≥RMB 5m and equipment ≥RMB 2m ex-tax. Completion and assessment within the filed period. Based on new equipment purchases ex-tax."
+        ]
+      },
+      {
+        "id": "green",
+        "sectors": [
+          "energy",
+          "general"
+        ],
+        "stage": 4,
+        "topic": "equipment",
+        "nodes": {
+          "energy": [
+            0,
+            2,
+            3
+          ],
+          "general": [
+            0
+          ]
+        },
+        "title": [
+          "绿色改造与协同采购",
+          "Green investment"
+        ],
+        "capWan": 800,
+        "ratePercent": 15,
+        "basis": [
+          "民营工业企业利用自有厂房场地建设分布式光伏或新型储能，固投≥100万元。一般按新设备未税价10%、最高500万元；符合产业链合作采购的相应项目上浮5个百分点、最高800万元。",
+          "Private industrial firms using their own site for distributed PV or new storage, fixed investment ≥RMB 1m. Base tier 10% of new equipment ex-tax, up to RMB 5m. Qualifying supply-chain procurement raises this to 15%, up to RMB 8m."
+        ]
+      },
+      {
+        "id": "digital",
+        "sectors": [
+          "energy",
+          "general"
+        ],
+        "stage": 2,
+        "topic": "equipment",
+        "nodes": {
+          "energy": [
+            1,
+            3,
+            4
+          ],
+          "general": [
+            0
+          ]
+        },
+        "title": [
+          "工业数字化改造",
+          "Industrial digitalisation"
+        ],
+        "capWan": 500,
+        "ratePercent": 10,
+        "basis": [
+          "数字化改造项目未税总投资达到300万元，按审定新增数字化投入核算，涵盖符合条件的软件、云服务及工业采集控制设备。",
+          "Digital project investment ≥RMB 3m ex-tax. Assessed incremental spending on eligible software, cloud and industrial data/control equipment."
+        ]
+      },
+      {
+        "id": "centre",
+        "sectors": [
+          "energy",
+          "optics",
+          "med",
+          "general"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "energy": [
+            0,
+            1
+          ],
+          "optics": [
+            0,
+            2
+          ],
+          "med": [
+            0
+          ],
+          "general": [
+            1
+          ]
+        },
+        "title": [
+          "企业技术中心设备",
+          "Technology centre equipment"
+        ],
+        "capWan": 50,
+        "ratePercent": 15,
+        "basis": [
+          "依托已认定市级企业技术中心建设研发试验项目，按计入固定资产的研发设备未税总额计，每项目20万至50万元。",
+          "Recognised municipal enterprise technology centres. Capitalised R&D equipment ex-tax for research and testing projects. RMB 200,000–500,000 per project."
+        ]
+      }
+    ],
+    "sectors": [
+      "energy",
+      "general",
+      "med",
+      "optics"
+    ]
+  },
+  {
+    "id": "air",
+    "title": "珠海市支持低空经济高质量发展的若干措施",
+    "documentNumber": "珠府〔2024〕45号",
+    "level": "city",
+    "source": "https://www.zhuhai.gov.cn/zw/fggw/ztfl/gyjt/content/post_3673601.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2024-06-12",
+    "effectiveTo": "2026-12-31",
+    "status": "verified",
+    "eligibility": [
+      "在珠海生产经营并符合相应条款的民用航空企业或平台。",
+      "Civil aviation businesses or platforms with eligible operations in Zhuhai."
+    ],
+    "measures": [
+      {
+        "id": "airlarge",
+        "sectors": [
+          "air"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "air": [
+            3
+          ]
+        },
+        "title": [
+          "大型载人无人驾驶航空器",
+          "Large passenger UAS"
+        ],
+        "capWan": 500,
+        "ratePercent": null,
+        "basis": [
+          "本地生产经营相应航空器的制造企业，TC或PC申请获中国民航局正式受理，每企同一型号奖励一次。此项对应申请受理阶段。",
+          "Local manufacturer with a CAAC-accepted type or production certificate application. Once per company and model at the application acceptance stage."
+        ]
+      },
+      {
+        "id": "aircargo",
+        "sectors": [
+          "air"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "air": [
+            3
+          ]
+        },
+        "title": [
+          "大型非载人无人驾驶航空器",
+          "Large non-passenger UAS"
+        ],
+        "capWan": 100,
+        "ratePercent": null,
+        "basis": [
+          "本地生产经营相应航空器的制造企业，TC或PC申请获中国民航局正式受理，每企同一型号奖励一次。此项对应申请受理阶段。",
+          "Local manufacturer with a CAAC-accepted type or production certificate application. Once per company and model at the application acceptance stage."
+        ]
+      },
+      {
+        "id": "airmid",
+        "sectors": [
+          "air"
+        ],
+        "stage": 1,
+        "topic": "cert",
+        "nodes": {
+          "air": [
+            3
+          ]
+        },
+        "title": [
+          "中型无人驾驶航空器",
+          "Medium UAS"
+        ],
+        "capWan": 50,
+        "ratePercent": null,
+        "basis": [
+          "本地生产经营相应航空器的制造企业，TC或PC申请获中国民航局正式受理，每企同一型号奖励一次。此项对应申请受理阶段。",
+          "Local manufacturer with a CAAC-accepted type or production certificate application. Once per company and model at the application acceptance stage."
+        ]
+      },
+      {
+        "id": "airissued",
+        "sectors": [
+          "air"
+        ],
+        "stage": 2,
+        "topic": "cert",
+        "nodes": {
+          "air": [
+            3,
+            4
+          ]
+        },
+        "title": [
+          "同时取得TC与PC",
+          "TC and PC issued"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "民航局正式颁发TC和PC后，大型载人、大型非载人、中型无人驾驶航空器分别按1000万、400万、250万元奖励。每企年度不超2000万元；商业运营许可须另行办理。",
+          "After both certificates issue: RMB 10m, 4m or 2.5m by aircraft class, up to RMB 20m per company annually. Commercial operating authorisation is separate."
+        ]
+      },
+      {
+        "id": "flight",
+        "sectors": [
+          "air"
+        ],
+        "stage": 1,
+        "topic": "rd",
+        "nodes": {
+          "air": [
+            1,
+            2
+          ]
+        },
+        "title": [
+          "民用试飞服务",
+          "Civil flight testing"
+        ],
+        "capWan": 100,
+        "ratePercent": 30,
+        "basis": [
+          "在本地测试场地开展试飞、测试验证的低空制造企业，按实际试飞服务费用核算，单企年度上限。",
+          "Local test-site services for aviation manufacturers, based on actual flight-test fees, annual company cap."
+        ]
+      },
+      {
+        "id": "airinfra",
+        "sectors": [
+          "air"
+        ],
+        "stage": 2,
+        "topic": "equipment",
+        "nodes": {
+          "air": [
+            4,
+            5
+          ]
+        },
+        "title": [
+          "起降设施运营",
+          "Landing infrastructure"
+        ],
+        "capWan": 500,
+        "ratePercent": 50,
+        "basis": [
+          "投资珠海航线所需起降设施并实际运营满一年；按合格固投核算，剔除购租场地、航空器及软件系统，单企年度上限。",
+          "Eligible local landing facilities in operation for at least one year. Fixed investment excludes land, aircraft and software; capped annually per company."
+        ]
+      },
+      {
+        "id": "airservice",
+        "sectors": [
+          "air"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "air": [
+            0,
+            1
+          ]
+        },
+        "title": [
+          "民用公共技术平台",
+          "Civil research platforms"
+        ],
+        "capWan": 300,
+        "ratePercent": null,
+        "basis": [
+          "经国家、省、市科技部门认定的低空创新平台，按市科技平台办法核定认定奖励或公共技术服务补助，每平台上限。",
+          "Recognised aviation innovation platforms. Recognition or service support assessed under municipal platform rules, capped per platform."
+        ]
+      }
+    ],
+    "sectors": [
+      "air"
+    ]
+  },
+  {
+    "id": "inno",
+    "title": "珠海高新区科技创新赋能产业发展若干措施",
+    "documentNumber": null,
+    "level": "zone",
+    "source": "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3858/post_3858055.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": null,
+    "effectiveTo": "2027-12-31",
+    "status": "verified",
+    "eligibility": [
+      "区内符合相应认定或备案条件的企业、科研机构及平台。",
+      "Zone businesses, research bodies and platforms meeting the relevant recognition or filing requirements."
+    ],
+    "measures": [
+      {
+        "id": "lab",
+        "sectors": [
+          "general",
+          "optics",
+          "med"
+        ],
+        "stage": 0,
+        "topic": "rd",
+        "nodes": {
+          "general": [
+            1
+          ],
+          "optics": [
+            0,
+            1,
+            2
+          ],
+          "med": [
+            0
+          ]
+        },
+        "title": [
+          "产学研联合实验室",
+          "Joint research laboratories"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "区内企业与高校、科研机构共同建设，符合条件可备案，按评选择优支持建设企业。",
+          "Zone companies co-developing labs with universities or research institutes may file eligible projects for competitive review."
+        ]
+      },
+      {
+        "id": "hitech",
+        "sectors": [
+          "general"
+        ],
+        "stage": 2,
+        "topic": "cert",
+        "nodes": {
+          "general": [
+            3
+          ]
+        },
+        "title": [
+          "高新技术企业培育",
+          "High-tech enterprise recognition"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "区内企业上年度通过高新技术企业认定，按当年市、区标准核定。各类企业资质分别申报。",
+          "Zone firms recognised in the preceding year, under the annual city and zone standards. Each qualification has separate criteria."
+        ]
+      },
+      {
+        "id": "pubplatform",
+        "sectors": [
+          "general",
+          "optics"
+        ],
+        "stage": 1,
+        "topic": "rd",
+        "nodes": {
+          "general": [
+            1
+          ],
+          "optics": [
+            1,
+            2
+          ]
+        },
+        "title": [
+          "公共技术服务平台",
+          "Shared technical platforms"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "围绕区主导产业独立运作的公共技术服务平台，经高新区认定后按相应标准核定奖励。",
+          "Independently operated technical platforms serving priority industries may receive support following zone recognition."
+        ]
+      }
+    ],
+    "startBasis": "自印发之日起施行",
+    "sectors": [
+      "general",
+      "med",
+      "optics"
+    ]
+  },
+  {
+    "id": "land",
+    "title": "关于珠海高新区强化自然资源保障推动产业高质量发展的若干措施",
+    "documentNumber": "珠高〔2026〕75号",
+    "level": "zone",
+    "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/gxq/content/post_3959304.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2026-12-12",
+    "effectiveTo": "2029-12-11",
+    "status": "verified",
+    "eligibility": [
+      "符合土地用途、规划及履约管理要求的高新区产业用地项目。",
+      "Zone industrial land projects subject to land-use, planning and contractual requirements."
+    ],
+    "measures": [
+      {
+        "id": "density",
+        "sectors": [
+          "general"
+        ],
+        "stage": 4,
+        "topic": "space",
+        "nodes": {
+          "general": [
+            2
+          ]
+        },
+        "title": [
+          "产业项目提容审批",
+          "Industrial site intensification"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "土地使用权人可按用地、规划和监管协议条件核对现有地块提容审批路径。",
+          "Land-use rights holders may review site intensification against planning and contractual conditions."
+        ]
+      }
+    ],
+    "sectors": [
+      "general"
+    ]
+  },
+  {
+    "id": "housing",
+    "title": "珠海高新区关于试行新来珠青年人才住房“一免两减”实施细则",
+    "documentNumber": null,
+    "level": "zone",
+    "source": "https://www.zhuhai-hitech.gov.cn/attachment/0/423/423435/3866682.pdf",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2025-01-27",
+    "effectiveTo": "2028-01-26",
+    "status": "verified",
+    "eligibility": [
+      "在高新区就业的新来珠青年人才，按学历、技能、职称或特定身份及对应年龄条件审查。",
+      "New arrivals working in the zone who meet the applicable qualification and age limits."
+    ],
+    "measures": [
+      {
+        "id": "rent",
+        "sectors": [
+          "general"
+        ],
+        "stage": 2,
+        "topic": "talent",
+        "nodes": {
+          "general": [
+            4
+          ]
+        },
+        "title": [
+          "青年人才三年租金",
+          "Three-year talent housing"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "首年免租，次年、第三年分别缴同区域同类同品质市场租金的30%、50%。首次引进一年内申请，核对分档年龄、就业社保、家庭无房、近五年无转移登记及住房保障记录。按批次配租。",
+          "Rent payable is 0%, 30% and 50% of comparable market rent in years 1–3. Apply within one year of first arrival, subject to age, employment, insurance, family ownership, five-year transfer and housing-benefit checks. Allocation by round."
+        ],
+        "annualRentPercent": [
+          0,
+          30,
+          50
+        ]
+      }
+    ],
+    "supportingSources": [
+      "https://www.zhuhai-hitech.gov.cn/xxgkml/content/post_3890590.html"
+    ],
+    "sectors": [
+      "general"
+    ]
+  },
+  {
+    "id": "growth",
+    "title": "珠海高新区实体经济高质量发展行动计划（修订）",
+    "documentNumber": null,
+    "level": "zone",
+    "source": "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3843/post_3843269.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2025-09-30",
+    "effectiveTo": "2026-12-31",
+    "status": "verified",
+    "eligibility": [
+      "区内纳入规上统计的工业、软信业及互联网业企业。",
+      "Above-designated-size industrial, software or internet companies counted in the zone."
+    ],
+    "measures": [
+      {
+        "id": "swgrowth",
+        "sectors": [
+          "sw",
+          "general"
+        ],
+        "stage": 3,
+        "topic": "market",
+        "nodes": {
+          "sw": [
+            2,
+            3
+          ],
+          "general": [
+            3
+          ]
+        },
+        "title": [
+          "规上企业营收增长",
+          "Revenue growth"
+        ],
+        "capWan": 500,
+        "ratePercent": 1,
+        "basis": [
+          "按规上企业年产值或营收5000万元档、同比增速超过10%的条件核对；以同比增量为基数，单企年度上限。",
+          "Check the RMB 50m annual output or revenue threshold and growth above 10%. Based on the year-on-year increase, capped annually per company."
+        ],
+        "minRevenueWan": 5000
+      },
+      {
+        "id": "firstscale",
+        "sectors": [
+          "sw"
+        ],
+        "stage": 3,
+        "topic": "market",
+        "nodes": {
+          "sw": [
+            2,
+            3
+          ]
+        },
+        "title": [
+          "首次跨越营收档位",
+          "First revenue milestone"
+        ],
+        "capWan": 500,
+        "ratePercent": null,
+        "basis": [
+          "规上软信及互联网企业年营收首次跨越1亿至100亿元对应档位。500万元为政策最高档上限，按具体档位和当期细则核定。",
+          "Designated-size companies first crossing the applicable RMB 100m–10bn revenue tier. RMB 5m is the top tier ceiling; awards follow the applicable band and call."
+        ],
+        "minRevenueWan": 10000,
+        "strictMinimum": true
+      }
+    ],
+    "startBasis": "自印发之日起施行",
+    "sectors": [
+      "general",
+      "sw"
+    ]
+  },
+  {
+    "id": "zsoft",
+    "title": "珠海高新区促进软件信息和人工智能产业高质量发展措施十条",
+    "documentNumber": "珠高科〔2025〕257号",
+    "level": "zone",
+    "source": "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3814/post_3814729.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": null,
+    "effectiveTo": null,
+    "status": "review",
+    "eligibility": [
+      "区内相应专题申报主体；已核实的2026批次已于8月24日截止，后续批次待公布。",
+      "Eligible zone applicants. The verified 2026 round closed on 24 August; check the next call."
+    ],
+    "measures": [
+      {
+        "id": "office",
+        "sectors": [
+          "sw"
+        ],
+        "stage": 4,
+        "topic": "space",
+        "nodes": {
+          "sw": [
+            3
+          ]
+        },
+        "title": [
+          "研发办公载体购置",
+          "R&D premises"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "上次批次要求上年度营收超亿元、区内购房并完成产权登记，已纳入64／65行业规上统计库。后续批次条件待确认。",
+          "Previous call: revenue above RMB 100m, registered purchase in the zone and designated-size statistical codes 64/65. Future terms await confirmation."
+        ],
+        "minRevenueWan": 10000,
+        "strictMinimum": true
+      },
+      {
+        "id": "aiplatform",
+        "sectors": [
+          "ai",
+          "sw"
+        ],
+        "stage": 2,
+        "topic": "rd",
+        "nodes": {
+          "ai": [
+            0,
+            4
+          ],
+          "sw": [
+            4
+          ]
+        },
+        "title": [
+          "区级人工智能公共平台",
+          "Zone AI service platforms"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "核对区内注册运营主体、面向区内企业的服务收入及平台建设支出。后续申报以新通知为准。",
+          "Check operator registration, zone customer revenue and construction expenditure against the next call."
+        ]
+      }
+    ],
+    "supportingSources": [
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3926/post_3926543.html"
+    ],
+    "sectors": [
+      "ai",
+      "sw"
+    ]
+  },
+  {
+    "id": "oldmed",
+    "title": "珠海市促进生物医药与健康产业高质量发展若干措施",
+    "documentNumber": "珠府〔2024〕64号",
+    "level": "city",
+    "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/zfgfxwj/content/post_3698241.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2024-08-05",
+    "effectiveTo": "2025-12-31",
+    "status": "verified",
+    "eligibility": [
+      "原市级专项；已到期。",
+      "Previous municipal programme, expired."
+    ],
+    "measures": [],
+    "sectors": [
+      "med"
+    ]
+  },
+  {
+    "id": "zair",
+    "title": "珠海高新区支持低空经济高质量发展若干措施",
+    "documentNumber": null,
+    "level": "zone",
+    "source": "https://www.zhuhai-hitech.gov.cn/zjgx/gxgk/content/post_3878527.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": null,
+    "effectiveTo": null,
+    "status": "review",
+    "eligibility": [
+      "区级措施已见工作报告，详细条款与有效期仍待核实。",
+      "The zone work report identifies the programme. Detailed terms and dates await verification."
+    ],
+    "measures": [
+      {
+        "id": "zoneair",
+        "sectors": [
+          "air"
+        ],
+        "stage": 3,
+        "topic": "market",
+        "nodes": {
+          "air": [
+            5
+          ]
+        },
+        "title": [
+          "区级低空措施",
+          "Zone aviation measures"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "项目对接前核对区级正式条款和对应批次。",
+          "Confirm the zone instrument and current call before project matching."
+        ]
+      }
+    ],
+    "sectors": [
+      "air"
+    ]
+  },
+  {
+    "id": "airplan",
+    "title": "关于优化规划管理支持低空经济高质量发展的若干措施（试行）",
+    "documentNumber": "珠自然资字〔2026〕135号",
+    "level": "city",
+    "source": "https://www.zhuhai.gov.cn/zw/fggw/ztfl/gtzy/content/post_3895917.html",
+    "lastVerified": "2026-12-06",
+    "effectiveFrom": "2026-04-08",
+    "effectiveTo": "2029-04-07",
+    "status": "verified",
+    "eligibility": [
+      "符合规划、飞行安全和环境管控要求的民用低空基础设施项目。",
+      "Civil infrastructure meeting planning, flight safety and environmental requirements."
+    ],
+    "measures": [
+      {
+        "id": "landingsite",
+        "sectors": [
+          "air"
+        ],
+        "stage": 4,
+        "topic": "space",
+        "nodes": {
+          "air": [
+            5
+          ]
+        },
+        "title": [
+          "自有用地增设起降设施",
+          "Facilities on own land"
+        ],
+        "capWan": null,
+        "ratePercent": null,
+        "basis": [
+          "自有用地增设建筑面积不超过300平方米的非营利起降设施用房，可凭行业主管部门同意的方案办理建设工程规划许可，无需单独申请规划条件。",
+          "For non-profit landing facilities up to 300 m² on own land, use the sector-approved plan for a construction planning permit without a separate planning-conditions application."
+        ]
+      }
+    ],
+    "sectors": [
+      "air"
+    ]
+  }
+]
