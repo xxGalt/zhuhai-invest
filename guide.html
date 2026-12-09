@@ -4,26 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#090d10">
-<title>珠海高新区 · 企业投资指南 2026 | Zhuhai Investment Guide</title>
-<meta name="description" content="从七个投资方向到厂房、政策与人才服务，探索珠海高新区并预约项目考察。">
-<meta property="og:title" content="珠海高新区 · 企业投资指南 2026">
-<meta property="og:description" content="产业、空间、资本与滨海生活。浏览双语投资指南，联系招商团队。">
+<title>珠海高新区 · 智能招商指南 4.0 | Zhuhai Investment Guide</title>
+<meta name="description" content="按产业探索珠海高新区代表企业、政策测算和园区资源，生成考察建议，联系招商团队。">
+<meta property="og:title" content="珠海高新区 · 智能招商指南 4.0">
+<meta property="og:description" content="七个产业方向、企业资料、园区筛选和政策测算。按项目需求对接珠海高新区投资资源。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://xxgalt.github.io/zhuhai-invest/guide.html">
 <meta property="og:image" content="https://xxgalt.github.io/zhuhai-invest/assets/share.jpg">
 <link rel="icon" href="assets/mark.svg">
 <link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="ambient.css">
 <script defer src="portal.js">
 </script>
 <link rel="stylesheet" href="explorer.css">
+
+<link rel="stylesheet" href="intelligence.css">
+<script defer src="intelligence.js"></script>
 <script defer src="explorer.js"></script>
+<script defer src="ambient.js"></script>
 </head>
 <body>
+<div class="ambient" aria-hidden="true"><div class="light-track"></div></div>
 <header>
 <a class="brand" href="#home">
-<img src="assets/mark.svg" alt="">ZHUHAI <span>/ HIGH-TECH ZONE</span>
+ZHUHAI <span>/ HIGH-TECH ZONE</span>
 </a>
 <div class="bar">
+<button type="button" class="contact-nav" data-contact><span data-en="Contact">招商联络</span></button>
 <button type="button" id="lang">
 <span data-en="简体中文">English</span>
 </button>
@@ -42,10 +49,10 @@
 <span>01 / 12</span>
 <i>
 </i>
-<span>WELCOME</span>
+<span>TANGJIAWAN · ZHUHAI</span>
 </div>
 <div class="coverhead">
-<div class="edition">INVESTMENT GUIDE <b>2026</b>
+<div class="edition">INVESTMENT INTELLIGENCE <b>4.0</b>
 </div>
 <h1 id="title-home">
 <span data-en="Zhuhai High-Tech Zone">珠海高新区</span>
@@ -60,7 +67,7 @@
 </figure>
 <div class="coverfoot">
 <div class="guide">
-<span data-en="Investment guide">企业投资指南</span>
+<span data-en="Investment intelligence">智能招商指南</span>
 </div>
 <div class="ctas">
 <a class="primary" href="#industry">
@@ -322,7 +329,7 @@
 <span data-en="Shenzhen–Zhuhai Link">深珠通道</span>
 </h3>
 <p>
-<span data-en="Under planning study. The dashed line indicates the concept. Alignment and construction timing remain undetermined.">规划研究阶段。图中虚线仅表示研究方向，具体线位及建设时序待定。</span>
+<span data-en="Planning study. The Shenzhen–Zhuhai rail line on the base map is illustrative. Alignment and timing await approval.">规划研究阶段。底图中的深珠城际轨道为走向示意，线位及建设时序以正式批复为准。</span>
 </p>
 </article>
 </div>
@@ -1002,6 +1009,7 @@
 <span data-en="Volume manufacturing">规模化制造</span>
 </button>
 </div>
+<div id="facility-filters"></div>
 <div class="parkgrid">
 <article class="park" data-filters="3 4">
 <img src="assets/factory.webp" loading="lazy" alt="港湾7号 · 智造超级工厂厂房实景" data-alt="Tech Bay No. 7 workshop interior">
@@ -1054,6 +1062,7 @@
 </p>
 </div>
 </article>
+<article class="park park-five" data-filters="2 3 4"><div class="facility-area"><b>10.2</b> <span data-en="× 10,000 m² · gross floor area">万㎡ · 总建筑面积</span></div><h3><span data-en="Tech Bay No. 5 · AI &amp; Robotics Park">港湾5号 · 人工智能与机器人产业园</span></h3><button type="button" data-park="3"><span data-en="View facility">查看园区</span></button><div class="parkcopy"><p><span data-en="Jingzhuxi Cluster B, west of the expressway. The AI and robotics manufacturing park has approximately 102,000 m² of gross floor area.">京珠高速西侧的京珠西B组团，聚焦人工智能、机器人与制造加速。园区总建筑面积约10.2万平方米。</span></p></div></article>
 </div>
 </div>
 </section>
@@ -1342,10 +1351,12 @@
 </button>
 </div>
 </div>
-<div class="card"><div class="subhead">INVESTMENT CONTACT</div><h3><span data-en="Investment team">招商联络</span></h3><p><span data-en="Open the contact page for phone, email, office addresses and WeChat.">打开招商联络页，查看电话、邮箱、办公地址和微信名片。</span></p><a class="primary" href="https://xxgalt.github.io/zhuhai-invest/#reach"><span data-en="Open contact page">打开招商联络页</span></a></div></div><div class="tools">
-<a class="" href="assets/contact.vcf">
-<span data-en="Save organisation card">保存机构名片</span>
-</a>
+<div class="card contact-card"><div class="subhead">INVESTMENT CONTACT</div>
+<h3><span data-en="Xie Xiange">谢先格</span></h3><p><span data-en="Investment Director · Zhuhai Gaoxin Investment Services Co., Ltd.">珠海高新投资服务有限公司 · 招商总监</span></p>
+<div class="contact-body"><div><a href="tel:+8619919930725">199 1993 0725</a><a href="mailto:xiangexie@88.com">xiangexie@88.com</a>
+<address><span data-en="Zhuhai · 13/F, Tower A, Innovation Development Building, High-Tech Zone">珠海 · 高新区创新发展大厦A栋13楼</span><br><span data-en="Shenzhen · Room 1606, China Energy Storage Building, Nanshan">深圳 · 南山区中国储能大厦1606室</span></address></div><button type="button" data-qr="wechat" class="contact-qr"><img src="wechat-qr.svg" alt="微信二维码" data-alt="Contact WeChat QR code"><span data-en="Enlarge WeChat QR">放大微信名片</span></button></div>
+<div class="contact-actions"><a download href="assets/contact.vcf"><span data-en="Save vCard">保存联系人</span></a><button type="button" data-copy-chapter><span data-en="Copy sector / chapter link">复制产业 / 章节链接</span></button><button type="button" data-visit><span data-en="Plan a visit">预约考察</span></button></div></div></div><div class="tools">
+
 <button type="button" data-copy>
 <span data-en="Copy website link">复制网站链接</span>
 </button>
@@ -1371,9 +1382,7 @@
 <a class="" href="#home">
 <span data-en="Top">首页</span>
 </a>
-<a class="" href="#reach">
-<span data-en="Contact">招商联络</span>
-</a>
+<button type="button" data-contact><span data-en="Contact">招商联络</span></button>
 </div>
 <output id="notice" role="status">
 </output>
@@ -1491,7 +1500,7 @@
 <div id="advice" aria-live="polite">
 </div>
 <div class="tools">
-<a href="https://xxgalt.github.io/zhuhai-invest/#reach"><span data-en="Contact the investment team">联系招商团队</span></a></div>
+<button type="button" data-contact><span data-en="Contact card">查看招商名片</span></button></div>
 </template>
 </body>
 </html>

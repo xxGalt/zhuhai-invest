@@ -2,6 +2,9 @@
 const one = (selector, root = document) => root.querySelector(selector);
 const all = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const main = one('main');
+const sectorKeys=['ic','optics','med','sw','energy','ai','air'];
+const contextChanged=()=>document.dispatchEvent(new Event('guide:context'));
+function sharedSector(){return sectorKeys.indexOf(new URL(location.href).searchParams.get('sector'))}
 const chapters = all('main > section');
 const rail = one('.rail');
 const dialog = one('#sheet');
@@ -29,10 +32,11 @@ function translate(root = document) {
 function setLanguage() {
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   translate();
-  document.title = words('珠海高新区 · 企业投资指南 2026','Zhuhai High-Tech Zone · Investment Guide 2026');
+  document.title = words('珠海高新区 · 智能招商指南 4.0','Zhuhai High-Tech Zone · Investment Intelligence 4.0');
   one('#lang').textContent = words('English','简体中文');
   updatePresentation();
   mark(current,false);
+  document.dispatchEvent(new Event('guide:language'));
 }
 function chapterName(i) {
   const item = one('template#menuview').content.querySelectorAll('a span')[i];
@@ -59,6 +63,7 @@ function mark(i,url=true) {
     chapters[j].classList.toggle('active',j===i);
   });
   progress.textContent = String(i+1).padStart(2,'0')+' / 12　'+chapterName(i);
+  contextChanged();
   if (url && location.hash !== '#'+chapters[i].id) history.replaceState(null,'','#'+chapters[i].id);
 }
 function indexFromHash() {
@@ -139,30 +144,42 @@ main.addEventListener('focusin',e=>{
   const index=chapters.indexOf(e.target.closest('section'));
   if(index>=0&&index!==current)navigate(index,{instant:true,focus:false});
 });
+window.addEventListener('popstate',()=>{const selected=sharedSector();selectSector(Math.max(0,selected),false);document.dispatchEvent(new Event('guide:history'))});
 window.addEventListener('hashchange',()=>navigate(indexFromHash(),{instant:true,history:'silent'}));
 desktop.addEventListener('change',configure);
 window.addEventListener('resize',()=>{if(desktopOn)navigate(current,{instant:true,focus:false,history:'silent'})});
-function selectSector(i){
-  sector=i;
+function selectSector(i,updateURL=true){
+  if(i<0||i>=sectorKeys.length)return;
+  sector=i;visitState.track=i;
+  if(updateURL){
+    const link=new URL(location.href);link.searchParams.set('sector',sectorKeys[i]);link.searchParams.delete('policy');
+    history.replaceState(null,'',link);
+  }
   all('[data-select-sector]').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
-  all('[data-sector]').forEach((s,j)=>s.hidden=j!==i);
+  all('.sector[data-sector]').forEach((s,j)=>s.hidden=j!==i);
+  document.dispatchEvent(new CustomEvent('guide:sector',{detail:sectorKeys[i]}));
+  contextChanged();
 }
 function selectPoint(map,i){
   all('[data-point]',map).forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.point===i)));
   all('[data-note]',map).forEach(n=>n.hidden=+n.dataset.note!==i);
 }
 function filterParks(i){
-  all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.filter===i)));
+  all('#space button[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.filter===i)));
   all('.park').forEach(p=>p.hidden=i!==0&&!p.dataset.filters.split(' ').includes(String(i)));
+  document.dispatchEvent(new Event('guide:parkfilter'));
 }
 function openSheet(type){
   if(!dialog.open){lastFocus=document.activeElement;if(dialog.showModal)dialog.showModal();else dialog.setAttribute('open','');document.body.classList.add('modal')}
   panel.replaceChildren();dialogType=type;
   if(type==='menu'||type==='visit')panel.append(one('#'+type+'view').content.cloneNode(true));
+  else if(type==='contact')panel.append(one('.contact-card',one('#reach')).cloneNode(true));
+  else if(type==='enterprise')document.dispatchEvent(new Event('guide:company'));
   else if(type.startsWith('park')){
     const card=all('.park')[Number(type.slice(4))];
     panel.append(card.querySelector('h3').cloneNode(true),...Array.from(card.querySelector('.parkcopy').children).map(x=>x.cloneNode(true)));
     const b=one('[data-visit]').cloneNode(true);b.dataset.parkName=card.querySelector('h3 span').dataset.zh;panel.append(b);
+    document.dispatchEvent(new CustomEvent('guide:parkdetails',{detail:Number(type.slice(4))}));
   }else{
     const wechat=type==='wechat',title=document.createElement('h2'),im=document.createElement('img'),hint=document.createElement('p');
     title.textContent=wechat?words('添加招商联系人','Connect on WeChat'):words('分享投资指南','Share the investment guide');
@@ -174,7 +191,7 @@ function openSheet(type){
   translate(panel);
   if(type==='visit' && visitState.park){
     const title=all('.park')[Number(visitState.park.slice(4))].querySelector('h3').textContent.trim();
-    const note=document.createElement('p');note.textContent=words('拟考察园区 · ','Selected facility · ')+title;
+    const note=document.createElement('p');note.dataset.selectedPark='';note.textContent=words('拟考察园区 · ','Selected facility · ')+title;
     panel.querySelector('h2').after(note);
   }
   if(type==='visit'){for(const key of ['track','stage','need'])one('#'+key).value=visitState[key];if(visitState.generated)generate()}
@@ -191,6 +208,7 @@ function generate(){
   const needs=words(['现场核对层高、荷载、供电与交付清单。','与平台确认检测资质、样品要求及排期。','准备融资规模、资金用途、股权结构和财务预测。','梳理招聘岗位、入职时间及人才住房申请类别。'],['Verify height, load rating, power and handover terms on site.','Confirm accreditation, sample requirements and the testing schedule.','Prepare the funding target, use of funds, cap table and forecasts.','List vacancies, start dates and relevant housing categories.']);
   const out=one('#advice');out.replaceChildren();
   for(const s of [sectorPanel.querySelector('h3').textContent,sectorPanel.querySelector('.record:last-child>div').textContent,stages[visitState.stage],needs[visitState.need]]){const p=document.createElement('p');p.textContent=s;out.append(p)}
+  document.dispatchEvent(new Event('guide:advice'));
 }
 function toast(s){clearTimeout(noticeTimer);one('#notice').textContent=s;noticeTimer=setTimeout(()=>one('#notice').textContent='',2300)}
 async function copyLink(chapter){
@@ -217,12 +235,13 @@ document.addEventListener('click',e=>{
  if(b.matches('a[href^="#"]')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){const index=chapters.findIndex(s=>'#'+s.id===b.hash);if(index<0)return;e.preventDefault();if(dialog.open)closeSheet();if(b.hasAttribute('data-sector-link'))selectSector(+b.dataset.sectorLink);navigate(index,{reset:true,history:'push'});return}
  if(b.id==='lang'){english=!english;try{localStorage.setItem('zhuhai-language',english?'en':'zh')}catch{}setLanguage();return}
  if(b.id==='present')togglePresentation();
+ else if(b.hasAttribute('data-contact'))openSheet('contact');
  else if(b.hasAttribute('data-menu'))openSheet('menu');
  else if(b.hasAttribute('data-close'))closeSheet();
  else if(b.hasAttribute('data-visit')){visitState.park=dialogType.startsWith('park') && dialog.open ? dialogType : '';openSheet('visit')}
  else if(b.hasAttribute('data-generate'))generate();
  else if(b.hasAttribute('data-select-sector'))selectSector(+b.dataset.selectSector);
- else if(b.hasAttribute('data-filter'))filterParks(+b.dataset.filter);
+ else if(b.matches('#space button[data-filter]'))filterParks(+b.dataset.filter);
  else if(b.hasAttribute('data-point'))selectPoint(b.closest('.atlas'),+b.dataset.point);
  else if(b.hasAttribute('data-park'))openSheet('park'+b.dataset.park);
  else if(b.hasAttribute('data-qr'))openSheet(b.dataset.qr);
@@ -231,13 +250,14 @@ document.addEventListener('click',e=>{
  else if(b.hasAttribute('data-copy-chapter'))copyLink(true);
  else if(b.hasAttribute('data-print')){if(dialog.open)closeSheet();window.print()}
 });
-panel.addEventListener('change',e=>{if(['track','stage','need'].includes(e.target.id)){visitState[e.target.id]=+e.target.value;if(visitState.generated)generate()}});
+panel.addEventListener('change',e=>{if(['track','stage','need'].includes(e.target.id)){visitState[e.target.id]=+e.target.value;if(e.target.id==='track'){selectSector(visitState.track);visitState.park='';panel.querySelector('[data-selected-park]')?.remove()}
+ if(visitState.generated)generate()}});
 let openedBeforePrint,printChapter;
 window.addEventListener('beforeprint',()=>{
  printChapter=current;openedBeforePrint=all('main details').map(d=>d.open);all('main details').forEach(d=>d.open=true);
 });
 window.addEventListener('afterprint',()=>{if(openedBeforePrint)all('main details').forEach((d,i)=>d.open=openedBeforePrint[i]);if(desktopOn)navigate(printChapter,{instant:true,focus:false})});
-selectSector(0);filterParks(0);all('.atlas').forEach(m=>selectPoint(m,0));setLanguage();configure();
+selectSector(Math.max(0,sharedSector()),false);filterParks(0);all('.atlas').forEach(m=>selectPoint(m,0));setLanguage();configure();
 // Only animate the visible total; the report always retains its exact value.
 const headlineTotal = one('.fundnum > span');
 let counterFrame = 0;

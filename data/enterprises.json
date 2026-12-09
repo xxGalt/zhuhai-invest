@@ -14,7 +14,25 @@
       "https://www.allwinnertech.com/uploads/banner_source/2026092117131206.png"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "智能硬件芯片设计",
+        "Smart-device chip design"
+      ],
+      "products": [
+        "应用处理器、无线连接与电源模拟器件",
+        "Application processors, wireless connectivity and analogue power ICs"
+      ],
+      "chain": [
+        "芯片设计",
+        "IC design"
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-08-26/1225504259.PDF#page=9",
+      "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF#page=11"
+    ]
   },
   {
     "id": "actions",
@@ -32,7 +50,29 @@
       "https://www.actionstech.com/res/202112/21/2540921d36889d1a.png"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "低功耗AIoT芯片设计",
+        "Low-power AIoT chip design"
+      ],
+      "products": [
+        "智能音频SoC",
+        "Smart audio SoCs"
+      ],
+      "chain": [
+        "芯片设计",
+        "IC design"
+      ],
+      "local": [
+        "公开年报列址唐家湾科技四路1号。",
+        "The annual report lists 1 Keji Fourth Road, Tangjiawan."
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-03-30/1225049383.PDF#page=3",
+      "https://static.cninfo.com.cn/finalpage/2025-03-31/1222962256.PDF#page=3"
+    ]
   },
   {
     "id": "injoinic",
@@ -42,12 +82,33 @@
       "ic"
     ],
     "website": "https://www.injoinic.com",
-    "logo": null,
-    "colorLogo": null,
+    "logo": "assets/logos/injoinic.png",
+    "colorLogo": "assets/logos/injoinic.png",
     "darkLogo": null,
-    "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "sources": [
+      "用户提供的4.0企业标识附件",
+      "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5A001239F234EF72E0653A68DD0E9B18"
+    ],
+    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "电源类数模混合芯片设计",
+        "Mixed-signal power IC design"
+      ],
+      "products": [
+        "电源管理芯片、快充协议芯片",
+        "Power-management and fast-charge protocol ICs"
+      ],
+      "chain": [
+        "芯片设计",
+        "IC design"
+      ],
+      "local": [
+        "集团总部在深圳，在珠海设有研发团队。",
+        "The Shenzhen-headquartered group has an R&D presence in Zhuhai."
+      ]
+    }
   },
   {
     "id": "enterprise-04",
@@ -56,16 +117,37 @@
     "sectors": [
       "ic"
     ],
-    "website": null,
-    "logo": null,
-    "colorLogo": null,
+    "website": "https://www.starmask.cn",
+    "logo": "assets/logos/starmask.png",
+    "colorLogo": "assets/logos/starmask.png",
     "darkLogo": null,
-    "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "sources": [
+      "用户提供的4.0企业标识附件",
+      "https://www.starmask.cn/about/subsidiary.html"
+    ],
+    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
     "identitySources": [
       "https://permit.mee.gov.cn/register/library/registerShow.vm?enterid=06968e27-756d-4020-acaa-85b8e84d4993"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "半导体掩模版研发与制造",
+        "Semiconductor photomask development and manufacturing"
+      ],
+      "products": [
+        "芯片掩模版",
+        "Chip photomasks"
+      ],
+      "chain": [
+        "晶圆制造上游材料",
+        "Wafer fabrication materials"
+      ],
+      "local": [
+        "深圳集团的珠海子公司注册于唐家湾，承担掩模版制造基地和研发中心项目。",
+        "The Shenzhen group’s Tangjiawan subsidiary is responsible for the photomask manufacturing base and R&D centre projects."
+      ]
+    }
   },
   {
     "id": "sitech",
@@ -83,7 +165,25 @@
       "https://www.pncs.cn/skin/images/logoon.svg"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "高纯工艺系统与半导体设备",
+        "High-purity process systems and semiconductor equipment"
+      ],
+      "products": [
+        "湿法工艺设备与高纯工艺系统",
+        "Wet-process equipment and high-purity systems"
+      ],
+      "chain": [
+        "制造设备",
+        "Process equipment"
+      ]
+    },
+    "profileSources": [
+      "https://www.pncs.cn/",
+      "https://basic.10jqka.com.cn/603690/operate.html"
+    ]
   },
   {
     "id": "innoscience",
@@ -100,7 +200,29 @@
       "https://www.innoscience.com/img/common/logo.svg"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "氮化镓功率半导体",
+        "Gallium nitride power semiconductors"
+      ],
+      "products": [
+        "氮化镓功率器件",
+        "GaN power devices"
+      ],
+      "chain": [
+        "功率器件与制造",
+        "Power devices and manufacturing"
+      ],
+      "local": [
+        "集团官网列有珠海高新区金园二路39号基地。",
+        "The group lists a Zhuhai site at 39 Jinyuan Second Road."
+      ]
+    },
+    "profileSources": [
+      "https://www.innoscience.com/cn/about-us/global-presence",
+      "https://www.innoscience.com/cn/about-us"
+    ]
   },
   {
     "id": "enterprise-07",
@@ -110,16 +232,37 @@
       "ic",
       "optics"
     ],
-    "website": null,
-    "logo": null,
-    "colorLogo": null,
+    "website": "https://www.hxfoundry.com",
+    "logo": "assets/logos/hxfoundry.png",
+    "colorLogo": "assets/logos/hxfoundry.png",
     "darkLogo": null,
-    "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "sources": [
+      "用户提供的4.0企业标识附件",
+      "https://www.hxfoundry.com/about/"
+    ],
+    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
     "identitySources": [
       "https://www.hxfoundry.com/about/"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "射频化合物半导体晶圆代工",
+        "RF compound semiconductor foundry"
+      ],
+      "products": [
+        "砷化镓射频晶圆工艺",
+        "GaAs RF wafer processes"
+      ],
+      "chain": [
+        "化合物晶圆制造",
+        "Compound wafer fabrication"
+      ],
+      "local": [
+        "位于唐家湾科新二路88号，高新区集成电路产业园。",
+        "Located at 88 Kexin Second Road in the zone’s IC industrial park."
+      ]
+    }
   },
   {
     "id": "maxwell",
@@ -137,7 +280,29 @@
       "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo_hid.png"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "显示与半导体制造装备",
+        "Display and semiconductor manufacturing equipment"
+      ],
+      "products": [
+        "半导体封装装备",
+        "Semiconductor packaging equipment"
+      ],
+      "chain": [
+        "封装设备",
+        "Packaging equipment"
+      ],
+      "local": [
+        "珠海主体聚焦显示和半导体封装装备。",
+        "The Zhuhai entity focuses on display and semiconductor packaging equipment."
+      ]
+    },
+    "profileSources": [
+      "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-25/697885bd-023f-4a37-a903-b69d4d267438.PDF#page=27",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/52da9817-c743-4a53-b653-ab57af2f031e.PDF#page=46"
+    ]
   },
   {
     "id": "afrlaser",
@@ -155,25 +320,64 @@
       "https://www.afrlaser.com/uploads/upload/20260224/20260224/d198712531b7ee2bc50d6748aaf6aa6f.png"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "光电子器件研发与制造",
+        "Optoelectronic component design and manufacturing"
+      ],
+      "products": [
+        "光通信及光纤激光器件",
+        "Optical communications and fibre-laser components"
+      ],
+      "chain": [
+        "光器件",
+        "Optical components"
+      ]
+    },
+    "profileSources": [
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-18/e9a7ec98-7799-4f3c-a082-59b1f17fc2bb.PDF#page=12",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-24/e150dcd2-6ab1-49f2-be50-c1525a3230ae.PDF#page=2"
+    ]
   },
   {
     "id": "enterprise-10",
     "shortName": "三石园科技",
-    "fullName": "广东三石园科技有限公司",
+    "fullName": "广东三石园科技股份有限公司",
     "sectors": [
       "optics"
     ],
-    "website": "https://www.triple-stone.cn/",
-    "logo": null,
-    "colorLogo": null,
+    "website": "https://www.triple-stone.cn",
+    "logo": "assets/logos/triple-stone.png",
+    "colorLogo": "assets/logos/triple-stone.png",
     "darkLogo": null,
-    "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "sources": [
+      "用户提供的4.0企业标识附件",
+      "https://www.triple-stone.cn/about.html"
+    ],
+    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
     "identitySources": [
       "https://jy.tfswufe.edu.cn/home/index/employDetail/mcit/MDAwMDAwMDAwMJG6n3_Ed6imi4qQsMOentyKuLayyWHRoslkzdGLeKKvjqaBh8WefduOpIyww6Bs1ZC6mdOzhtGnsnOeow.html"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "光器件精密设计与加工",
+        "Precision design and processing of optical components"
+      ],
+      "products": [
+        "光通信器件",
+        "Optical communications components"
+      ],
+      "chain": [
+        "光器件与精密加工",
+        "Optical components"
+      ],
+      "local": [
+        "企业官网将珠海列为总部、核心工程及制造基地。",
+        "The company lists Zhuhai as its headquarters, core engineering and manufacturing base."
+      ]
+    }
   },
   {
     "id": "enterprise-11",
@@ -183,15 +387,36 @@
       "optics"
     ],
     "website": null,
-    "logo": null,
-    "colorLogo": null,
+    "logo": "assets/logos/dt-wafer.png",
+    "colorLogo": "assets/logos/dt-wafer.png",
     "darkLogo": null,
-    "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "sources": [
+      "用户提供的4.0企业标识附件",
+      "https://www.zhuhai.gov.cn/xw/xwzx/gqdt/content/post_3958575.html"
+    ],
+    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
     "identitySources": [
       "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-22/ec05f62c-081f-4038-a228-735eb1e4f0d9.PDF#page=5"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "化合物半导体衬底研发与生产",
+        "Compound semiconductor substrate development and production"
+      ],
+      "products": [
+        "磷化铟、锑化镓衬底",
+        "Indium phosphide and gallium antimonide substrates"
+      ],
+      "chain": [
+        "上游晶体材料",
+        "Upstream crystal materials"
+      ],
+      "local": [
+        "金鼎工业片区设有生产基地，2026年11月新厂落成扩产。",
+        "Production is based in Jinding. Its new factory opened in November 2026."
+      ]
+    }
   },
   {
     "id": "enterprise-12",
@@ -209,7 +434,29 @@
     "identitySources": [
       "https://job.bitzh.edu.cn/index.php/web/Index/news-detail?id=1415"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "创新生物药研发",
+        "Innovative biologics development"
+      ],
+      "products": [
+        "抗体药物",
+        "Antibody medicines"
+      ],
+      "chain": [
+        "药物研发",
+        "Drug development"
+      ],
+      "local": [
+        "珠海主体为普米斯生物技术（珠海）有限公司。",
+        "The local entity is Biotheus in Zhuhai."
+      ]
+    },
+    "profileSources": [
+      "https://www.legendcapitalco.com/uploads/files/20260106/de7e1f7b4f4f75ab2bb11d5ed80f6290.pdf#page=18",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3735/post_3735145.html"
+    ]
   },
   {
     "id": "eswinmed",
@@ -224,7 +471,29 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "生物制药",
+        "Biopharmaceuticals"
+      ],
+      "products": [
+        "眼科及皮肤科创伤修复药物",
+        "Ophthalmic and dermatological repair medicines"
+      ],
+      "chain": [
+        "药物生产",
+        "Pharmaceutical production"
+      ],
+      "local": [
+        "珠海亿胜生物制药为集团本地制药企业。",
+        "Zhuhai Essex Bio-Pharmaceutical is the group’s local pharmaceutical entity."
+      ]
+    },
+    "profileSources": [
+      "https://www.essex.com.cn/about/?lang=cn",
+      "https://www.essexbio.com/?lang=cn"
+    ]
   },
   {
     "id": "jafron",
@@ -239,7 +508,24 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "血液净化产品研发与制造",
+        "Blood purification product development and manufacturing"
+      ],
+      "products": [
+        "一次性血液灌流器及血液净化设备",
+        "Single-use haemoperfusion cartridges and blood purification equipment"
+      ],
+      "chain": [
+        "医疗器械制造",
+        "Device manufacturing"
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/enpage/300529_1.pdf"
+    ]
   },
   {
     "id": "enterprise-15",
@@ -255,7 +541,29 @@
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
     "identitySources": [],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "重症监护与肾科医疗设备",
+        "Critical-care and renal equipment"
+      ],
+      "products": [
+        "生命监护与血液净化产品",
+        "Patient monitoring and blood purification products"
+      ],
+      "chain": [
+        "医疗器械制造",
+        "Device manufacturing"
+      ],
+      "local": [
+        "公司年报列示金鼎永和路9号宝莱特科技园。",
+        "The company reports a technology park at 9 Yonghe Road, Jinding."
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189061.PDF#page=1",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-25/ba1fff73-6435-4b1b-960e-10ce23ff1301.PDF#page=1"
+    ]
   },
   {
     "id": "pusheng",
@@ -273,7 +581,29 @@
       "https://www.pusenmedical.com/images/logo.png"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "医疗内窥镜研发与制造",
+        "Medical endoscope development and manufacturing"
+      ],
+      "products": [
+        "一次性内窥镜",
+        "Single-use endoscopes"
+      ],
+      "chain": [
+        "诊疗器械",
+        "Medical devices"
+      ],
+      "local": [
+        "官网列址高新区金瑞一路1118号。",
+        "The company lists 1118 Jinrui First Road in the zone."
+      ]
+    },
+    "profileSources": [
+      "https://www.pusenmedical.com/",
+      "https://www.pusenmedical.com/about.html"
+    ]
   },
   {
     "id": "enterprise-17",
@@ -282,13 +612,31 @@
     "sectors": [
       "sw"
     ],
-    "website": null,
+    "website": "https://www.ksyun.com",
     "logo": null,
     "colorLogo": null,
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "云计算与企业云服务",
+        "Cloud computing and enterprise services"
+      ],
+      "products": [
+        "云计算基础设施",
+        "Cloud infrastructure"
+      ],
+      "chain": [
+        "云平台",
+        "Cloud platforms"
+      ]
+    },
+    "profileSources": [
+      "https://www.ksyun.com/ns/about.html",
+      "https://www.ksyun.com/"
+    ]
   },
   {
     "id": "unigroup",
@@ -305,7 +653,25 @@
       "https://www.unigroup.com.cn/assets/images/logo.png"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "集团数字基础设施业务",
+        "Group digital infrastructure businesses"
+      ],
+      "products": [
+        "计算、存储与云基础设施",
+        "Computing, storage and cloud infrastructure"
+      ],
+      "chain": [
+        "信息基础设施",
+        "IT infrastructure"
+      ]
+    },
+    "profileSources": [
+      "https://www.unigroup.com.cn/",
+      "https://gwnew.unigroup.com.cn/"
+    ]
   },
   {
     "id": "ygsoft",
@@ -320,7 +686,25 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "企业数字化管理软件",
+        "Enterprise management software"
+      ],
+      "products": [
+        "能源电力企业管理软件",
+        "Management software for energy and utilities"
+      ],
+      "chain": [
+        "行业应用软件",
+        "Enterprise applications"
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945905.PDF#page=11",
+      "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945909.PDF#page=1"
+    ]
   },
   {
     "id": "sct",
@@ -335,7 +719,29 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "金融机构数字化服务",
+        "Digital services for financial institutions"
+      ],
+      "products": [
+        "银行运营管理系统",
+        "Bank operations management systems"
+      ],
+      "chain": [
+        "金融行业应用",
+        "Financial software"
+      ],
+      "local": [
+        "年报列示办公地址为高新区鼎兴路199号。",
+        "Its annual report lists offices at 199 Dingxing Road."
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091277.PDF#page=1",
+      "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091278.PDF#page=93"
+    ]
   },
   {
     "id": "enterprise-21",
@@ -344,7 +750,7 @@
     "sectors": [
       "sw"
     ],
-    "website": null,
+    "website": "https://www.itl.com.cn",
     "logo": null,
     "colorLogo": null,
     "darkLogo": null,
@@ -353,7 +759,25 @@
     "identitySources": [
       "https://www.zhuhai.gov.cn/xw/gsgg/content/post_3936009.html"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "企业数字化转型服务",
+        "Enterprise digital transformation"
+      ],
+      "products": [
+        "企业管理与业务系统解决方案",
+        "Enterprise management and business systems"
+      ],
+      "chain": [
+        "系统集成",
+        "Systems integration"
+      ]
+    },
+    "profileSources": [
+      "https://www.itl.com.cn/",
+      "https://www.itl.com.cn/about_itl"
+    ]
   },
   {
     "id": "cyg",
@@ -368,7 +792,25 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "工业与电力技术",
+        "Industrial and power technologies"
+      ],
+      "products": [
+        "智能电网相关装备",
+        "Smart grid equipment"
+      ],
+      "chain": [
+        "电力装备",
+        "Power equipment"
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597315.PDF#page=10",
+      "https://static.cninfo.com.cn/finalpage/2025-09-13/1224657195.PDF#page=12"
+    ]
   },
   {
     "id": "ut",
@@ -385,7 +827,25 @@
       "https://www.ut.com.cn/public/static/modules/cms/images/x-f-logo.svg"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "工业安全与综合自动化",
+        "Industrial safety and automation"
+      ],
+      "products": [
+        "电力安全运行解决方案",
+        "Power system safety solutions"
+      ],
+      "chain": [
+        "电网控制与自动化",
+        "Grid control and automation"
+      ]
+    },
+    "profileSources": [
+      "https://www.ut.com.cn/",
+      "https://portal-oss.zhiye.com/605866/resource/1df55970-37d6-44c0-b6a0-de04748d3524.html"
+    ]
   },
   {
     "id": "abb",
@@ -400,7 +860,25 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "集团电气、传动与自动化业务",
+        "Group electrification, motion and automation"
+      ],
+      "products": [
+        "电机、传动及自动化系统",
+        "Motors, drives and automation systems"
+      ],
+      "chain": [
+        "工业自动化",
+        "Industrial automation"
+      ]
+    },
+    "profileSources": [
+      "https://new.abb.com/cn/about/businesses",
+      "https://new.abb.com/cn"
+    ]
   },
   {
     "id": "yunzhou",
@@ -417,7 +895,29 @@
       "https://www.yunzhou-tech.com/uploads/image/20220303/20220303093959_2123.png"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "智能无人船艇研发制造",
+        "Autonomous vessel design and manufacturing"
+      ],
+      "products": [
+        "水上测量与作业无人艇",
+        "Uncrewed survey and work vessels"
+      ],
+      "chain": [
+        "智能装备整机",
+        "Intelligent equipment"
+      ],
+      "local": [
+        "申报稿列示集团研究院位于唐家湾情侣北路。",
+        "The prospectus lists a group research institute on Qinglü North Road, Tangjiawan."
+      ]
+    },
+    "profileSources": [
+      "https://www.yunzhou-tech.com/",
+      "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/002208_20260624_PEZK.pdf#page=125"
+    ]
   },
   {
     "id": "enterprise-26",
@@ -447,12 +947,34 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "视频监控设备",
+        "Video monitoring equipment"
+      ],
+      "products": [
+        "网络摄像机及视频记录设备",
+        "Network cameras and recorders"
+      ],
+      "chain": [
+        "智能终端",
+        "Intelligent terminals"
+      ],
+      "local": [
+        "年报列示办公地址为高新区科技六路100号。",
+        "Its annual report lists 100 Keji Sixth Road in the zone."
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251338.PDF#page=1",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/c481b6af-91a0-4686-b397-d5e340babf35.PDF#page=1"
+    ]
   },
   {
     "id": "enterprise-28",
     "shortName": "欧比特",
-    "fullName": null,
+    "fullName": "珠海航宇微科技股份有限公司",
     "sectors": [
       "air"
     ],
@@ -462,7 +984,24 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "航空航天电子及遥感数据业务",
+        "Aerospace electronics and remote sensing data"
+      ],
+      "products": [
+        "卫星遥感数据产品",
+        "Satellite remote sensing data products"
+      ],
+      "chain": [
+        "遥感信息服务",
+        "Remote sensing services"
+      ]
+    },
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-08-24/1225491126.PDF"
+    ]
   },
   {
     "id": "enterprise-29",
@@ -471,7 +1010,7 @@
     "sectors": [
       "air"
     ],
-    "website": null,
+    "website": "https://www.eeasytech.com",
     "logo": null,
     "colorLogo": null,
     "darkLogo": null,
@@ -480,7 +1019,25 @@
     "identitySources": [
       "https://www.zhaopin.com/companydetail/CZ514498430.htm"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "端侧视觉AI芯片设计",
+        "Edge visual AI chip design"
+      ],
+      "products": [
+        "智能车载与智能硬件SoC",
+        "Automotive and smart-device SoCs"
+      ],
+      "chain": [
+        "芯片与计算模组",
+        "Chips and edge computing"
+      ]
+    },
+    "profileSources": [
+      "https://www.eeasytech.com/about.html",
+      "https://www.eeasytech.com/"
+    ]
   },
   {
     "id": "enterprise-30",
@@ -498,7 +1055,25 @@
     "identitySources": [
       "https://www.cititic.com/qiye/co/31168-sai-de-lei-te-zhu-hai-hang-tian-ke-ji-you-xian-gong-si.htm"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "商业航天产品与服务",
+        "Commercial space products and services"
+      ],
+      "products": [
+        "微小卫星",
+        "Small satellites"
+      ],
+      "chain": [
+        "航天系统",
+        "Space systems"
+      ]
+    },
+    "profileSources": [
+      "https://www.innohere.com/ir/128549/business.html",
+      "https://www.innohere.com/ir/128549/general.html"
+    ]
   },
   {
     "id": "enterprise-31",
@@ -534,7 +1109,25 @@
     "identitySources": [
       "https://m.zhipin.com/companys/93debddcdcd6d2231H1y2dS4F1E~.html"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "民用航空模型与配件",
+        "Civil aircraft models and accessories"
+      ],
+      "products": [
+        "航模直升机及动力配件",
+        "Model helicopters and power accessories"
+      ],
+      "chain": [
+        "民用航空产品",
+        "Civil aviation products"
+      ]
+    },
+    "profileSources": [
+      "https://m.zhipin.com/companys/93debddcdcd6d2231H1y2dS4F1E~.html",
+      "https://www.zhuhai-hitech.gov.cn/zjgx/gxgk/content/post_3878527.html"
+    ]
   },
   {
     "id": "ziyan",
@@ -551,7 +1144,25 @@
       "https://www.ziyanuas.cn/static/modules/cms/images/logo.svg"
     ],
     "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "民用无人飞行器及应用服务",
+        "Civil uncrewed aircraft and services"
+      ],
+      "products": [
+        "电动无人直升机",
+        "Electric uncrewed helicopters"
+      ],
+      "chain": [
+        "航空器制造",
+        "Aircraft manufacturing"
+      ]
+    },
+    "profileSources": [
+      "https://www.ziyanuas.cn/abouta/about",
+      "https://www.ziyanuas.cn/map"
+    ]
   },
   {
     "id": "enterprise-34",
@@ -575,7 +1186,7 @@
     "sectors": [
       "air"
     ],
-    "website": null,
+    "website": "https://fp10000.com",
     "logo": null,
     "colorLogo": null,
     "darkLogo": null,
@@ -584,6 +1195,24 @@
     "identitySources": [
       "https://m.zhipin.com/companys/c0472def3a912dc51H1y2tq9EVs~.html"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-09",
+    "profile": {
+      "business": [
+        "民用低空数字化应用",
+        "Civil low-altitude digital applications"
+      ],
+      "products": [
+        "无人机应用系统",
+        "Civil drone application systems"
+      ],
+      "chain": [
+        "应用服务",
+        "Application services"
+      ]
+    },
+    "profileSources": [
+      "https://fp10000.com/",
+      "https://fp10000.com/product/"
+    ]
   }
 ]

@@ -1,7 +1,12 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Zhuhai High-Tech Zone;;;;
-FN:珠海高新区招商联络
-ORG:Zhuhai High-Tech Zone
-URL:https://xxgalt.github.io/zhuhai-invest/guide.html
+N:谢;先格;;;
+FN:谢先格
+ORG:珠海高新投资服务有限公司
+TITLE:招商总监
+TEL;TYPE=CELL:+8619919930725
+EMAIL;TYPE=WORK:xiangexie@88.com
+ADR;TYPE=WORK:;;高新区创新发展大厦A栋13楼;珠海;广东;;中国
+ADR;TYPE=WORK:;;南山区中国储能大厦1606室;深圳;广东;;中国
+URL:https://xxgalt.github.io/zhuhai-invest/guide.html#reach
 END:VCARD

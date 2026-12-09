@@ -5,7 +5,7 @@
     "documentNumber": "珠府办〔2025〕8号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/zfgfxwj/content/post_3840921.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-09",
     "effectiveFrom": "2025-12-01",
     "effectiveTo": "2026-12-31",
     "status": "verified",
@@ -35,7 +35,13 @@
         "basis": [
           "自主开展EDA软件研发且实现产业化。按实际EDA研发费用核算，单企年度上限。",
           "Commercialised EDA development. Annual company ceiling on eligible R&D costs."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "实际EDA研发费用",
+            "Eligible EDA R&D spending"
+          ]
+        }
       },
       {
         "id": "mask14",
@@ -63,7 +69,13 @@
         "basis": [
           "完成量产前工程产品全掩膜首轮流片，按首轮费用核算，单企年度上限。采用14nm及以下工艺。",
           "First full-mask engineering run before mass production. Annual company ceiling on tape-out costs. Process node of 14 nm or below."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "14nm及以下首轮全掩膜流片费用",
+            "First full-mask run cost at 14 nm or below"
+          ]
+        }
       },
       {
         "id": "mask",
@@ -91,7 +103,13 @@
         "basis": [
           "完成量产前工程产品全掩膜首轮流片，按首轮费用核算，单企年度上限。一般工艺档位。",
           "First full-mask engineering run before mass production. Annual company ceiling on tape-out costs. Standard process tier."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "首轮全掩膜流片费用",
+            "First full-mask run cost"
+          ]
+        }
       },
       {
         "id": "mpw",
@@ -119,7 +137,13 @@
         "basis": [
           "按企业实际多项目晶圆流片费用核算，单企年度上限。",
           "Annual company ceiling on eligible multi-project wafer costs."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "多项目晶圆流片费用",
+            "MPW run cost"
+          ]
+        }
       }
     ],
     "sectors": [
@@ -163,7 +187,15 @@
         "basis": [
           "单款RISC-V芯片或CPU IP核年销售达200万元，按该款销售额计。每款每年最多200万元，单企每年最多500万元。",
           "Annual sales of one RISC-V chip or CPU IP core reach RMB 2m. Per-product ceiling RMB 2m and company ceiling RMB 5m per year."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "单款RISC-V产品年度销售额",
+            "Annual sales of one eligible RISC-V product"
+          ],
+          "capWan": 200,
+          "minBasisWan": 200
+        }
       },
       {
         "id": "package",
@@ -190,7 +222,13 @@
         "basis": [
           "芯片设计企业委托高新区封装企业进行芯片、模组封装，按封装费核算，单企年度上限。",
           "Annual company ceiling on packaging fees paid by chip designers to zone packaging firms."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "区内合资格封装费",
+            "Eligible local packaging fees"
+          ]
+        }
       },
       {
         "id": "clean",
@@ -246,7 +284,13 @@
         "basis": [
           "规上企业在高新区购置厂房并完成产权登记，以购买价和评估价中较低者核算，单企累计上限。",
           "Above-designated-size firms buying zone premises with registered title. Lower of purchase price and appraisal, cumulative per company."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "实际购价与评估价的较低者",
+            "Lower of purchase price and appraisal"
+          ]
+        }
       }
     ],
     "startBasis": "自印发之日起施行",
@@ -314,7 +358,13 @@
         "basis": [
           "规上企业在区内购置生产办公厂房，完成产权登记，以购买价和评估价较低者核算，单企累计上限。",
           "Above-designated-size buyers with registered title in the zone. Lower of appraisal and purchase price, cumulative per company."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "实际购价与评估价的较低者",
+            "Lower of purchase price and appraisal"
+          ]
+        }
       },
       {
         "id": "park",
@@ -361,7 +411,13 @@
         "basis": [
           "企业在国外申请产品临床试验，按实际境外临床费用计算。",
           "Eligible overseas product trial applications, based on actual overseas clinical expenditure."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "实际境外临床费用",
+            "Overseas clinical expenditure"
+          ]
+        }
       },
       {
         "id": "foreigncert",
@@ -385,7 +441,13 @@
         "basis": [
           "产品新取得境外监管认证并在区内产业化，按注册检验费计，单张证书上限。",
           "New overseas regulatory registration with local industrialisation. Per-certificate ceiling on registration testing costs."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "单张证书的注册检验费用",
+            "Registration testing costs for one certificate"
+          ]
+        }
       },
       {
         "id": "quality",
@@ -501,7 +563,13 @@
         "basis": [
           "基础、工业、安全或平台软件原创攻关并实现产业化，经评审按项目软硬件购置费用核算。",
           "Reviewed commercialisation of original foundational, industrial, security or platform software. Based on project hardware and software purchases."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "项目软硬件购置费用",
+            "Project hardware and software purchases"
+          ]
+        }
       },
       {
         "id": "swplatform",
@@ -524,7 +592,13 @@
         "basis": [
           "符合条件的信息服务业公共技术服务平台，经评审按软硬件购置费用核算。",
           "Reviewed public technical service platforms in information services. Based on hardware and software purchases."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "平台软硬件购置费用",
+            "Platform hardware and software purchases"
+          ]
+        }
       },
       {
         "id": "swcert",
@@ -592,7 +666,13 @@
         "basis": [
           "承担揭榜挂帅攻关任务，按项目设备及软件投入计。",
           "Competitive challenge projects. Eligible project equipment and software investment."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "项目设备和软件投入",
+            "Project equipment and software investment"
+          ]
+        }
       },
       {
         "id": "innovation",
@@ -617,7 +697,13 @@
         "basis": [
           "符合方向的训练场或创新中心，按设备和软件投入核算，累计上限。",
           "Eligible training facilities or innovation centres, based on equipment and software, cumulative cap."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "创新载体设备和软件投入",
+            "Facility equipment and software investment"
+          ]
+        }
       },
       {
         "id": "compute",
@@ -640,7 +726,13 @@
         "basis": [
           "企业购买符合条件的算力服务，按实际支出计，普通企业年度上限。专项总盘子最高5亿元；2026年第六批单企可申领上限50万元。",
           "Eligible compute purchases, ordinary annual company cap. Programme envelope RMB 500m; round six of 2026 capped claims at RMB 500,000 per firm."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "年度合资格算力服务支出",
+            "Eligible annual compute service expenditure"
+          ]
+        }
       },
       {
         "id": "priority",
@@ -663,7 +755,13 @@
         "basis": [
           "新获评国家级单项冠军、专精特新“小巨人”或承担国家级重点项目的企业，按实际算力支出核算。与普通档共享政策资金，按年度核定。",
           "Higher annual tier for newly recognised national champions, Little Giants or national key-project contractors, based on actual compute purchases."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "重点企业年度合资格算力支出",
+            "Eligible annual priority-tier compute costs"
+          ]
+        }
       },
       {
         "id": "model",
@@ -686,7 +784,13 @@
         "basis": [
           "按购买符合条件的大模型服务实际支出计，单企年度累计上限。全市政策总规模最高1亿元。",
           "Eligible model-service expenditure, capped per company per year. Programme envelope RMB 100m."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "年度合资格模型服务支出",
+            "Eligible annual model-service expenditure"
+          ]
+        }
       },
       {
         "id": "modelreg",
@@ -826,7 +930,13 @@
         "basis": [
           "面向数字化转型程度较高的智能车间、智能工厂等项目，按项目投入额核定。",
           "Advanced smart workshops and factories, assessed on eligible project investment."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "核定项目投入额",
+            "Assessed project investment"
+          ]
+        }
       }
     ],
     "supportingSources": [
@@ -890,7 +1000,13 @@
         "basis": [
           "项目备案或获批，固定资产投资≥500万元、设备投资≥200万元（不含税），备案建设期内完工并通过评价。按新设备不含税购置额计，单企（项目）上限。",
           "Filed or approved project, fixed investment ≥RMB 5m and equipment ≥RMB 2m ex-tax. Completion and assessment within the filed period. Based on new equipment purchases ex-tax."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "新设备不含税购置额",
+            "New equipment purchases excluding tax"
+          ]
+        }
       },
       {
         "id": "green",
@@ -919,7 +1035,31 @@
         "basis": [
           "民营工业企业利用自有厂房场地建设分布式光伏或新型储能，固投≥100万元。一般按新设备未税价10%、最高500万元；符合产业链合作采购的相应项目上浮5个百分点、最高800万元。",
           "Private industrial firms using their own site for distributed PV or new storage, fixed investment ≥RMB 1m. Base tier 10% of new equipment ex-tax, up to RMB 5m. Qualifying supply-chain procurement raises this to 15%, up to RMB 8m."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "新设备不含税购置额",
+            "Eligible new equipment purchases excluding tax"
+          ],
+          "tiers": [
+            {
+              "name": [
+                "一般绿色改造",
+                "Standard green investment"
+              ],
+              "ratePercent": 10,
+              "capWan": 500
+            },
+            {
+              "name": [
+                "符合产业链协同采购条件",
+                "Qualifying collaborative procurement"
+              ],
+              "ratePercent": 15,
+              "capWan": 800
+            }
+          ]
+        }
       },
       {
         "id": "digital",
@@ -948,7 +1088,13 @@
         "basis": [
           "数字化改造项目未税总投资达到300万元，按审定新增数字化投入核算，涵盖符合条件的软件、云服务及工业采集控制设备。",
           "Digital project investment ≥RMB 3m ex-tax. Assessed incremental spending on eligible software, cloud and industrial data/control equipment."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "审定新增数字化转型费用",
+            "Assessed incremental digital spending"
+          ]
+        }
       },
       {
         "id": "centre",
@@ -985,7 +1131,14 @@
         "basis": [
           "依托已认定市级企业技术中心建设研发试验项目，按计入固定资产的研发设备未税总额计，每项目20万至50万元。",
           "Recognised municipal enterprise technology centres. Capitalised R&D equipment ex-tax for research and testing projects. RMB 200,000–500,000 per project."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "计入固定资产的研发设备不含税金额",
+            "Capitalised research equipment excluding tax"
+          ],
+          "minAwardWan": 20
+        }
       }
     ],
     "sectors": [
@@ -1001,7 +1154,7 @@
     "documentNumber": "珠府〔2024〕45号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/fggw/ztfl/gyjt/content/post_3673601.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-09",
     "effectiveFrom": "2024-06-12",
     "effectiveTo": "2026-12-31",
     "status": "verified",
@@ -1125,7 +1278,13 @@
         "basis": [
           "在本地测试场地开展试飞、测试验证的低空制造企业，按实际试飞服务费用核算，单企年度上限。",
           "Local test-site services for aviation manufacturers, based on actual flight-test fees, annual company cap."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "年度实际试飞服务费用",
+            "Annual flight-testing services"
+          ]
+        }
       },
       {
         "id": "airinfra",
@@ -1149,7 +1308,13 @@
         "basis": [
           "投资珠海航线所需起降设施并实际运营满一年；按合格固投核算，剔除购租场地、航空器及软件系统，单企年度上限。",
           "Eligible local landing facilities in operation for at least one year. Fixed investment excludes land, aircraft and software; capped annually per company."
-        ]
+        ],
+        "estimate": {
+          "basis": [
+            "剔除场地、航空器及软件后的合资格固定资产投入",
+            "Eligible fixed investment excluding site, aircraft and software"
+          ]
+        }
       },
       {
         "id": "airservice",
@@ -1423,7 +1588,13 @@
           "按规上企业年产值或营收5000万元档、同比增速超过10%的条件核对；以同比增量为基数，单企年度上限。",
           "Check the RMB 50m annual output or revenue threshold and growth above 10%. Based on the year-on-year increase, capped annually per company."
         ],
-        "minRevenueWan": 5000
+        "minRevenueWan": 5000,
+        "estimate": {
+          "basis": [
+            "年产值或营收同比增量",
+            "Annual increase in output or revenue"
+          ]
+        }
       },
       {
         "id": "firstscale",

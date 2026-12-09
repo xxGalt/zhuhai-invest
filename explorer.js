@@ -54,11 +54,15 @@
         }
         cell.append(mark);
       }else cell.className='brand-text';
-      cell.append(name);list.append(cell);
+      const trigger=el('button',{type:'button',class:'brand-trigger'});
+      trigger.append(...cell.childNodes,name);
+      trigger.onclick=()=>document.dispatchEvent(new CustomEvent('guide:opencompany',{detail:item}));
+      cell.append(trigger);list.append(cell);
     }
     return list;
   };
   function mountBrands(enterprises){
+    document.dispatchEvent(new CustomEvent('guide:directory',{detail:enterprises}));
     const group=i=>enterprises.filter(x=>x.sectors.includes(rosterOrder[i]));
     const root=document.querySelector('#indCompanies');
     if(root){
@@ -87,7 +91,8 @@
       if(performance.now()>=wheelHoldUntil || e.ctrlKey || !document.documentElement.matches('.deck,.fullpage'))return;
       wheelHoldUntil=performance.now()+220;e.preventDefault();e.stopImmediatePropagation();
     },{capture:true,passive:false});
-    let sector='ic',level='',stage='',topic='',revenue='',opening=null,restore=null;
+    const initial=new URL(location.href).searchParams;
+    let sector=initial.get('policy')==='general'?'general':rosterOrder.includes(initial.get('sector'))?initial.get('sector'):'ic',level='',stage='',topic='',revenue='',opening=null,restore=null;
     const close=()=>{if(pane.open)pane.close()};
     pane.addEventListener('close',()=>{
       opening=null;wheelHoldUntil=performance.now()+220;document.documentElement.classList.remove('policy-open');
@@ -98,6 +103,28 @@
       if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close();
     });
     function line(label,value){return el('div',{class:'policy-line'},el('dt',{},t(label)),el('dd',{},value))}
+    function calculator(m){
+      const box=el('div',{class:'estimate'}),label=el('label',{},t(m.estimate.basis)+' · '+t('万元人民币|RMB 10,000'));
+      const input=el('input',{type:'number',min:'0',step:'any',inputmode:'decimal',placeholder:'0.00'});
+      const result=el('output',{'aria-live':'polite'});label.append(input);
+      box.append(el('h5',{},t('理论奖补上限测算|Estimate the award ceiling')),label);
+      let tier;
+      if(m.estimate.tiers){tier=el('select',{'aria-label':t('适用档位|Applicable tier')});
+        m.estimate.tiers.forEach((v,i)=>tier.append(el('option',{value:i},t(v.name))));box.append(tier)}
+      function compute(){
+        result.textContent='';
+        if(!current(m)||!input.value||!input.validity.valid)return;
+        const n=input.valueAsNumber,opt=tier?m.estimate.tiers[Number(tier.value)]:m;
+        if(!Number.isFinite(n)||n<0)return;
+        const max=Math.min(m.estimate.capWan??opt.capWan,n*opt.ratePercent/100);
+        if(n<(m.estimate.minBasisWan||0)){result.textContent=t('低于本条款的计算基数门槛|Below this measure’s qualifying base');return}
+        if(max<(m.estimate.minAwardWan||0)){result.textContent=t('低于文件列明的奖补金额区间，需单独核定|Below the stated award range; assessment required');return}
+        result.textContent=t('理论上限 |Theoretical cap ')+new Intl.NumberFormat(isEn()?'en':'zh-CN',{style:'currency',currency:'CNY',maximumFractionDigits:2}).format(Math.floor(max*1000000+.000001)/100);
+      }
+      input.oninput=compute;if(tier)tier.onchange=compute;
+      box.append(result,el('small',{},t('仅对输入的合资格基数按条款估算。单企年度或累计剩余额度、申报资格、批次、评审及实际兑付另行核定。|Estimate for the eligible base entered. Remaining annual or cumulative allowance, eligibility, application round, approval and payment require separate assessment.')));
+      return box;
+    }
     function detail(m){
       const state=status(m.doc), dl=el('dl');
       dl.append(line('适用主体|Who can apply',t(m.doc.eligibility)));
@@ -106,7 +133,10 @@
       dl.append(line('条件与计算口径|Conditions & calculation',t(m.basis)));
       const from=m.doc.effectiveFrom||t('自印发之日|Date of issue');
       dl.append(line('有效期|Validity',m.doc.effectiveTo?from+' — '+m.doc.effectiveTo:t('有效期限待正式文件确认|Dates pending verification')));
-      return el('article',{class:'policy-clause'},el('small',{},t(levels[m.doc.level])+' · '+t(statuses[state])),el('h4',{},t(m.title)),dl);
+      dl.append(line('申报窗口|Application window',m.doc.id==='zsoft'?t('已核实的2026批次已截止。|The verified 2026 round has closed.'):t('当前受理窗口待核对当期通知。|Check the current call for an open application window.')));
+      const article=el('article',{class:'policy-clause'},el('small',{},t(levels[m.doc.level])+' · '+t(statuses[state])),el('h4',{},t(m.title)),dl);
+      if(m.estimate&&current(m)&&!printing)article.append(calculator(m));
+      return article;
     }
     function open(label,items,extra=''){
       if(!pane.open)restore=document.activeElement;
@@ -136,7 +166,10 @@
       const nav=el('nav',{class:'px-nav','aria-label':t('产业政策分类|Policy sectors')});
       Object.entries(profiles).forEach(([id,profile])=>{
         const b=button(t(profile[0]),()=>{
-          sector=id;level=stage=topic=revenue='';render();
+          sector=id;level=stage=topic=revenue='';
+          if(id!=='general'&&typeof selectSector==='function')selectSector(rosterOrder.indexOf(id));
+          else if(id==='general'){const link=new URL(location.href);link.searchParams.set('policy','general');history.replaceState(null,'',link)}
+          render();document.dispatchEvent(new Event('guide:context'));
           const target=shell.querySelector('[aria-pressed="true"]');target.focus({preventScroll:true});
           if(nav.clientWidth<nav.scrollWidth)target.scrollIntoView({block:'nearest',inline:'nearest'});
         });
@@ -192,14 +225,26 @@
       const oldScroll=shell.querySelector('.px-nav')?.scrollLeft||0;
       shell.replaceChildren(el('div',{class:'px-eyebrow'},'INDUSTRIAL POLICY EXPLORER'),el('div',{class:'px-layout'},nav,body));nav.scrollLeft=oldScroll;
     }
+    let printing=false;
     function printAll(){
+      printing=true;
       print.replaceChildren();
       Object.entries(profiles).forEach(([id,p])=>{
         const list=all.filter(m=>m.sectors.includes(id)&&status(m.doc)!=='expired');
         print.append(el('h3',{},t(p[0])),...list.map(detail));
         if(id==='general')print.append(el('p',{},t(capital)));
-      });
+      });printing=false;
     }
+    document.addEventListener('guide:sector',e=>{
+      if(e.detail!==sector){sector=e.detail;level=stage=topic=revenue='';render()}
+    });
+    document.addEventListener('guide:history',()=>{
+      if(new URL(location.href).searchParams.get('policy')==='general'){sector='general';level=stage=topic=revenue='';render()}
+    });
+    document.addEventListener('guide:policyrequest',e=>{
+      const record=all.find(m=>m.id===e.detail&&m.sectors.includes(sector)&&status(m.doc)!=='expired');
+      if(record)open(record.title,[record]);
+    });
     render();printAll();fallback.replaceWith(shell,print);
     new MutationObserver(()=>{render();printAll();if(opening)open(opening.label,opening.items,opening.extra)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
     let day=today();const refresh=()=>{const now=today();if(now===day)return;day=now;if(pane.open)close();render();printAll()};
