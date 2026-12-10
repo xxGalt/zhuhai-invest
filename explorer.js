@@ -158,13 +158,8 @@
       return select;
     }
     const capital='产业基金按市场化股权投资机制对接，项目需经过尽调和投资决策。基金规模单列于资本章节。|Industry funds invest equity following due diligence and investment approval. Fund size is shown separately in the capital section.';
-    function render(){
-      const p=profiles[sector];
-      const lookup=all.filter(m=>m.sectors.includes(sector)&&status(m.doc)!=='expired');
-      const matches=lookup.filter(m=>(!level||m.doc.level===level)&&(stage===''||m.stage===Number(stage))&&(!topic||m.topic===topic)&&
-        (!revenue||!m.minRevenueWan||Number(revenue)>m.minRevenueWan||(Number(revenue)===m.minRevenueWan&&!m.strictMinimum)));
-      const nav=el('nav',{class:'px-nav','aria-label':t('产业政策分类|Policy sectors')});
-      Object.entries(profiles).forEach(([id,profile])=>{
+    const nav=el('nav',{class:'px-nav'});
+    Object.entries(profiles).forEach(([id,profile])=>{
         const b=button(t(profile[0]),()=>{
           sector=id;level=stage=topic=revenue='';
           if(id!=='general'&&typeof selectSector==='function')selectSector(rosterOrder.indexOf(id));
@@ -173,10 +168,35 @@
           const target=shell.querySelector('[aria-pressed="true"]');target.focus({preventScroll:true});
           if(nav.clientWidth<nav.scrollWidth)target.scrollIntoView({block:'nearest',inline:'nearest'});
         });
-        b.dataset.id=id;b.setAttribute('aria-pressed',String(id===sector));nav.append(b);
+        b.dataset.id=id;nav.append(b);
       });
-      const body=el('div',{class:'px-body'}),head=el('div',{class:'px-head'},el('h3',{},t(p[0])));
-      const filters=el('div',{class:'px-filters'},choice('政策层级|Level',levels,level,v=>level=v,'level'),choice('发展阶段|Stage',stages,stage,v=>stage=v,'stage'),choice('扶持方向|Topic',topics,topic,v=>topic=v,'topic'));
+    const levelGroup=el('div',{class:'policy-level',role:'group'});
+    for(const id of ['',...Object.keys(levels)]){
+      const b=button('',()=>{level=id;render()});
+      b.dataset.level=id;levelGroup.append(b);
+    }
+    const layout=el('div',{class:'px-layout'},nav),bodyHost=el('div',{class:'px-body'});
+    layout.append(bodyHost);shell.append(el('div',{class:'px-eyebrow'},'INDUSTRIAL POLICY EXPLORER'),layout);
+    const stableFilters=el('div',{class:'px-filters'},levelGroup);
+    function render(){
+      const p=profiles[sector];
+      const lookup=all.filter(m=>m.sectors.includes(sector)&&status(m.doc)!=='expired');
+      const matches=lookup.filter(m=>(!level||m.doc.level===level)&&(stage===''||m.stage===Number(stage))&&(!topic||m.topic===topic)&&
+        (!revenue||!m.minRevenueWan||Number(revenue)>m.minRevenueWan||(Number(revenue)===m.minRevenueWan&&!m.strictMinimum)));
+      nav.setAttribute('aria-label',t('产业政策分类|Policy sectors'));
+      for(const b of nav.querySelectorAll('button')){
+        b.textContent=t(profiles[b.dataset.id][0]);
+        b.setAttribute('aria-pressed',String(b.dataset.id===sector));
+      }
+      levelGroup.setAttribute('aria-label',t('政策层级|Policy level'));
+      for(const b of levelGroup.querySelectorAll('button')){
+        b.textContent=t(levels[b.dataset.level]||'全部层级|All levels');
+        b.setAttribute('aria-pressed',String(b.dataset.level===level));
+      }
+      const body=document.createDocumentFragment(),head=el('div',{class:'px-head'},el('h3',{},t(p[0])));
+      const filters=stableFilters;
+      filters.querySelectorAll('select').forEach(s=>s.remove());
+      filters.append(choice('发展阶段|Stage',stages,stage,v=>stage=v,'stage'),choice('扶持方向|Topic',topics,topic,v=>topic=v,'topic'));
       if(sector==='sw')filters.append(choice('年营收|Annual revenue',{'4999':'低于5000万元|Below RMB 50m','10000':'5000万至1亿元|RMB 50m–100m','10001':'超过1亿元|Above RMB 100m'},revenue,v=>revenue=v,'revenue'));
       const cards=el('div',{class:'px-kpis'});
       const preferred=features[sector].map(id=>matches.find(m=>m.id===id));
@@ -206,7 +226,9 @@
       });matrix.append(rows);
       const entries=el('details',{class:'px-list'},el('summary',{},t('查看匹配条款|View matching measures')+' ('+matches.length+')'));
       matches.forEach(m=>entries.append(button(t(m.title)+' · '+t(statuses[status(m.doc)]),()=>open(m.title,[m]))));
-      body.append(head,filters);
+      if(!bodyHost.contains(filters))bodyHost.append(filters);
+      const oldHead=bodyHost.querySelector('.px-head');if(oldHead)oldHead.remove();
+      bodyHost.prepend(head);while(filters.nextElementSibling)filters.nextElementSibling.remove();
       if(cards.childElementCount)body.append(cards);
       if(!matches.length)body.append(el('p',{role:'status'},t('当前条件下没有已收录的匹配条款。|No recorded measure matches these filters.')));
       body.append(el('h4',{},t(p[1])),chart);
@@ -222,8 +244,9 @@
         if(matches.some(m=>m.id==='hitech'))body.append(el('p',{class:'px-qual'},t('独立资质类别|Independent qualifications')+' · '+qualifications.map(t).join(' / ')));
       }
       body.append(matrix,entries);
-      const oldScroll=shell.querySelector('.px-nav')?.scrollLeft||0;
-      shell.replaceChildren(el('div',{class:'px-eyebrow'},'INDUSTRIAL POLICY EXPLORER'),el('div',{class:'px-layout'},nav,body));nav.scrollLeft=oldScroll;
+      bodyHost.append(body);
+      document.dispatchEvent(new Event('guide:controls'));
+
     }
     let printing=false;
     function printAll(){
@@ -246,6 +269,7 @@
       if(record)open(record.title,[record]);
     });
     render();printAll();fallback.replaceWith(shell,print);
+    document.dispatchEvent(new Event('guide:controls'));
     new MutationObserver(()=>{render();printAll();if(opening)open(opening.label,opening.items,opening.extra)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
     let day=today();const refresh=()=>{const now=today();if(now===day)return;day=now;if(pane.open)close();render();printAll()};
     addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',refresh);setInterval(refresh,60000);

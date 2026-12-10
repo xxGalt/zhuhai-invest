@@ -7,13 +7,13 @@
       "ic"
     ],
     "website": "https://www.allwinnertech.com",
-    "logo": "assets/logos/allwinner.png",
-    "colorLogo": null,
-    "darkLogo": "assets/logos/allwinner.png",
+    "logo": "assets/logos/allwinner-white.svg",
+    "colorLogo": "assets/logos/allwinner-color.svg",
+    "darkLogo": "assets/logos/allwinner-white.svg",
     "sources": [
       "https://www.allwinnertech.com/uploads/banner_source/2026092117131206.png"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -32,7 +32,9 @@
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-08-26/1225504259.PDF#page=9",
       "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF#page=11"
-    ]
+    ],
+    "logoSource": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "actions",
@@ -42,14 +44,14 @@
       "ic"
     ],
     "website": "https://www.actionstech.com",
-    "logo": "assets/logos/actions.png",
-    "colorLogo": "assets/logos/actions-color.png",
-    "darkLogo": "assets/logos/actions.png",
+    "logo": "assets/logos/actions-white.svg",
+    "colorLogo": "assets/logos/actions-color.svg",
+    "darkLogo": "assets/logos/actions-white.svg",
     "sources": [
       "https://www.actionstech.com/res/202401/16/ffa8008b8f90a1ad.png",
       "https://www.actionstech.com/res/202112/21/2540921d36889d1a.png"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -72,7 +74,9 @@
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-03-30/1225049383.PDF#page=3",
       "https://static.cninfo.com.cn/finalpage/2025-03-31/1222962256.PDF#page=3"
-    ]
+    ],
+    "logoSource": "https://www.actionstech.com/res/202112/21/2540921d36889d1a.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "injoinic",
@@ -82,14 +86,14 @@
       "ic"
     ],
     "website": "https://www.injoinic.com",
-    "logo": "assets/logos/injoinic.png",
-    "colorLogo": "assets/logos/injoinic.png",
-    "darkLogo": null,
+    "logo": "assets/logos/injoinic-white.svg",
+    "colorLogo": "assets/logos/injoinic-color.svg",
+    "darkLogo": "assets/logos/injoinic-white.svg",
     "sources": [
       "用户提供的4.0企业标识附件",
       "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5A001239F234EF72E0653A68DD0E9B18"
     ],
-    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -108,7 +112,9 @@
         "集团总部在深圳，在珠海设有研发团队。",
         "The Shenzhen-headquartered group has an R&D presence in Zhuhai."
       ]
-    }
+    },
+    "logoSource": "用户提供的4.0企业标识附件 · https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5A001239F234EF72E0653A68DD0E9B18",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-04",
@@ -118,14 +124,14 @@
       "ic"
     ],
     "website": "https://www.starmask.cn",
-    "logo": "assets/logos/starmask.png",
-    "colorLogo": "assets/logos/starmask.png",
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-04-white.svg",
+    "colorLogo": "assets/logos/enterprise-04-color.svg",
+    "darkLogo": "assets/logos/enterprise-04-white.svg",
     "sources": [
       "用户提供的4.0企业标识附件",
       "https://www.starmask.cn/about/subsidiary.html"
     ],
-    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://permit.mee.gov.cn/register/library/registerShow.vm?enterid=06968e27-756d-4020-acaa-85b8e84d4993"
     ],
@@ -147,7 +153,9 @@
         "深圳集团的珠海子公司注册于唐家湾，承担掩模版制造基地和研发中心项目。",
         "The Shenzhen group’s Tangjiawan subsidiary is responsible for the photomask manufacturing base and R&D centre projects."
       ]
-    }
+    },
+    "logoSource": "用户提供的4.0企业标识附件 · https://www.starmask.cn/about/subsidiary.html",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "sitech",
@@ -157,14 +165,14 @@
       "ic"
     ],
     "website": "https://www.pncs.cn",
-    "logo": "assets/logos/sitech.svg",
+    "logo": "assets/logos/sitech-white.svg",
     "colorLogo": "assets/logos/sitech-color.svg",
-    "darkLogo": "assets/logos/sitech.svg",
+    "darkLogo": "assets/logos/sitech-white.svg",
     "sources": [
       "https://www.pncs.cn/skin/images/logo.svg",
       "https://www.pncs.cn/skin/images/logoon.svg"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -183,7 +191,9 @@
     "profileSources": [
       "https://www.pncs.cn/",
       "https://basic.10jqka.com.cn/603690/operate.html"
-    ]
+    ],
+    "logoSource": "https://www.pncs.cn/skin/images/logoon.svg",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "innoscience",
@@ -193,13 +203,13 @@
       "ic"
     ],
     "website": "https://www.innoscience.com",
-    "logo": "assets/logos/innoscience.svg",
-    "colorLogo": null,
-    "darkLogo": "assets/logos/innoscience.svg",
+    "logo": "assets/logos/innoscience-white.svg",
+    "colorLogo": "assets/logos/innoscience-color.svg",
+    "darkLogo": "assets/logos/innoscience-white.svg",
     "sources": [
       "https://www.innoscience.com/img/common/logo.svg"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -222,7 +232,9 @@
     "profileSources": [
       "https://www.innoscience.com/cn/about-us/global-presence",
       "https://www.innoscience.com/cn/about-us"
-    ]
+    ],
+    "logoSource": "https://www.innoscience.com/img/common/logo.svg · 珠海高新区营商环境推介（2026年11月版），第30页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-07",
@@ -233,14 +245,14 @@
       "optics"
     ],
     "website": "https://www.hxfoundry.com",
-    "logo": "assets/logos/hxfoundry.png",
-    "colorLogo": "assets/logos/hxfoundry.png",
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-07-white.svg",
+    "colorLogo": "assets/logos/enterprise-07-color.svg",
+    "darkLogo": "assets/logos/enterprise-07-white.svg",
     "sources": [
       "用户提供的4.0企业标识附件",
       "https://www.hxfoundry.com/about/"
     ],
-    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://www.hxfoundry.com/about/"
     ],
@@ -262,7 +274,9 @@
         "位于唐家湾科新二路88号，高新区集成电路产业园。",
         "Located at 88 Kexin Second Road in the zone’s IC industrial park."
       ]
-    }
+    },
+    "logoSource": "用户提供的4.0企业标识附件 · https://www.hxfoundry.com/about/",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "maxwell",
@@ -272,14 +286,14 @@
       "ic"
     ],
     "website": "https://www.maxwell-gp.com",
-    "logo": "assets/logos/maxwell.png",
-    "colorLogo": "assets/logos/maxwell-color.png",
-    "darkLogo": "assets/logos/maxwell.png",
+    "logo": "assets/logos/maxwell-white.svg",
+    "colorLogo": "assets/logos/maxwell-color.svg",
+    "darkLogo": "assets/logos/maxwell-white.svg",
     "sources": [
       "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo.png",
       "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo_hid.png"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -302,7 +316,9 @@
     "profileSources": [
       "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-25/697885bd-023f-4a37-a903-b69d4d267438.PDF#page=27",
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/52da9817-c743-4a53-b653-ab57af2f031e.PDF#page=46"
-    ]
+    ],
+    "logoSource": "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo_hid.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "afrlaser",
@@ -312,14 +328,14 @@
       "optics"
     ],
     "website": "https://www.afrlaser.com",
-    "logo": "assets/logos/afrlaser.png",
-    "colorLogo": "assets/logos/afrlaser-color.png",
-    "darkLogo": "assets/logos/afrlaser.png",
+    "logo": "assets/logos/afrlaser-white.svg",
+    "colorLogo": "assets/logos/afrlaser-color.svg",
+    "darkLogo": "assets/logos/afrlaser-white.svg",
     "sources": [
       "https://www.afrlaser.com/uploads/upload/20260224/20260224/d477eceab4eec387bf83b99d92657636.png",
       "https://www.afrlaser.com/uploads/upload/20260224/20260224/d198712531b7ee2bc50d6748aaf6aa6f.png"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -338,7 +354,9 @@
     "profileSources": [
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-18/e9a7ec98-7799-4f3c-a082-59b1f17fc2bb.PDF#page=12",
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-24/e150dcd2-6ab1-49f2-be50-c1525a3230ae.PDF#page=2"
-    ]
+    ],
+    "logoSource": "https://www.afrlaser.com/uploads/upload/20260224/20260224/d477eceab4eec387bf83b99d92657636.png · https://www.afrlaser.com/uploads/upload/20260224/20260224/d198712531b7ee2bc50d6748aaf6aa6f.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-10",
@@ -348,14 +366,14 @@
       "optics"
     ],
     "website": "https://www.triple-stone.cn",
-    "logo": "assets/logos/triple-stone.png",
-    "colorLogo": "assets/logos/triple-stone.png",
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-10-white.svg",
+    "colorLogo": "assets/logos/enterprise-10-color.svg",
+    "darkLogo": "assets/logos/enterprise-10-white.svg",
     "sources": [
       "用户提供的4.0企业标识附件",
       "https://www.triple-stone.cn/about.html"
     ],
-    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://jy.tfswufe.edu.cn/home/index/employDetail/mcit/MDAwMDAwMDAwMJG6n3_Ed6imi4qQsMOentyKuLayyWHRoslkzdGLeKKvjqaBh8WefduOpIyww6Bs1ZC6mdOzhtGnsnOeow.html"
     ],
@@ -377,7 +395,9 @@
         "企业官网将珠海列为总部、核心工程及制造基地。",
         "The company lists Zhuhai as its headquarters, core engineering and manufacturing base."
       ]
-    }
+    },
+    "logoSource": "用户提供的4.0企业标识附件 · https://www.triple-stone.cn/about.html",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-11",
@@ -387,14 +407,14 @@
       "optics"
     ],
     "website": null,
-    "logo": "assets/logos/dt-wafer.png",
-    "colorLogo": "assets/logos/dt-wafer.png",
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-11-white.svg",
+    "colorLogo": "assets/logos/enterprise-11-color.svg",
+    "darkLogo": "assets/logos/enterprise-11-white.svg",
     "sources": [
       "用户提供的4.0企业标识附件",
       "https://www.zhuhai.gov.cn/xw/xwzx/gqdt/content/post_3958575.html"
     ],
-    "rights": "用户提供的企业品牌原图，按本次公开招商指南要求用于企业识别；保留原配色和比例。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-22/ec05f62c-081f-4038-a228-735eb1e4f0d9.PDF#page=5"
     ],
@@ -416,7 +436,9 @@
         "金鼎工业片区设有生产基地，2026年11月新厂落成扩产。",
         "Production is based in Jinding. Its new factory opened in November 2026."
       ]
-    }
+    },
+    "logoSource": "用户提供的4.0企业标识附件 · https://www.zhuhai.gov.cn/xw/xwzx/gqdt/content/post_3958575.html",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-12",
@@ -426,11 +448,11 @@
       "med"
     ],
     "website": null,
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-12-white.svg",
+    "colorLogo": "assets/logos/enterprise-12-color.svg",
+    "darkLogo": "assets/logos/enterprise-12-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://job.bitzh.edu.cn/index.php/web/Index/news-detail?id=1415"
     ],
@@ -456,7 +478,9 @@
     "profileSources": [
       "https://www.legendcapitalco.com/uploads/files/20260106/de7e1f7b4f4f75ab2bb11d5ed80f6290.pdf#page=18",
       "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3735/post_3735145.html"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第30页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "eswinmed",
@@ -493,7 +517,9 @@
     "profileSources": [
       "https://www.essex.com.cn/about/?lang=cn",
       "https://www.essexbio.com/?lang=cn"
-    ]
+    ],
+    "logoSource": "https://www.essex.com.cn/u_file/photo/20220818/1486726f48.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "jafron",
@@ -503,11 +529,11 @@
       "med"
     ],
     "website": "https://www.jafron.com",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/jafron-white.svg",
+    "colorLogo": "assets/logos/jafron-color.svg",
+    "darkLogo": "assets/logos/jafron-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -525,7 +551,9 @@
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/enpage/300529_1.pdf"
-    ]
+    ],
+    "logoSource": "https://static.cninfo.com.cn/finalpage/2025-04-16/1223100821.PDF",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-15",
@@ -535,11 +563,11 @@
       "med"
     ],
     "website": null,
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-15-white.svg",
+    "colorLogo": "assets/logos/enterprise-15-color.svg",
+    "darkLogo": "assets/logos/enterprise-15-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [],
     "lastChecked": "2026-12-09",
     "profile": {
@@ -563,7 +591,9 @@
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189061.PDF#page=1",
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-25/ba1fff73-6435-4b1b-960e-10ce23ff1301.PDF#page=1"
-    ]
+    ],
+    "logoSource": "https://www.blt.com.cn/baolaite/upload//B34E09BE-07CC-4056-9328-B265B1E72B43.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "pusheng",
@@ -573,14 +603,14 @@
       "med"
     ],
     "website": "https://www.pusenmedical.com",
-    "logo": "assets/logos/pusheng.png",
-    "colorLogo": "assets/logos/pusheng-color.png",
-    "darkLogo": "assets/logos/pusheng.png",
+    "logo": "assets/logos/pusheng-white.svg",
+    "colorLogo": "assets/logos/pusheng-color.svg",
+    "darkLogo": "assets/logos/pusheng-white.svg",
     "sources": [
       "https://www.pusenmedical.com/images/logo_on.png",
       "https://www.pusenmedical.com/images/logo.png"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -603,7 +633,9 @@
     "profileSources": [
       "https://www.pusenmedical.com/",
       "https://www.pusenmedical.com/about.html"
-    ]
+    ],
+    "logoSource": "https://www.pusenmedical.com/images/logo.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-17",
@@ -613,11 +645,11 @@
       "sw"
     ],
     "website": "https://www.ksyun.com",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-17-white.svg",
+    "colorLogo": "assets/logos/enterprise-17-color.svg",
+    "darkLogo": "assets/logos/enterprise-17-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -636,7 +668,9 @@
     "profileSources": [
       "https://www.ksyun.com/ns/about.html",
       "https://www.ksyun.com/"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第16页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "unigroup",
@@ -646,13 +680,13 @@
       "sw"
     ],
     "website": "https://www.unigroup.com.cn",
-    "logo": "assets/logos/unigroup.png",
-    "colorLogo": "assets/logos/unigroup.png",
-    "darkLogo": null,
+    "logo": "assets/logos/unigroup-white.svg",
+    "colorLogo": "assets/logos/unigroup-color.svg",
+    "darkLogo": "assets/logos/unigroup-white.svg",
     "sources": [
       "https://www.unigroup.com.cn/assets/images/logo.png"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -671,7 +705,9 @@
     "profileSources": [
       "https://www.unigroup.com.cn/",
       "https://gwnew.unigroup.com.cn/"
-    ]
+    ],
+    "logoSource": "https://www.unigroup.com.cn/assets/images/logo.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "ygsoft",
@@ -681,11 +717,11 @@
       "sw"
     ],
     "website": "https://www.ygsoft.com",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/ygsoft-white.svg",
+    "colorLogo": "assets/logos/ygsoft-color.svg",
+    "darkLogo": "assets/logos/ygsoft-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -704,7 +740,9 @@
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945905.PDF#page=11",
       "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945909.PDF#page=1"
-    ]
+    ],
+    "logoSource": "https://www.ygsoft.com/images/logo.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "sct",
@@ -714,11 +752,11 @@
       "sw"
     ],
     "website": "https://www.sgsg.cc",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/sct-white.svg",
+    "colorLogo": "assets/logos/sct-color.svg",
+    "darkLogo": "assets/logos/sct-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -741,7 +779,9 @@
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091277.PDF#page=1",
       "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091278.PDF#page=93"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第16页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-21",
@@ -751,11 +791,11 @@
       "sw"
     ],
     "website": "https://www.itl.com.cn",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-21-white.svg",
+    "colorLogo": "assets/logos/enterprise-21-color.svg",
+    "darkLogo": "assets/logos/enterprise-21-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://www.zhuhai.gov.cn/xw/gsgg/content/post_3936009.html"
     ],
@@ -777,7 +817,9 @@
     "profileSources": [
       "https://www.itl.com.cn/",
       "https://www.itl.com.cn/about_itl"
-    ]
+    ],
+    "logoSource": "https://www.itl.com.cn/Public/Uploads/uploadfile/images/20231011/2023guanwanglogoyuanseRGB_huaban1.svg",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "cyg",
@@ -787,11 +829,11 @@
       "energy"
     ],
     "website": "https://www.cyg.com",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/cyg-white.svg",
+    "colorLogo": "assets/logos/cyg-color.svg",
+    "darkLogo": "assets/logos/cyg-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -810,7 +852,9 @@
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597315.PDF#page=10",
       "https://static.cninfo.com.cn/finalpage/2025-09-13/1224657195.PDF#page=12"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第17页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "ut",
@@ -820,13 +864,13 @@
       "energy"
     ],
     "website": "https://www.ut.com.cn",
-    "logo": "assets/logos/ut.svg",
-    "colorLogo": null,
-    "darkLogo": "assets/logos/ut.svg",
+    "logo": "assets/logos/ut-white.svg",
+    "colorLogo": "assets/logos/ut-color.svg",
+    "darkLogo": "assets/logos/ut-white.svg",
     "sources": [
       "https://www.ut.com.cn/public/static/modules/cms/images/x-f-logo.svg"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -845,7 +889,9 @@
     "profileSources": [
       "https://www.ut.com.cn/",
       "https://portal-oss.zhiye.com/605866/resource/1df55970-37d6-44c0-b6a0-de04748d3524.html"
-    ]
+    ],
+    "logoSource": "https://www.ut.com.cn/public/static/modules/cms/images/logo.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "abb",
@@ -855,11 +901,11 @@
       "ai"
     ],
     "website": "https://www.abb.com/global/en",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/abb-white.svg",
+    "colorLogo": "assets/logos/abb-color.svg",
+    "darkLogo": "assets/logos/abb-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -878,7 +924,9 @@
     "profileSources": [
       "https://new.abb.com/cn/about/businesses",
       "https://new.abb.com/cn"
-    ]
+    ],
+    "logoSource": "https://commons.wikimedia.org/wiki/File:ABB_logo.svg · Original ABB corporate vector: https://www07.abb.com/cdn/img/abb-logo-33px.svg",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "yunzhou",
@@ -888,13 +936,13 @@
       "ai"
     ],
     "website": "https://www.yunzhou-tech.com",
-    "logo": "assets/logos/yunzhou.png",
-    "colorLogo": "assets/logos/yunzhou.png",
-    "darkLogo": null,
+    "logo": "assets/logos/yunzhou-white.svg",
+    "colorLogo": "assets/logos/yunzhou-color.svg",
+    "darkLogo": "assets/logos/yunzhou-white.svg",
     "sources": [
       "https://www.yunzhou-tech.com/uploads/image/20220303/20220303093959_2123.png"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -917,7 +965,9 @@
     "profileSources": [
       "https://www.yunzhou-tech.com/",
       "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/002208_20260624_PEZK.pdf#page=125"
-    ]
+    ],
+    "logoSource": "https://www.yunzhou-tech.com/uploads/image/20220303/20220303093959_2123.png",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-26",
@@ -942,11 +992,11 @@
       "ai"
     ],
     "website": "https://www.raysharp.cn",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/raysharp-white.svg",
+    "colorLogo": "assets/logos/raysharp-color.svg",
+    "darkLogo": "assets/logos/raysharp-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -969,7 +1019,9 @@
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251338.PDF#page=1",
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/c481b6af-91a0-4686-b397-d5e340babf35.PDF#page=1"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第18页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-28",
@@ -1001,7 +1053,9 @@
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-08-24/1225491126.PDF"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-29",
@@ -1011,11 +1065,11 @@
       "air"
     ],
     "website": "https://www.eeasytech.com",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-29-white.svg",
+    "colorLogo": "assets/logos/enterprise-29-color.svg",
+    "darkLogo": "assets/logos/enterprise-29-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://www.zhaopin.com/companydetail/CZ514498430.htm"
     ],
@@ -1037,7 +1091,9 @@
     "profileSources": [
       "https://www.eeasytech.com/about.html",
       "https://www.eeasytech.com/"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-30",
@@ -1047,11 +1103,11 @@
       "air"
     ],
     "website": null,
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-30-white.svg",
+    "colorLogo": "assets/logos/enterprise-30-color.svg",
+    "darkLogo": "assets/logos/enterprise-30-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://www.cititic.com/qiye/co/31168-sai-de-lei-te-zhu-hai-hang-tian-ke-ji-you-xian-gong-si.htm"
     ],
@@ -1073,7 +1129,9 @@
     "profileSources": [
       "https://www.innohere.com/ir/128549/business.html",
       "https://www.innohere.com/ir/128549/general.html"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-31",
@@ -1083,15 +1141,17 @@
       "air"
     ],
     "website": null,
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-31-white.svg",
+    "colorLogo": "assets/logos/enterprise-31-color.svg",
+    "darkLogo": "assets/logos/enterprise-31-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://pccz.court.gov.cn/filedownloads/pcajxxw/202511/b4604d07791145eabde531c9a3f3f98d/6e0977e0b3874c838e402799059e19e1/6e0977e0b3874c838e402799059e19e1.pdf?fn=%EF%BC%882025%EF%BC%89%E7%B2%A404%E7%A0%B458%E5%8F%B725%E7%A0%B458%E5%8F%B7+%E9%AA%8F%E9%A9%B0+%E7%94%B3%E6%8A%A5%E5%80%BA%E6%9D%83%E5%85%AC%E5%91%8A.pdf#page=1"
     ],
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-06",
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-32",
@@ -1127,7 +1187,9 @@
     "profileSources": [
       "https://m.zhipin.com/companys/93debddcdcd6d2231H1y2dS4F1E~.html",
       "https://www.zhuhai-hitech.gov.cn/zjgx/gxgk/content/post_3878527.html"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "ziyan",
@@ -1137,13 +1199,13 @@
       "air"
     ],
     "website": "https://www.ziyanuas.cn",
-    "logo": "assets/logos/ziyan.svg",
-    "colorLogo": null,
-    "darkLogo": "assets/logos/ziyan.svg",
+    "logo": "assets/logos/ziyan-white.svg",
+    "colorLogo": "assets/logos/ziyan-color.svg",
+    "darkLogo": "assets/logos/ziyan-white.svg",
     "sources": [
       "https://www.ziyanuas.cn/static/modules/cms/images/logo.svg"
     ],
-    "rights": "官网公开品牌标识，仅作名单中的企业识别，商标权归权利人；未记录其他用途授权。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -1162,7 +1224,9 @@
     "profileSources": [
       "https://www.ziyanuas.cn/abouta/about",
       "https://www.ziyanuas.cn/map"
-    ]
+    ],
+    "logoSource": "https://www.ziyanuas.cn/static/modules/cms/images/logo.svg · 珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-34",
@@ -1172,12 +1236,14 @@
       "air"
     ],
     "website": null,
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-34-white.svg",
+    "colorLogo": "assets/logos/enterprise-34-color.svg",
+    "darkLogo": "assets/logos/enterprise-34-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
+    "lastChecked": "2026-12-06",
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   },
   {
     "id": "enterprise-35",
@@ -1187,11 +1253,11 @@
       "air"
     ],
     "website": "https://fp10000.com",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/enterprise-35-white.svg",
+    "colorLogo": "assets/logos/enterprise-35-color.svg",
+    "darkLogo": "assets/logos/enterprise-35-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "identitySources": [
       "https://m.zhipin.com/companys/c0472def3a912dc51H1y2tq9EVs~.html"
     ],
@@ -1213,6 +1279,8 @@
     "profileSources": [
       "https://fp10000.com/",
       "https://fp10000.com/product/"
-    ]
+    ],
+    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
+    "logoChecked": "2026-12-10"
   }
 ]

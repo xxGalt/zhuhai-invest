@@ -139,14 +139,6 @@
     ['医疗器械检验|Device testing',76,85,'省医疗器械质量监督检验所珠海实验室落地港湾8号，检测资质与排期按项目确认。|The provincial medical-device testing institute has a Zhuhai laboratory at Tech Bay 8. Confirm scope and availability.'],
     ['兴业快线东线隧道|Xingye eastern tunnel',35,84,'在建 · 东线隧道工程仍在推进，通车以正式公告为准。|Under construction. Opening is subject to an official announcement.']
   ];
-  const bayExtras=[
-    ['广州白云机场|Guangzhou airport',42,4,'已运营 · 广州航空枢纽。|Operating air hub in Guangzhou.'],
-    ['深圳宝安机场|Shenzhen airport',87,17,'已运营 · 深圳航空枢纽。|Operating air hub in Shenzhen.'],
-    ['香港国际机场|Hong Kong airport',93,42,'已运营 · 香港航空枢纽。|Operating international airport in Hong Kong.'],
-    ['澳门国际机场|Macao airport',58,64,'已运营 · 澳门航空枢纽。|Operating international airport in Macao.'],
-    ['珠海金湾机场|Zhuhai airport',32,85,'已运营 · 珠海航空枢纽。|Operating air hub in Zhuhai.'],
-    ['京港澳高速|G4 expressway',52,10,'已运营 · 区域高速公路。|Operating regional expressway.']
-  ];
   function addMapNode(map,stage,entry,i){
     const [title,x,y,copy,park]=entry;
     const pin=node('button',{type:'button',class:'pin','data-point':i,'aria-label':tr(title),'data-label':title.split('|')[1],style:'left:'+x+'%;top:'+y+'%'},String(i+1).padStart(2,'0'));stage.append(pin);
@@ -184,24 +176,17 @@
     const selected=one('.maptabs [aria-pressed=true]',local);if(selected?.hidden)selectPoint(local,0);
   }
   localSelect.onchange=()=>{if(localSelect.value)selectSector(sectorKeys.indexOf(localSelect.value));markLocal()};
-  for(const map of all('.atlas')){
-    const bay=map.dataset.map==='bay',viewport=one('.mapart',map),stage=node('div',{class:'map-stage'});
+  {
+    const map=local;
+    const viewport=one('.mapart',map),stage=node('div',{class:'map-stage'});
     const visual=node('div',{class:'map-visual'});viewport.before(visual);visual.append(viewport);
     const caption=one('small',viewport);stage.append(...Array.from(viewport.children).filter(x=>x!==caption));viewport.prepend(stage);
     viewport.tabIndex=0;viewport.setAttribute('aria-label',tr('互动地图，可放大后拖动|Interactive map. Zoom to pan.'));
-    if(bay){
-      stage.querySelector('svg')?.remove();stage.prepend(node('img',{src:'assets/bay-area-map.webp',alt:'粤港澳大湾区区位图','data-alt':'Greater Bay Area transport map',draggable:'false'}));
-      const coords=[[52,37],[94,4],[94,47],[57,66],[20,11],null,[71,48],[62,23],[45,41],null,[79,26]];
-      all('.pin',stage).forEach((p,i)=>{if(coords[i]){p.style.left=coords[i][0]+'%';p.style.top=coords[i][1]+'%'}else p.remove()});
-      bayExtras.forEach((a,i)=>addMapNode(map,stage,a,i+11));
-      caption.replaceChildren(label('图示线路含规划项目，点击节点查看状态。|Includes proposed routes. Select a node for its status.'));
-    }else{
       localExtras.forEach((a,i)=>addMapNode(map,stage,a,i+5));
       caption.replaceChildren(label('产业资源关系示意 · 非测绘点位|Resource diagram · positions are schematic'));
       one('.maptabs',map).before(localSelect);
-    }
     const statuses={open:'已运营|Operating',building:'在建|Under construction',planned:'规划研究|Planning study'};
-    const transport=bay?{6:'open',7:'open',8:'open',9:'open',10:'planned',11:'open',12:'open',13:'open',14:'open',15:'open',16:'open'}:{9:'open',10:'open',13:'building'};
+    const transport={9:'open',10:'open',13:'building'};
     for(const [id,key] of Object.entries(transport)){
       for(const marker of all('[data-point="'+id+'"]',map))marker.dataset.status=key;
       const note=one('[data-note="'+id+'"]',map);

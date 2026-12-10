@@ -32,7 +32,7 @@ function translate(root = document) {
 function setLanguage() {
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   translate();
-  document.title = words('珠海高新区 · 智能招商指南 4.0','Zhuhai High-Tech Zone · Investment Intelligence 4.0');
+  document.title = words('珠海高新区 · 智能招商指南 4.1','Zhuhai High-Tech Zone · Investment Intelligence 4.1');
   one('#lang').textContent = words('English','简体中文');
   updatePresentation();
   mark(current,false);
@@ -174,6 +174,7 @@ function openSheet(type){
   panel.replaceChildren();dialogType=type;
   if(type==='menu'||type==='visit')panel.append(one('#'+type+'view').content.cloneNode(true));
   else if(type==='contact')panel.append(one('.contact-card',one('#reach')).cloneNode(true));
+  else if(type==='investment')document.dispatchEvent(new Event('guide:investment'));
   else if(type==='enterprise')document.dispatchEvent(new Event('guide:company'));
   else if(type.startsWith('park')){
     const card=all('.park')[Number(type.slice(4))];

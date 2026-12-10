@@ -4,10 +4,10 @@
  main>section,#home,#reach{background:transparent}
  #home::before,#reach::before{content:none}
  .ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;isolation:isolate;background:#080b0f;contain:strict}
- .ambient::after{content:"";position:absolute;inset:0;opacity:.023;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.74' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h96v96H0z'/%3E%3C/svg%3E")}
+ .ambient::after{content:"";position:absolute;inset:0;opacity:.031;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.74' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h96v96H0z'/%3E%3C/svg%3E")}
  .light-track{position:absolute;inset:0;transform:translate(var(--mx,0px),var(--my,0px));transition:transform 1.6s cubic-bezier(.22,.7,.3,1)}
- .light-field{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);color:#487fc5;transition:color 1.5s linear;animation:field-drift var(--drift) ease-in-out var(--delay) infinite alternate}
- .light-field::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 35% 63%,currentColor,transparent 65%),radial-gradient(ellipse at 66% 39%,currentColor,transparent 67%);border-radius:var(--shape);filter:blur(var(--soft));opacity:var(--alpha);animation:field-shape var(--morph) ease-in-out var(--delay) infinite alternate,field-breathe var(--breath) ease-in-out var(--delay) infinite alternate}
+ .light-field{will-change:transform;position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);color:#487fc5;transition:color 1.5s linear;animation:field-drift var(--drift) ease-in-out var(--delay) infinite alternate}
+ .light-field::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 24% 67%,currentColor,transparent 57%),radial-gradient(ellipse at 57% 44%,currentColor,transparent 64%),radial-gradient(ellipse at 78% 32%,currentColor,transparent 49%);border-radius:var(--shape);filter:blur(var(--soft));opacity:var(--alpha);animation:field-shape var(--morph) ease-in-out var(--delay) infinite alternate,field-breathe var(--breath) ease-in-out var(--delay) infinite alternate}
  @keyframes field-drift{to{transform:translate(var(--dx),var(--dy)) rotate(9deg)}}
  @keyframes field-shape{to{transform:scale(1.12,.87) rotate(-8deg)}}
  @keyframes field-breathe{to{opacity:calc(var(--alpha)*.62)}}
@@ -18,7 +18,7 @@
  .ambient.static .light-field,.ambient.static .light-field::before{animation:none}
  .ambient.static .light-track{transform:none}
  .ambient.static .light-field{transition:none}
- @media(max-width:760px){.ambient .light-field:nth-child(n+3){display:none}.light-field::before{filter:blur(18px)}}
+ @media(max-width:760px){.ambient .light-field:nth-child(n+4){display:none}.light-field::before{filter:blur(18px)}}
  @media(prefers-reduced-motion:reduce){.ambient *,.ambient *::before{animation:none!important;transition:none!important}.light-track{transform:none!important}}
 }
 @media print{.ambient{display:none!important}}

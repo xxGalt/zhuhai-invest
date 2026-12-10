@@ -1,0 +1,317 @@
+{
+  "statistics": {
+    "fundSizeCny": 17309000000,
+    "fundSizeAsOf": "2025-06-30",
+    "funds": 35,
+    "selfManagedFunds": 19,
+    "portfolioCompanies": 140,
+    "angelProjects": 90,
+    "countAsOf": null,
+    "countSource": "珠海高新区营商环境推介（2026年11月版）第30页，资料未单列数量统计截止日。",
+    "sizeSource": "https://job.bitzh.edu.cn/web/Index/company-info?id=67924"
+  },
+  "companies": [
+    {
+      "shortName": [
+        "普米斯生物",
+        "Biotheus"
+      ],
+      "fullName": [
+        "普米斯生物技术（珠海）有限公司",
+        "Biotheus Inc."
+      ],
+      "sector": [
+        "生物医药 · 创新抗体",
+        "Biomedicine · Antibody therapeutics"
+      ],
+      "business": [
+        "研发用于肿瘤免疫治疗的新型抗体药物，包括双特异性抗体。",
+        "Develops novel antibody therapies for immuno-oncology, including bispecific antibodies."
+      ],
+      "display": [
+        "8亿美元",
+        "US$800m"
+      ],
+      "caption": [
+        "收购协议约定的预付款，非基金投资收益。",
+        "Upfront acquisition consideration, distinct from fund returns."
+      ],
+      "outcome": [
+        "BioNTech 于2025年2月3日宣布完成收购。协议约定预付款8亿美元，另设有条件的里程碑付款。",
+        "BioNTech announced completion on 3 February 2025. The agreement provided for US$800 million upfront and conditional milestone payments."
+      ],
+      "disclosure": [
+        "区级披露显示，截至2023年11月，高新金投累计投资约7451万元。",
+        "The zone reported approximately RMB 74.51 million invested by Gaoxin Jintou through November 2023."
+      ],
+      "id": "enterprise-12",
+      "logo": {
+        "white": "assets/logos/enterprise-12-white.svg",
+        "color": "assets/logos/enterprise-12-color.svg"
+      },
+      "logoSource": "珠海高新区营商环境推介（2026年11月版），第30页",
+      "investor": "珠海高新金融投资有限公司",
+      "fundingRound": null,
+      "stockCode": null,
+      "eventDate": "2025-02-03",
+      "verifiedOn": "2026-12-10",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3735/post_3735142.html",
+        "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2025/02/biontech-completes-acquisition-biotheus.html",
+        "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2025/03/biontech-announces-fourth-quarter-and-full-year-2024-financial.html",
+        "https://job.bitzh.edu.cn/web/Index/company-info?id=67924",
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/gyqyxxgk/content/mpost_3612250.html"
+      ]
+    },
+    {
+      "shortName": [
+        "英诺赛科",
+        "Innoscience"
+      ],
+      "fullName": [
+        "英诺赛科（苏州）科技股份有限公司",
+        "Innoscience (Suzhou) Technology Holding Co., Ltd."
+      ],
+      "sector": [
+        "第三代半导体 · 氮化镓",
+        "Semiconductors · GaN"
+      ],
+      "business": [
+        "研发及制造氮化镓功率器件，应用于消费电子、数据中心及汽车电子。",
+        "Develops and manufactures GaN power devices for consumer electronics, data centres and vehicles."
+      ],
+      "display": [
+        "02577.HK",
+        "02577.HK"
+      ],
+      "caption": [
+        "2024年12月30日 · 香港主板上市",
+        "30 Dec 2024 · HKEX Main Board"
+      ],
+      "outcome": [
+        "2024年12月30日在香港联合交易所主板挂牌上市。",
+        "Listed on the Main Board of the Hong Kong Stock Exchange on 30 December 2024."
+      ],
+      "disclosure": [
+        "珠海高新金投公开介绍列为被投企业。",
+        "Zhuhai Gaoxin Jintou identifies the company in its published portfolio."
+      ],
+      "id": "innoscience",
+      "logo": {
+        "white": "assets/logos/innoscience-white.svg",
+        "color": "assets/logos/innoscience-color.svg"
+      },
+      "logoSource": "https://www.innoscience.com/img/common/logo.svg · 珠海高新区营商环境推介（2026年11月版），第30页",
+      "investor": "珠海高新金融投资有限公司",
+      "fundingRound": null,
+      "stockCode": "02577.HK",
+      "eventDate": "2024-12-30",
+      "verifiedOn": "2026-12-10",
+      "sources": [
+        "https://www.innoscience.com/cn/news/detail/85/1278",
+        "https://job.bitzh.edu.cn/web/Index/company-info?id=67924",
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/gyqyxxgk/content/mpost_3612250.html"
+      ]
+    },
+    {
+      "shortName": [
+        "纳睿雷达",
+        "Naruida"
+      ],
+      "fullName": [
+        "广东纳睿雷达科技股份有限公司",
+        "Guangdong Naruida Technology Co., Ltd."
+      ],
+      "sector": [
+        "电子信息 · 雷达",
+        "Electronics · Radar"
+      ],
+      "business": [
+        "有源相控阵雷达及气象探测系统。",
+        "Active phased-array radars and weather observation systems."
+      ],
+      "display": [
+        "688522.SH",
+        "688522.SH"
+      ],
+      "caption": [
+        ""
+      ],
+      "outcome": [
+        "2023年3月1日在上海证券交易所科创板上市。",
+        "Listed on Shanghai’s STAR Market on 1 March 2023."
+      ],
+      "disclosure": [
+        "珠海高新金投公开介绍列为被投企业。",
+        "Zhuhai Gaoxin Jintou identifies the company in its published portfolio."
+      ],
+      "id": "naruida",
+      "logo": {
+        "white": "assets/logos/naruida-white.svg",
+        "color": "assets/logos/naruida-color.svg"
+      },
+      "logoSource": "珠海高新区营商环境推介（2026年11月版），第30页",
+      "investor": "珠海高新金融投资有限公司",
+      "fundingRound": null,
+      "stockCode": "688522.SH",
+      "eventDate": "2023-03-01",
+      "verifiedOn": "2026-12-10",
+      "sources": [
+        "https://static.cninfo.com.cn/finalpage/2023-02-28/1215990435.PDF",
+        "https://www.naruida.com/",
+        "https://job.bitzh.edu.cn/web/Index/company-info?id=67924",
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/gyqyxxgk/content/mpost_3612250.html"
+      ]
+    },
+    {
+      "shortName": [
+        "炬芯科技",
+        "Actions Technology"
+      ],
+      "fullName": [
+        "炬芯科技股份有限公司",
+        "Actions Technology Co., Ltd."
+      ],
+      "sector": [
+        "半导体 · 音频芯片",
+        "Semiconductors · Audio ICs"
+      ],
+      "business": [
+        "低功耗智能音频 SoC 芯片研发设计。",
+        "Designs low-power smart audio SoCs."
+      ],
+      "display": [
+        "688049.SH",
+        "688049.SH"
+      ],
+      "caption": [
+        ""
+      ],
+      "outcome": [
+        "2021年11月29日在上海证券交易所科创板上市。",
+        "Listed on Shanghai’s STAR Market on 29 November 2021."
+      ],
+      "disclosure": [
+        "珠海高新金投公开介绍列为被投企业。",
+        "Zhuhai Gaoxin Jintou identifies the company in its published portfolio."
+      ],
+      "id": "actions",
+      "logo": {
+        "white": "assets/logos/actions-white.svg",
+        "color": "assets/logos/actions-color.svg"
+      },
+      "logoSource": "https://www.actionstech.com/res/202112/21/2540921d36889d1a.png",
+      "investor": "珠海高新金融投资有限公司",
+      "fundingRound": null,
+      "stockCode": "688049.SH",
+      "eventDate": "2021-11-29",
+      "verifiedOn": "2026-12-10",
+      "sources": [
+        "https://www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20211126_83620840.shtml",
+        "https://www.actionstech.com",
+        "https://job.bitzh.edu.cn/web/Index/company-info?id=67924",
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/gyqyxxgk/content/mpost_3612250.html"
+      ]
+    },
+    {
+      "shortName": [
+        "英搏尔",
+        "Enpower"
+      ],
+      "fullName": [
+        "珠海英搏尔电气股份有限公司",
+        "Zhuhai Enpower Electric Co., Ltd."
+      ],
+      "sector": [
+        "新能源汽车 · 电驱",
+        "Electric vehicles · Powertrains"
+      ],
+      "business": [
+        "新能源汽车电驱动系统及电源系统。",
+        "Electric drive and power supply systems for new-energy vehicles."
+      ],
+      "display": [
+        "300681.SZ",
+        "300681.SZ"
+      ],
+      "caption": [
+        ""
+      ],
+      "outcome": [
+        "2017年7月25日在深圳证券交易所创业板上市。",
+        "Listed on Shenzhen’s ChiNext board on 25 July 2017."
+      ],
+      "disclosure": [
+        "珠海高新金投公开介绍列为被投企业。",
+        "Zhuhai Gaoxin Jintou identifies the company in its published portfolio."
+      ],
+      "id": "enpower",
+      "logo": {
+        "white": "assets/logos/enpower-white.svg",
+        "color": "assets/logos/enpower-color.svg"
+      },
+      "logoSource": "https://www.enpower.com/static/upload/image/20241119/1731998297645203.png",
+      "investor": "珠海高新金融投资有限公司",
+      "fundingRound": null,
+      "stockCode": "300681.SZ",
+      "eventDate": "2017-07-25",
+      "verifiedOn": "2026-12-10",
+      "sources": [
+        "https://disc.static.szse.cn/download/disc/disk01/finalpage/2017-08-29/4d436452-7d8c-42ee-8d43-6f85d00d28ff.PDF",
+        "https://www.enpower.com",
+        "https://job.bitzh.edu.cn/web/Index/company-info?id=67924",
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/gyqyxxgk/content/mpost_3612250.html"
+      ]
+    },
+    {
+      "shortName": [
+        "健帆生物",
+        "Jafron"
+      ],
+      "fullName": [
+        "健帆生物科技集团股份有限公司",
+        "Jafron Biomedical Co., Ltd."
+      ],
+      "sector": [
+        "医疗器械 · 血液净化",
+        "Medical devices · Blood purification"
+      ],
+      "business": [
+        "血液灌流及血液净化医疗器械。",
+        "Develops and manufactures haemoperfusion and blood purification devices."
+      ],
+      "display": [
+        "300529.SZ",
+        "300529.SZ"
+      ],
+      "caption": [
+        ""
+      ],
+      "outcome": [
+        "2016年在深圳证券交易所创业板上市。",
+        "Listed on Shenzhen’s ChiNext board in 2016."
+      ],
+      "disclosure": [
+        "珠海高新金投公开介绍列为被投企业。",
+        "Zhuhai Gaoxin Jintou identifies the company in its published portfolio."
+      ],
+      "id": "jafron",
+      "logo": {
+        "white": "assets/logos/jafron-white.svg",
+        "color": "assets/logos/jafron-color.svg"
+      },
+      "logoSource": "https://static.cninfo.com.cn/finalpage/2025-04-16/1223100821.PDF",
+      "investor": "珠海高新金融投资有限公司",
+      "fundingRound": null,
+      "stockCode": "300529.SZ",
+      "eventDate": "2016",
+      "verifiedOn": "2026-12-10",
+      "sources": [
+        "https://static.cninfo.com.cn/finalpage/2025-04-16/1223100821.PDF",
+        "https://www.jafron.com",
+        "https://job.bitzh.edu.cn/web/Index/company-info?id=67924",
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/gyqyxxgk/content/mpost_3612250.html"
+      ]
+    }
+  ]
+}
