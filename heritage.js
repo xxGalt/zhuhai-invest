@@ -47,6 +47,7 @@
     panel.append(make('small','subhead',t(labels[item.category])+'   /   '+t(item.time)),make('h2','',t(item.name)));
     if(!english)panel.append(make('small','archive-en',item.name[1]));
     if(item.image)panel.append(picture(item.image));
+    for(const id of item.gallery||[])panel.append(picture(id));
     panel.append(make('p','',t(item.summary)));
     const connections=make('div','connections');
     for(const cat of ['people','events','places','venues']){

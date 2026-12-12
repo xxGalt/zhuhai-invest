@@ -7,7 +7,10 @@ const datasets=new Map();
 function guideData(name){
   if(!datasets.has(name))datasets.set(name,fetch('data/'+name+'.json?v='+release)
     .then(r=>{if(!r.ok)throw Error(name+' '+r.status);return r.json()})
-    .catch(err=>{datasets.delete(name);throw err}));
+    .catch(err=>{datasets.delete(name);if(!one('.retry-data')){
+      const retry=document.createElement('button');retry.className='retry-data';
+      retry.textContent=document.documentElement.lang==='en'?'Data unavailable · Retry':'资料加载失败 · 重新加载';retry.onclick=()=>location.reload();document.body.append(retry)
+    }throw err}));
   return datasets.get(name);
 }
 const aliases={industries:'industry',companies:'ecosystem',policy:'support',policies:'support',parks:'space',funds:'capital',lifestyle:'living',history:'heritage',contact:'reach'};
@@ -50,7 +53,7 @@ function translate(root = document) {
 function setLanguage() {
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   translate();
-  document.title = words('珠海高新区 · 数字招商门户 4.2','Zhuhai High-Tech Zone · Investment Guide 4.2');
+  document.title = words('珠海高新区 · 数字招商门户 4.3','Zhuhai High-Tech Zone · Investment Guide 4.3');
   one('#lang').textContent = words('English','简体中文');
   updatePresentation();
   mark(current,false);
@@ -91,25 +94,36 @@ function indexFromHash() {
   const found = chapters.findIndex(s => s.id === (id==='contact'?'reach':id));
   return Math.max(0,found);
 }
+let destination=0, travel=0;
 function stopAnimation() {
-  cancelAnimationFrame(animation); moving=false;main.classList.remove('moving');
+  cancelAnimationFrame(animation);main.style.opacity=''; moving=false;main.classList.remove('moving');
 }
 function navigate(index,options={}) {
   const i=Math.max(0,Math.min(chapters.length-1,index)), target=chapters[i];
   stopAnimation();queued=0;
   if(options.reset) target.scrollTop=0;
-  const hash='#'+target.id;
-  if(options.history==='push'&&location.hash!==hash)history.pushState(null,'',hash);
-  mark(i,options.history!=='silent');
-  if(!desktopOn){target.scrollIntoView({behavior:'auto',block:'start'});return}
+  destination=i;
+  function arrive(){
+    const hash='#'+target.id;
+    if(options.history==='push'&&location.hash!==hash)history.pushState(null,'',hash);
+    mark(i,options.history!=='silent');
+  }
+  if(!desktopOn){arrive();target.scrollIntoView({behavior:'auto',block:'start'});return}
   const start=main.scrollTop, end=target.offsetTop-main.offsetTop;
   if(options.focus!==false)target.focus({preventScroll:true});
-  if(reduced.matches||options.instant||Math.abs(end-start)<1){main.scrollTop=end;return}
-  const distance=end-start;
+  if(reduced.matches||options.instant||Math.abs(end-start)<1){main.scrollTop=end;arrive();return}
+  const distance=end-start;travel=Math.sign(distance);
   if(Math.abs(distance)>main.clientHeight*1.15){
-    main.scrollTop=end;
-    target.animate?.([{opacity:.42,transform:'translateY('+Math.sign(distance)*18+'px)'},{opacity:1,transform:'none'}],{duration:440,easing:'ease-out'});
-    return;
+    moving=true;
+    const begin=performance.now();
+    function crossfade(now){
+      const t=Math.min(1,(now-begin)/475);
+      main.style.opacity=String(1-.95*Math.sin(Math.PI*t)**2);
+      if(t>=.5&&main.scrollTop!==end){main.scrollTop=end;arrive()}
+      if(t<1)animation=requestAnimationFrame(crossfade);
+      else{stopAnimation();if(queued&&now<queueUntil&&!inPanel())requestTurn(queued,now)}
+    }
+    animation=requestAnimationFrame(crossfade);return;
   }
   const then=performance.now(),duration=560+Math.min(1,Math.abs(distance)/main.clientHeight)*100;
   target.querySelector('figure')?.animate?.([{transform:'translateY('+Math.sign(distance)*14+'px)'},{transform:'none'}],{duration,easing:'ease-out'});
@@ -117,9 +131,10 @@ function navigate(index,options={}) {
   function step(now){
     const t=Math.min(1,Math.max(0,(now-then)/duration));
     main.scrollTop=start+(end-start)*(1-(1-t)**4*(1+3*t));
+    if(current!==i&&Math.abs(end-main.scrollTop)<=Math.abs(distance)*.48)mark(i,false);
     if(t<1)animation=requestAnimationFrame(step);
     else{
-      main.scrollTop=end;stopAnimation();
+      main.scrollTop=end;arrive();stopAnimation();
       const dir=queued;queued=0;
       if(dir&&now<queueUntil&&!inPanel())requestTurn(dir,now);
     }
@@ -135,20 +150,23 @@ function configure(){
 }
 function canScroll(el,dir){return dir>0?el.scrollTop+el.clientHeight<el.scrollHeight-2:el.scrollTop>2}
 let lastDelta=0,turnAt=-Infinity,queued=0,queueUntil=0;
-function inPanel(){return dialog.open||document.documentElement.classList.contains('policy-open')}
+function inPanel(){return !!one('dialog[open]')||document.documentElement.classList.contains('policy-open')}
 function requestTurn(dir,now){
-  if(moving&&now-turnAt<380){queued=dir;queueUntil=now+440;return}
+  if(moving){
+    if(dir===-travel){turnAt=now;navigate(destination+dir);return}
+    queued=dir;queueUntil=now+620;return
+  }
   turnAt=now;navigate(current+dir);
 }
 document.addEventListener('wheel',e=>{
   if(!desktopOn||inPanel()||e.defaultPrevented||e.ctrlKey||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
   if(e.target.closest('input,select,textarea,[contenteditable=true],.mapart.zoomed'))return;
-  if(e.target.closest('.tabs,.archive-track,.table-scroll')&&Math.abs(e.deltaX)>4)return;
+  if(e.target.closest('.tabs,.archive-track,.table-scroll,.parkgrid,.px-nav,#shelf')&&Math.abs(e.deltaX)>4)return;
   e.preventDefault();
   const now=performance.now(),gap=now-lastWheel;
   const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?main.clientHeight:1),delta=Math.abs(dy),dir=Math.sign(dy);
   const reverse=dir!==direction,discrete=e.deltaMode!==0||(Number.isInteger(delta)&&delta>=80);
-  const fresh=gap>(discrete?105:165)||(gap>55&&delta>Math.max(lastDelta*2.5,22));
+  const fresh=gap>(discrete?110:185)||(gap>74&&delta>Math.max(lastDelta*2.7,32));
   lastWheel=now;lastDelta=delta;
   if(reverse&&delta<3&&!fresh)return;
   if(reverse||fresh){accumulated=0;consumed=false;direction=dir}
@@ -160,21 +178,20 @@ document.addEventListener('wheel',e=>{
   accumulated+=delta;
   if(accumulated<34)return;
   consumed=true;
-  if(moving&&Math.sign(chapters[current].offsetTop-main.offsetTop-main.scrollTop)!==dir){queued=0;turnAt=now;navigate(current+dir);return}
   requestTurn(dir,now);
 },{passive:false});
 document.addEventListener('keydown',e=>{
-  if(one('.plan-zoom[open]'))return;
+  if(one('.plan-zoom[open],#pdf-options[open]'))return;
   if(e.key==='Escape'&&dialog.open){closeSheet();return}
   if(!desktopOn||dialog.open||document.documentElement.classList.contains("policy-open")||e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
   if(e.target.closest('input,select,textarea,summary,[contenteditable=true],.mapart.zoomed'))return;
-  if(e.target.closest('.tabs,.archive-track,.table-scroll')&&['ArrowLeft','ArrowRight'].includes(e.key))return;
+  if(e.target.closest('.tabs,.archive-track,.table-scroll,.parkgrid,.px-nav,#shelf')&&['ArrowLeft','ArrowRight'].includes(e.key))return;
   const steps={ArrowDown:1,ArrowRight:1,PageDown:1,ArrowUp:-1,ArrowLeft:-1,PageUp:-1};
   if(!(e.key in steps)&&e.key!=='Home'&&e.key!=='End')return;
   e.preventDefault();if(e.repeat)return;
   if(e.key==='Home'||e.key==='End'){navigate(e.key==='Home'?0:chapters.length-1,{reset:true});return}
   const dir=steps[e.key],s=chapters[current];
-  if(moving){navigate(current+dir);return}
+  if(moving){requestTurn(dir,performance.now());return}
   if(!['ArrowLeft','ArrowRight'].includes(e.key)&&canScroll(s,dir)){s.scrollTop+=dir*(e.key.startsWith('Page')?s.clientHeight*.85:90);return}
   navigate(current+dir);
 });
@@ -302,15 +319,10 @@ document.addEventListener('click',e=>{
  else if(b.hasAttribute('data-share'))share();
  else if(b.hasAttribute('data-copy'))copyLink(false);
  else if(b.hasAttribute('data-copy-chapter'))copyLink(true);
- else if(b.hasAttribute('data-print')){if(dialog.open)closeSheet();Promise.allSettled(['heritage','enterprises','investments','policies'].map(guideData)).then(()=>window.print())}
+ else if(b.hasAttribute('data-print')){if(dialog.open)closeSheet();showExport()}
 });
 panel.addEventListener('change',e=>{if(['track','stage','need'].includes(e.target.id)){visitState[e.target.id]=+e.target.value;if(e.target.id==='track'){selectSector(visitState.track);visitState.park='';panel.querySelector('[data-selected-park]')?.remove()}
  if(visitState.generated)generate()}});
-let openedBeforePrint,printChapter;
-window.addEventListener('beforeprint',()=>{
- printChapter=current;openedBeforePrint=all('main details').map(d=>d.open);all('main details').forEach(d=>d.open=true);
-});
-window.addEventListener('afterprint',()=>{if(openedBeforePrint)all('main details').forEach((d,i)=>d.open=openedBeforePrint[i]);if(desktopOn)navigate(printChapter,{instant:true,focus:false})});
 selectSector(Math.max(0,sharedSector()),false);filterParks(0);all('.atlas').forEach(m=>selectPoint(m,0));setLanguage();configure();
 // Only animate the visible total; the report always retains its exact value.
 const headlineTotal = one('.fundnum > span');

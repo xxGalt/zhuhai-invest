@@ -34,7 +34,8 @@
       "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF#page=11"
     ],
     "logoSource": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Allwinner"
   },
   {
     "id": "actions",
@@ -76,7 +77,8 @@
       "https://static.cninfo.com.cn/finalpage/2025-03-31/1222962256.PDF#page=3"
     ],
     "logoSource": "https://www.actionstech.com/res/202112/21/2540921d36889d1a.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Actions"
   },
   {
     "id": "injoinic",
@@ -114,7 +116,8 @@
       ]
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5A001239F234EF72E0653A68DD0E9B18",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Injoinic"
   },
   {
     "id": "enterprise-04",
@@ -155,7 +158,8 @@
       ]
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.starmask.cn/about/subsidiary.html",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Longtu"
   },
   {
     "id": "sitech",
@@ -193,7 +197,8 @@
       "https://basic.10jqka.com.cn/603690/operate.html"
     ],
     "logoSource": "https://www.pncs.cn/skin/images/logoon.svg",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "SITech"
   },
   {
     "id": "innoscience",
@@ -234,7 +239,8 @@
       "https://www.innoscience.com/cn/about-us"
     ],
     "logoSource": "https://www.innoscience.com/img/common/logo.svg · 珠海高新区营商环境推介（2026年11月版），第30页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Innoscience"
   },
   {
     "id": "enterprise-07",
@@ -279,7 +285,8 @@
     "logoChecked": "2026-12-10",
     "profileSources": [
       "https://www.hxfoundry.com/about/"
-    ]
+    ],
+    "labelEn": "Huaxin Micro"
   },
   {
     "id": "maxwell",
@@ -321,7 +328,8 @@
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/52da9817-c743-4a53-b653-ab57af2f031e.PDF#page=46"
     ],
     "logoSource": "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo_hid.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Maxwell"
   },
   {
     "id": "afrlaser",
@@ -359,7 +367,8 @@
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-24/e150dcd2-6ab1-49f2-be50-c1525a3230ae.PDF#page=2"
     ],
     "logoSource": "https://www.afrlaser.com/uploads/upload/20260224/20260224/d477eceab4eec387bf83b99d92657636.png · https://www.afrlaser.com/uploads/upload/20260224/20260224/d198712531b7ee2bc50d6748aaf6aa6f.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "AFR"
   },
   {
     "id": "enterprise-10",
@@ -400,7 +409,8 @@
       ]
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.triple-stone.cn/about.html",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Sanshiyuan"
   },
   {
     "id": "enterprise-11",
@@ -441,7 +451,8 @@
       ]
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.zhuhai.gov.cn/xw/xwzx/gqdt/content/post_3958575.html",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Dingtaixinyuan"
   },
   {
     "id": "enterprise-12",
@@ -483,7 +494,8 @@
       "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3735/post_3735145.html"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第30页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Biotheus"
   },
   {
     "id": "eswinmed",
@@ -522,7 +534,8 @@
       "https://www.essexbio.com/?lang=cn"
     ],
     "logoSource": "用户提供的亿胜标识、2024高新区营商环境推介（生物医药）第16页",
-    "logoChecked": "2026-12-12"
+    "logoChecked": "2026-12-12",
+    "labelEn": "Essex"
   },
   {
     "id": "jafron",
@@ -556,7 +569,8 @@
       "https://static.cninfo.com.cn/finalpage/enpage/300529_1.pdf"
     ],
     "logoSource": "https://static.cninfo.com.cn/finalpage/2025-04-16/1223100821.PDF",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Jafron"
   },
   {
     "id": "enterprise-15",
@@ -596,7 +610,8 @@
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-25/ba1fff73-6435-4b1b-960e-10ce23ff1301.PDF#page=1"
     ],
     "logoSource": "https://www.blt.com.cn/baolaite/upload//B34E09BE-07CC-4056-9328-B265B1E72B43.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Biolight"
   },
   {
     "id": "pusheng",
@@ -638,7 +653,8 @@
       "https://www.pusenmedical.com/about.html"
     ],
     "logoSource": "https://www.pusenmedical.com/images/logo.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Pusheng"
   },
   {
     "id": "enterprise-17",
@@ -673,7 +689,9 @@
       "https://www.ksyun.com/"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第16页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "review": "identity-unconfirmed",
+    "labelEn": "Kingsoft Cloud"
   },
   {
     "id": "unigroup",
@@ -710,7 +728,8 @@
       "https://gwnew.unigroup.com.cn/"
     ],
     "logoSource": "https://www.unigroup.com.cn/assets/images/logo.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Unigroup"
   },
   {
     "id": "ygsoft",
@@ -745,7 +764,8 @@
       "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945909.PDF#page=1"
     ],
     "logoSource": "https://www.ygsoft.com/images/logo.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "YGSoft"
   },
   {
     "id": "sct",
@@ -784,7 +804,8 @@
       "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091278.PDF#page=93"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第16页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "SCT"
   },
   {
     "id": "enterprise-21",
@@ -822,7 +843,8 @@
       "https://www.itl.com.cn/about_itl"
     ],
     "logoSource": "https://www.itl.com.cn/Public/Uploads/uploadfile/images/20231011/2023guanwanglogoyuanseRGB_huaban1.svg",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Haitong Anheng"
   },
   {
     "id": "cyg",
@@ -857,7 +879,8 @@
       "https://static.cninfo.com.cn/finalpage/2025-09-13/1224657195.PDF#page=12"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第17页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "CYG"
   },
   {
     "id": "ut",
@@ -894,7 +917,8 @@
       "https://portal-oss.zhiye.com/605866/resource/1df55970-37d6-44c0-b6a0-de04748d3524.html"
     ],
     "logoSource": "https://www.ut.com.cn/public/static/modules/cms/images/logo.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "UT"
   },
   {
     "id": "abb",
@@ -929,7 +953,8 @@
       "https://new.abb.com/cn"
     ],
     "logoSource": "https://commons.wikimedia.org/wiki/File:ABB_logo.svg · Original ABB corporate vector: https://www07.abb.com/cdn/img/abb-logo-33px.svg",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "ABB"
   },
   {
     "id": "yunzhou",
@@ -970,7 +995,8 @@
       "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/002208_20260624_PEZK.pdf#page=125"
     ],
     "logoSource": "https://www.yunzhou-tech.com/uploads/image/20220303/20220303093959_2123.png",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "OceanAlpha"
   },
   {
     "id": "enterprise-26",
@@ -985,7 +1011,9 @@
     "darkLogo": null,
     "sources": [],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-06"
+    "lastChecked": "2026-12-06",
+    "review": "identity-unconfirmed",
+    "labelEn": "速必得"
   },
   {
     "id": "raysharp",
@@ -1024,7 +1052,8 @@
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/c481b6af-91a0-4686-b397-d5e340babf35.PDF#page=1"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第18页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "RaySharp"
   },
   {
     "id": "crsc",
@@ -1064,11 +1093,12 @@
     },
     "logoSource": "用户提供的中国通号标识、2612珠海高新区营商环境推介第19页，视觉识别 https://thjs.crsc.cn/2824.html",
     "logoChecked": "2026-12-12",
-    "rights": "依照所提供标识进行轮廓描摹，非品牌方原生 SVG，商标归原权利人。"
+    "rights": "依照所提供标识进行轮廓描摹，非品牌方原生 SVG，商标归原权利人。",
+    "labelEn": "CRSC"
   },
   {
     "id": "enterprise-28",
-    "shortName": "欧比特",
+    "shortName": "航宇微",
     "fullName": "珠海航宇微科技股份有限公司",
     "sectors": [
       "air"
@@ -1077,9 +1107,12 @@
     "logo": null,
     "colorLogo": null,
     "darkLogo": null,
-    "sources": [],
+    "sources": [
+      "https://static.cninfo.com.cn/finalpage/2026-08-24/1225491126.PDF#page=7",
+      "https://static.cninfo.com.cn/finalpage/2025-12-16/1224879707.PDF#page=3"
+    ],
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-13",
     "profile": {
       "business": [
         "航空航天电子及遥感数据业务",
@@ -1090,15 +1123,18 @@
         "Satellite remote sensing data products"
       ],
       "chain": [
-        "遥感信息服务",
-        "Remote sensing services"
-      ]
+        "遥感技术协作 · 原欧比特 · 300053.SZ",
+        "Remote sensing · formerly Orbita · 300053.SZ"
+      ],
+      "localEnglishName": "Zhuhai Aerospace Microchips Science & Technology Co., Ltd."
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-08-24/1225491126.PDF"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "stockCode": "300053.SZ",
+    "labelEn": "Aero-Chips"
   },
   {
     "id": "enterprise-29",
@@ -1136,7 +1172,8 @@
       "https://www.eeasytech.com/"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Eeasy Tech"
   },
   {
     "id": "enterprise-30",
@@ -1174,7 +1211,8 @@
       "https://www.innohere.com/ir/128549/general.html"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "SatelliteTech"
   },
   {
     "id": "ziyan",
@@ -1211,7 +1249,8 @@
       "https://www.ziyanuas.cn/map"
     ],
     "logoSource": "https://www.ziyanuas.cn/static/modules/cms/images/logo.svg · 珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Ziyan"
   },
   {
     "id": "enterprise-34",
@@ -1228,7 +1267,9 @@
     "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
     "lastChecked": "2026-12-06",
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "review": "identity-unconfirmed",
+    "labelEn": "旋玑科技"
   },
   {
     "id": "enterprise-35",
@@ -1266,6 +1307,42 @@
       "https://fp10000.com/product/"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "labelEn": "Feipai"
+  },
+  {
+    "id": "tiancheng",
+    "shortName": "天成先进",
+    "fullName": "珠海天成先进半导体科技有限公司",
+    "sectors": [
+      "ic"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "darkLogo": null,
+    "profile": {
+      "business": [
+        "先进封装与异构集成",
+        "Advanced packaging and heterogeneous integration"
+      ],
+      "products": [
+        "九重异构平台",
+        "Jiuchong heterogeneous integration platform"
+      ],
+      "chain": [
+        "先进封装",
+        "Advanced packaging"
+      ],
+      "local": [
+        "2026年12月在高新区发布平台2.0路线图与二期规划。",
+        "The company presented its 2.0 roadmap and Phase II plans in the zone in December 2026."
+      ]
+    },
+    "sources": [
+      "https://www.zhuhai.gov.cn/sjb/xw/yw/content/post_3966185.html",
+      "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d"
+    ],
+    "lastChecked": "2026-12-13",
+    "labelEn": "Tiancheng"
   }
 ]
