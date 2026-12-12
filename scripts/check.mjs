@@ -14,7 +14,14 @@ console.log(await page.evaluate(async()=>{
  return JSON.stringify({parks:all('.park').length,charts:all('.network').length,companies:all('.chart-air .brand-name').map(n=>n.textContent),policy:Policy.valid(d,'2026-12-13').filter(m=>['growth','ic'].includes(m.doc.id)).map(m=>m.id),overflow:all('main>section').map(s=>[s.id,s.scrollWidth-s.clientWidth,s.scrollHeight-s.clientHeight]),ww:document.body.scrollWidth})
 }))
 await page.evaluate(async()=>{
-  if(one('.chart-air').querySelectorAll('.brand-trigger').length!==7)throw Error('companies')
+  if(all('.chart-air .brand-name').map(n=>n.textContent).join(' ')!=='中国通号 航宇微 亿智 赛德雷特 紫燕 旋玑科技 飞拍科技')throw Error('companies')
+  const expected=await guideData('enterprises')
+  for(const c of expected)if(!all('.network .brand-name').some(n=>n.textContent===c.shortName))throw Error('Missing '+c.id)
+  for(const network of all('.network')){
+    const brands=all('.brand-name',network).map(b=>b.textContent)
+    if(new Set(brands).size!==brands.length)throw Error('Duplicate company')
+  }
+  if(one('.brand-record,#indCompanies'))throw Error('legacy directory')
   if(all('.park').length!==11||all('.network').length!==7||all('main>section').length!==13)throw Error('structure')
   const d=await guideData('policies')
   if(Policy.valid(d,'2026-12-13').some(m=>m.doc.id==='growth')||Policy.valid(d,'2027-01-01').some(m=>['ic','air'].includes(m.doc.id)))throw Error('expired')
@@ -28,6 +35,10 @@ await page.evaluate(async()=>{
   one('.compare-options input:not(:checked)').click()
   if(all('.comparison tr:first-child th').length!==4)throw Error('compare')
   showExport('full');one('#pdf-options').close()
+  navigate(11,{instant:true})
+  if(!one('#exhibit').children.length)throw Error('heritage')
+  for(const tab of all('#heritage-tabs button'))tab.click()
+  navigate(4,{instant:true})
 })
 if(width>700){
 console.log('HEIGHTS',await page.evaluate(()=>['.inner','.folio','h2','.sectors','.sector:not([hidden]) h3','.sector:not([hidden]) p','.sector:not([hidden]) .metrics','.chart-air','.match-strip'].map(x=>[x,one('#ecosystem '+x)?.offsetHeight])))

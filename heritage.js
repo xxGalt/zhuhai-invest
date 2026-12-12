@@ -99,7 +99,7 @@
   function render(){
     if(!db)return;
     const changed=host.dataset.topic!==topic;
-    host.dataset.topic=topic;
+    host.dataset.topic=topic;host.dataset.entry=choices[topic];
     for(const b of tabs.children){
       b.textContent=t(labels[b.dataset.key]);b.setAttribute('aria-pressed',String(topic===b.dataset.key));
     }

@@ -37,6 +37,10 @@ function showExport(mode='current'){
     const q=new URLSearchParams(location.search);
     q.delete('export');q.set('mode',state.mode);q.set('lang',state.lang);q.set('format',state.format);q.set('chapter',chapters[current].id);q.set('sector',custom?sectorKeys[sector]:state.industry);
     if(custom&&chapters[current].id==='space')q.set('parks',all('.park:not([hidden]) [data-park]').map(x=>x.dataset.park).join(','));
+    if(custom&&chapters[current].id==='heritage'){
+      const h=one('#heritage');q.set('heritage',h.dataset.topic||'events');q.set('entry',h.dataset.entry||'listing');
+    }
+    if(custom&&chapters[current].id==='support'&&one('.px-nav'))q.set('measures',one('.px-nav').dataset.measureIds||'');
     preview.href='print.html?'+q;
     const name=[state.mode==='sector'?state.industry:'full',state.lang,state.format].join('-')+'.pdf';
     const ready=!custom&&index?.version===release&&index.files[name]&&(!index.validThrough||index.validThrough>=Policy.today());

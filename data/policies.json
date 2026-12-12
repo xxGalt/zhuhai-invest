@@ -179,7 +179,7 @@
     "documentNumber": "珠高科〔2025〕212号",
     "level": "zone",
     "source": "https://www.zhuhai-hitech.gov.cn/zwgk/zcwjjjd/qtzfwj/content/post_3806396.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": null,
     "effectiveTo": "2028-12-31",
     "status": "verified",
@@ -218,9 +218,9 @@
           "capWan": 200,
           "minBasisWan": 200
         },
-        "articleNumber": null,
+        "articleNumber": "三（七）3",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "package",
@@ -254,9 +254,9 @@
             "Eligible local packaging fees"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "三（四）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "clean",
@@ -285,9 +285,9 @@
           "区内符合标准的D、C、B、A及以上等级车间分别按200、400、800、1500元/平方米一次性核算，单企最高200万元。",
           "One-off fit-out rates for grades D, C, B and A or better are RMB 200, 400, 800 and 1,500 per m², capped per company."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（二）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "icplant",
@@ -322,9 +322,9 @@
             "Lower of purchase price and appraisal"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "三（一）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       }
     ],
     "startBasis": "自印发之日起施行",
@@ -342,7 +342,7 @@
     "documentNumber": "珠高科〔2025〕202号",
     "level": "zone",
     "source": "https://www.zhuhai-hitech.gov.cn/zwgk/zcwjjjd/qtzfwj/content/mpost_3806412.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": null,
     "effectiveTo": "2028-12-31",
     "status": "verified",
@@ -373,9 +373,9 @@
           "上年度取得临床试验凭证且已进入临床试验，单个产品一次性50万元，单企年度最多200万元。",
           "Trial documentation and trial entry in the previous year. RMB 500,000 once per product, up to RMB 2m per company per year."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（一）1",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "medplant",
@@ -405,9 +405,9 @@
             "Lower of purchase price and appraisal"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "三（三）2",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "park",
@@ -431,9 +431,9 @@
           "仅面向园区运营方，年度评选择优核定运营经费。入园企业须匹配各自的支持条款。",
           "Competitive annual operating award for park operators. Tenants apply under separate provisions."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（三）1",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "globaltrial",
@@ -464,9 +464,9 @@
             "Overseas clinical expenditure"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "三（四）1",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "foreigncert",
@@ -497,9 +497,9 @@
             "Registration testing costs for one certificate"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "三（四）1",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "quality",
@@ -524,9 +524,9 @@
           "首次取得MDSAP、ISO 9001或ISO 13485，每项一次性补贴。",
           "One-off award for each first MDSAP, ISO 9001 or ISO 13485 certification."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（四）2",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "nutrition",
@@ -551,9 +551,9 @@
           "首次自主研发并取得特医食品注册证，每个批件最高60万元，单企年度上限120万元。",
           "First independently developed food for special medical purposes with a registration certificate. RMB 600,000 per approval, RMB 1.2m per firm annually."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（二）1",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "sales",
@@ -577,9 +577,9 @@
           "自主首研产品注册次年起，药品五年内、器械及大健康产品三年内，单品种年度销售达到1000万元。最多三个奖励年度依次按5%、4%、3%计算，单品种累计封顶。",
           "From the year after first registration: five-year window for drugs, three for devices and health products. Annual sales of RMB 10m per product. Up to three rewarded years at 5%, 4% and 3%, subject to a cumulative product cap."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（五）1",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       }
     ],
     "startBasis": "自印发之日起施行",
@@ -596,7 +596,7 @@
     "documentNumber": "珠府办〔2026〕3号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/wgk/jcgk/jchgk/content/post_3917219.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": "2026-05-21",
     "effectiveTo": "2028-12-31",
     "status": "verified",
@@ -634,9 +634,9 @@
             "Project hardware and software purchases"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 2,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "swplatform",
@@ -666,9 +666,9 @@
             "Platform hardware and software purchases"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 6,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "swcert",
@@ -693,9 +693,9 @@
           "新通过CMMI或CSMM三级及以上，按单个认证一次性核定。",
           "One-off award for each new CMMI or CSMM certification at level 3 or above."
         ],
-        "articleNumber": null,
+        "articleNumber": 5,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       }
     ],
     "sectors": [
@@ -711,7 +711,7 @@
     "documentNumber": "珠工信〔2026〕52号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/bmgfxwj/content/post_3890706.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": "2026-03-27",
     "effectiveTo": "2027-12-31",
     "status": "verified",
@@ -749,9 +749,9 @@
             "Project equipment and software investment"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 5,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "innovation",
@@ -783,9 +783,9 @@
             "Facility equipment and software investment"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 7,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "compute",
@@ -815,9 +815,9 @@
             "Eligible annual compute service expenditure"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 1,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "priority",
@@ -847,9 +847,9 @@
             "Eligible annual priority-tier compute costs"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 1,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "model",
@@ -879,9 +879,9 @@
             "Eligible annual model-service expenditure"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 3,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "modelreg",
@@ -905,9 +905,9 @@
           "新通过国家网信办生成式人工智能服务备案，单个模型最高25万元，单企累计50万元。",
           "New national generative-AI service filing: per model, up to RMB 500,000 cumulatively per company."
         ],
-        "articleNumber": null,
+        "articleNumber": 2,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "algreg",
@@ -931,9 +931,9 @@
           "新通过国家网信办境内深度合成服务算法备案，单算法最高2万元，单企累计5万元。",
           "New national domestic deep-synthesis filing: per algorithm, up to RMB 50,000 cumulatively per firm."
         ],
-        "articleNumber": null,
+        "articleNumber": 2,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "centren",
@@ -958,9 +958,9 @@
           "新获评本领域国家级制造业创新中心，按称号核定配套资金。",
           "Matching funds for a newly recognised national manufacturing innovation centre in this field."
         ],
-        "articleNumber": null,
+        "articleNumber": 7,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "centrep",
@@ -985,9 +985,9 @@
           "新获评本领域省级制造业创新中心，按称号核定配套资金。",
           "Matching funds for a newly recognised provincial manufacturing innovation centre in this field."
         ],
-        "articleNumber": null,
+        "articleNumber": 7,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "terminal",
@@ -1011,9 +1011,9 @@
           "按入选产品核定，单企每年累计最高100万元。",
           "Per selected benchmark product, up to RMB 1m per company per year."
         ],
-        "articleNumber": null,
+        "articleNumber": 8,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "smart",
@@ -1043,9 +1043,35 @@
             "Assessed project investment"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": 9,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
+      },
+      {
+        "id": "firstuse",
+        "sectors": [
+          "ai"
+        ],
+        "stage": 3,
+        "topic": "market",
+        "nodes": {
+          "ai": [
+            4
+          ]
+        },
+        "title": [
+          "创新场景首发应用",
+          "First deployments"
+        ],
+        "capWan": 50,
+        "ratePercent": null,
+        "basis": [
+          "面向解决重点行业典型需求、已实际落地的人工智能或机器人优质方案。评审及额度以年度指南为准。",
+          "For deployed AI or robotics solutions meeting priority industry needs. Assessment and award depend on the annual call."
+        ],
+        "measureStatus": "inherited",
+        "articleNumber": 10,
+        "lastVerified": "2026-12-13"
       }
     ],
     "supportingSources": [
@@ -1057,7 +1083,8 @@
     ],
     "titleEn": "Municipal AI and robotics measures",
     "applicationWindows": [],
-    "documentStatus": "verified"
+    "documentStatus": "verified",
+    "fullText": "https://www.zhsme.org.cn/newWebchatService/toLatestPolicyDetail?id=8899b636M8e25M4196M921dM5afb7a0e5a6f"
   },
   {
     "id": "tech",
@@ -1065,7 +1092,7 @@
     "documentNumber": "珠工信〔2026〕108号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/xw/ztjj/zhshqzczt/content/post_3926502.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": "2025-01-01",
     "effectiveTo": "2027-12-31",
     "status": "verified",
@@ -1119,9 +1146,9 @@
             "New equipment purchases excluding tax"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "第六条 专题一（三）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "green",
@@ -1175,9 +1202,9 @@
             }
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "第六条 专题三（三）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "digital",
@@ -1213,9 +1240,9 @@
             "Assessed incremental digital spending"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "第六条 专题三（二）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "centre",
@@ -1260,9 +1287,9 @@
           ],
           "minAwardWan": 20
         },
-        "articleNumber": null,
+        "articleNumber": "第六条 专题五",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       }
     ],
     "sectors": [
@@ -1281,7 +1308,7 @@
     "documentNumber": "珠府〔2024〕45号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/fggw/ztfl/gyjt/content/post_3673601.html",
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": "2024-06-12",
     "effectiveTo": "2026-12-31",
     "status": "verified",
@@ -1312,9 +1339,9 @@
           "本地生产经营相应航空器的制造企业，TC或PC申请获中国民航局正式受理，每企同一型号奖励一次。此项对应申请受理阶段。",
           "Local manufacturer with a CAAC-accepted type or production certificate application. Once per company and model at the application acceptance stage."
         ],
-        "articleNumber": null,
+        "articleNumber": "一（二）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-12"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "aircargo",
@@ -1338,9 +1365,9 @@
           "本地生产经营相应航空器的制造企业，TC或PC申请获中国民航局正式受理，每企同一型号奖励一次。此项对应申请受理阶段。",
           "Local manufacturer with a CAAC-accepted type or production certificate application. Once per company and model at the application acceptance stage."
         ],
-        "articleNumber": null,
+        "articleNumber": "一（二）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-12"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "airmid",
@@ -1364,9 +1391,9 @@
           "本地生产经营相应航空器的制造企业，TC或PC申请获中国民航局正式受理，每企同一型号奖励一次。此项对应申请受理阶段。",
           "Local manufacturer with a CAAC-accepted type or production certificate application. Once per company and model at the application acceptance stage."
         ],
-        "articleNumber": null,
+        "articleNumber": "一（二）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-12"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "airissued",
@@ -1391,9 +1418,9 @@
           "民航局正式颁发TC和PC后，大型载人、大型非载人、中型无人驾驶航空器分别按1000万、400万、250万元奖励。每企年度不超2000万元；商业运营许可须另行办理。",
           "After both certificates issue: RMB 10m, 4m or 2.5m by aircraft class, up to RMB 20m per company annually. Commercial operating authorisation is separate."
         ],
-        "articleNumber": null,
+        "articleNumber": "一（二）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-12"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "flight",
@@ -1424,9 +1451,9 @@
             "Annual flight-testing services"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "一（四）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-12"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "airinfra",
@@ -1457,9 +1484,9 @@
             "Eligible fixed investment excluding site, aircraft and software"
           ]
         },
-        "articleNumber": null,
+        "articleNumber": "三（一）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-12"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "airservice",
@@ -1484,9 +1511,9 @@
           "经国家、省、市科技部门认定的低空创新平台，按市科技平台办法核定认定奖励或公共技术服务补助，每平台上限。",
           "Recognised aviation innovation platforms. Recognition or service support assessed under municipal platform rules, capped per platform."
         ],
-        "articleNumber": null,
+        "articleNumber": "一（三）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-12"
+        "lastVerified": "2026-12-13"
       }
     ],
     "sectors": [
@@ -1502,7 +1529,7 @@
     "documentNumber": null,
     "level": "zone",
     "source": "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3858/post_3858055.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": null,
     "effectiveTo": "2027-12-31",
     "status": "verified",
@@ -1543,9 +1570,9 @@
           "区内企业与高校、科研机构共同建设，符合条件可备案，按评选择优支持建设企业。",
           "Zone companies co-developing labs with universities or research institutes may file eligible projects for competitive review."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（七）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "hitech",
@@ -1569,9 +1596,9 @@
           "区内企业上年度通过高新技术企业认定，按当年市、区标准核定。各类企业资质分别申报。",
           "Zone firms recognised in the preceding year, under the annual city and zone standards. Each qualification has separate criteria."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（一）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       },
       {
         "id": "pubplatform",
@@ -1600,9 +1627,9 @@
           "围绕区主导产业独立运作的公共技术服务平台，经高新区认定后按相应标准核定奖励。",
           "Independently operated technical platforms serving priority industries may receive support following zone recognition."
         ],
-        "articleNumber": null,
+        "articleNumber": "三（三）",
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       }
     ],
     "startBasis": "自印发之日起施行",
@@ -1902,7 +1929,8 @@
         },
         "articleNumber": null,
         "measureStatus": "repealed",
-        "lastVerified": "2026-12-13"
+        "lastVerified": "2026-12-13",
+        "repealedOn": "2026-10-30"
       },
       {
         "id": "firstscale",
@@ -1931,7 +1959,8 @@
         "strictMinimum": true,
         "articleNumber": null,
         "measureStatus": "repealed",
-        "lastVerified": "2026-12-13"
+        "lastVerified": "2026-12-13",
+        "repealedOn": "2026-10-30"
       }
     ],
     "startBasis": "自印发之日起施行",
@@ -2108,7 +2137,7 @@
     "documentNumber": "珠自然资字〔2026〕135号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/fggw/ztfl/gtzy/content/post_3895917.html",
-    "lastVerified": "2026-12-06",
+    "lastVerified": "2026-12-13",
     "effectiveFrom": "2026-04-08",
     "effectiveTo": "2029-04-07",
     "status": "verified",
@@ -2139,9 +2168,9 @@
           "自有用地增设建筑面积不超过300平方米的非营利起降设施用房，可凭行业主管部门同意的方案办理建设工程规划许可，无需单独申请规划条件。",
           "For non-profit landing facilities up to 300 m² on own land, use the sector-approved plan for a construction planning permit without a separate planning-conditions application."
         ],
-        "articleNumber": null,
+        "articleNumber": 8,
         "measureStatus": "inherited",
-        "lastVerified": "2026-12-06"
+        "lastVerified": "2026-12-13"
       }
     ],
     "sectors": [

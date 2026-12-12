@@ -113,3 +113,7 @@ address{margin:1em 0;font-size:.75em;font-style:normal;line-height:1.8}
 .page .chart-energy .node:last-child{grid-column:1/-1}
 .page .node-logos li{min-width:55px}
 .page .node-logos .brand-trigger{width:100%}
+
+.history-opener img{height:19em}
+.archive-mark b{font-size:3em;font-weight:400;margin-right:.4em;color:#e3c5a6}
+.archive-mark span{font-size:1.15em}

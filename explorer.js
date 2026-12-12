@@ -427,6 +427,7 @@
       const lookup=all.filter(m=>m.sectors.includes(sector)&&current(m));
       const matches=lookup.filter(m=>(!level||m.doc.level===level)&&(stage===''||m.stage===Number(stage))&&(!topic||m.topic===topic)&&
         (!revenue||!m.minRevenueWan||Number(revenue)>m.minRevenueWan||(Number(revenue)===m.minRevenueWan&&!m.strictMinimum)));
+      nav.dataset.measureIds=matches.map(m=>m.id).join(',');
       nav.setAttribute('aria-label',t('产业政策分类|Policy sectors'));
       for(const b of nav.querySelectorAll('button')){
         b.textContent=t(profiles[b.dataset.id][0]);
@@ -506,7 +507,8 @@
     render();fallback.replaceWith(shell);
     document.dispatchEvent(new Event('guide:controls'));
     document.addEventListener('guide:language',()=>{render();;if(opening)open(opening.label,opening.items,opening.extra)});
-    let day=today();const refresh=()=>{const now=today();if(now===day)return;day=now;if(pane.open)close();render();};
+    let day=today();const refresh=()=>{const now=today();if(now===day)return;day=now;if(pane.open)close();render();document.dispatchEvent(new Event("guide:day"));};
+    setInterval(()=>{if(!document.hidden)refresh()},60000);
     addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',refresh);setInterval(refresh,60000);
   }
   dataFile('policies').then(mountPolicies).catch(e=>console.warn('Policy explorer:',e.message));

@@ -82,7 +82,8 @@ async function build(){
   const policyKey=query.get('policy')==='general'?'general':key;
   keys.forEach((id,i)=>{
    if(single&&id!==policyKey||special&&id!==key&&id!=='general')return;
-   const ms=valid.filter(m=>m.sectors.includes(id));
+   const ms=valid.filter(m=>m.sectors.includes(id)&&(!single||!query.has("measures")||query.get("measures").split(',').includes(m.id)));
+   if(single&&!ms.length)page(10,names[i],'<p>'+t('当前筛选无有效条款，请联系招商团队核对资格。','No measures match the current filters. Check eligibility with the investment team.')+'</p>');
    const limit=en?4:6;
    chunk(ms,limit,items=>{
     page(10,names[i],'<p>'+t('政策有效期与申报窗口分别管理。资格、基数与批次按正式通知核定。','Validity dates do not imply an open call. Confirm eligibility and the assessment basis for each round.')+'</p><div class="measures count'+items.length+'">'+items.map(m=>{
@@ -102,10 +103,11 @@ async function build(){
  if(include(12)){
    const types={events:'历史沿革|Timeline',people:'近代名人|People',places:'古镇古村|Villages',living:'非遗民俗|Living heritage',venues:'文化场馆|Cultural venues'};
    const art=id=>{const p=h.photography[id];return '<figure>'+photo(p.path)+'<figcaption>'+t(p.name)+(p.author?' · <a href="'+esc(p.source)+'">'+p.author+'</a> / <a href="'+p.licenseURL+'">'+p.license+'</a> · WebP':'')+'</figcaption></figure>'};
+   if(!single)page(12,$('#heritage .intro h3').textContent.trim(),'<div class="pair"><div>'+art('villa')+html('#heritage .intro p')+'</div><div>'+photo('assets/harbour-960.webp')+'<p>'+t('港湾1号 · 当代科创园区','Tech Bay 1 · modern science park')+'</p>'+html('#heritage .archive-mark')+'</div></div>','history-opener');
    for(const [id,label] of Object.entries(types)){
      if(single&&id!==(query.get('heritage')||'events'))continue;
      let rows=h[id];
-     if(single&&rows.some(x=>x.id===query.get('entry')))rows=rows.filter(x=>x.id===query.get('entry'));
+     if(single)rows=[rows.find(x=>x.id===query.get('entry'))||rows[0]];
      chunk(rows,id==='people'?4:3,items=>page(12,t(label),'<div class="archive '+id+' count'+items.length+'">'+items.map(x=>'<article>'+(x.image?art(x.image):'<div class="year">'+t(x.time)+'</div>')+'<h3>'+t(x.name)+'</h3><small>'+t(x.place)+'</small><p>'+t(x.summary)+'</p></article>').join('')+'</div>','history'))
    }
  }
@@ -122,7 +124,7 @@ async function build(){
    while((content.offsetHeight>p.clientHeight*.79||content.scrollWidth>content.clientWidth+2)&&scale>.72){scale-=.025;content.style.zoom=scale;if(content.getBoundingClientRect().height<p.clientHeight*.79&&content.scrollWidth<=content.clientWidth+2)break}
    if(content.getBoundingClientRect().bottom>p.getBoundingClientRect().top+p.clientHeight*.915||p.scrollWidth>p.clientWidth+3)over.push([i+1,p.className,content.offsetHeight,p.scrollWidth]);
  }
- if(!root.children.length)throw Error('No pages');window.overflowPages=over;
+ window.overflowPages=over;
  output.textContent=root.children.length+t(' 页 · 打印时开启背景图形并关闭页眉页脚',' pages · Enable backgrounds and disable browser headers');
  document.querySelector('nav button').hidden=false;
  window.pdfReady=true;

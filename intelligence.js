@@ -297,6 +297,12 @@
     card.append(node('h3',{},label(f.name)),node('button',{'data-park':i,type:'button'},label('查看园区 ↗|View park ↗')),node('div',{class:'parkcopy'},node('p',{},label(f.focus))));
     grid.append(card);
   });
+  const browse=node('div',{class:'park-browse'});
+  for(const dir of [-1,1]){
+    const arrow=btn(dir===1?'下一组 →|Next →':'← 上一组|← Previous',()=>grid.scrollBy({left:dir*grid.clientWidth*.82,behavior:reduced.matches?'auto':'smooth'}));
+    browse.append(arrow);
+  }
+  one('#facility-filters').append(browse);
   const processTypes={office:'研发办公|R&D offices',assembly:'设备装配|Equipment assembly',testing:'中试检测|Pilot testing',volume:'规模制造|Volume production',clean:'洁净工艺对接|Clean-process review'};
   const parkCards=all('#space .park');
   const parkName=i=>parkCards[i].querySelector('h3').textContent.trim();
@@ -355,6 +361,7 @@
     const mode=one('#space [data-filter][aria-pressed=true]')?.dataset.filter||'0';
     parkCards.forEach((p,i)=>{const f=facilities[i];p.hidden=(mode!=='0'&&!p.dataset.filters.split(' ').includes(mode))||
       (sSelect.value&&!f.sectors.includes(sSelect.value))||(pSelect.value&&!f.process.includes(pSelect.value))});
+    browse.hidden=parkCards.filter(p=>!p.hidden).length<2;
     grid.scrollLeft=0;parkEmpty.hidden=parkCards.some(p=>!p.hidden);compare();
   }
   sSelect.onchange=()=>{if(sSelect.value)selectSector(sectorKeys.indexOf(sSelect.value));filter()};pSelect.onchange=filter;
@@ -388,6 +395,7 @@
   }
   const match=node('div',{class:'match-strip'});one('#ecosystem .inner').append(match);
   function openPark(i){openSheet('park'+i)}
+  document.addEventListener("guide:day",renderMatch);
   function renderMatch(){
     const r=resources[sector],actions=node('div',{class:'match-actions'});
     actions.append(link('匹配政策|Policies','support'),link('考察园区|Facilities','space'),link('创新平台|Research','innovation'),link('产业资本|Capital','capital'),btn('对接项目|Project enquiry',()=>{visitState.park='';openSheet('visit')}));
