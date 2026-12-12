@@ -87,3 +87,29 @@
 #pdf-options .export-tabs button{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){.node-logos img{transition:none}}
+@media screen and (min-width:1024px){
+#ecosystem .match-strip{grid-template-columns:1fr 1fr 1.2fr 1.1fr;gap:4px 18px}
+#ecosystem .match-strip .match-actions{gap:0 10px}
+#ecosystem .match-actions>*{min-height:28px;line-height:1.35}
+#ecosystem .resource-field p{margin:6px 0;line-height:1.45}
+#ecosystem .chart-air{grid-template-columns:1.15fr 1.85fr 1fr 1fr;grid-template-rows:auto auto;gap:7px 15px}
+#ecosystem .chart-air .node:first-child{grid-row:span 2}
+#ecosystem .chart-air .node:last-child{grid-column:2/-1;display:flex;align-items:center;gap:20px}
+#ecosystem .chart-air .node:last-child .node-logos{min-width:84px}
+#ecosystem .chart-air .node:last-child>*{margin:0}
+#ecosystem .chart-air .node{padding-top:7px;padding-bottom:0}
+#ecosystem .network{margin-top:1.55vh}
+#ecosystem .node-logos{margin:5px 0}
+#ecosystem .sector .record{padding:5px 0}
+#ecosystem h2{margin-bottom:1.1vh}
+#ecosystem .inner{padding-bottom:3vh}
+#ecosystem .sector .metric{padding:.7vh 0}
+#ecosystem .match-strip>div:nth-child(3) button{max-width:100%}
+}
+#space .parkgrid:focus-visible{outline:1px solid #fff6}
+#space .parkgrid .facility-area span{font-size:inherit}
+#space .parkgrid .park button{font-size:14px}
+#space .parkgrid{scrollbar-width:thin}
+#land .map-visual .match-actions{margin:6px 0}
+#heritage .archive-type{font-size:clamp(28px,3.1vw,62px)}
+@media screen and (min-width:1100px){.rail button:after{content:'';position:absolute;inset:0 -7px}}

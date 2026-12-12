@@ -38,6 +38,13 @@ assert.equal(await page.evaluate(()=>current),1)
 }
 await page.evaluate(()=>one('#lang').click())
 console.log(await page.evaluate(()=>[document.body.scrollWidth,all('.network').length,all('.park').length,document.documentElement.lang]))
+for(const k of ['ic','optics','med','sw','energy','ai','air']){
+ const o=await page.evaluate(k=>{
+ selectSector(sectorKeys.indexOf(k))
+ return [one('#ecosystem').scrollWidth-one('#ecosystem').clientWidth,one('#ecosystem').scrollHeight-one('#ecosystem').clientHeight]
+ },k)
+ console.log('Chart',width,k,o)
+}
 await page.close()
 }
 assert.equal(errors.length,0)

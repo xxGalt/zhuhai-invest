@@ -15,7 +15,7 @@
   const levels = {city:'珠海市|Municipal',zone:'高新区|Zone'};
   const topics = {rd:'研发创新|Research',equipment:'设备投资|Equipment',space:'厂房与空间|Premises',cert:'注册及认证|Certification',market:'市场推广|Market access',talent:'人才支持|Talent'};
   const statuses = {active:'现行有效|In force',soon:'临近到期|Expiring soon',future:'即将实施|Upcoming',repealed:"已废止|Repealed",suspended:"停止执行|Suspended",expired:'已到期|Expired',review:'待核实|Under review'};
-  const features = {ic:['eda','mask14','mask','risc'],optics:['upgrade','mask14','clean'],med:['medplant','trial','park'],sw:['swrd','swplatform','swgrowth'],ai:['robot','innovation','compute','model'],energy:['upgrade','green','digital'],air:['airlarge','aircargo','airmid'],general:['upgrade','green','centre']};
+  const features = {ic:['eda','mask14','mask','risc'],optics:['upgrade','mask14','clean'],med:['medplant','trial','park'],sw:['swrd','swplatform','swcert'],ai:['robot','innovation','compute','model'],energy:['upgrade','green','digital'],air:['airlarge','aircargo','airmid'],general:['upgrade','green','centre']};
   const qualifications = ['科技型中小企业|Technology SME','高新技术企业|High-tech enterprise','创新型中小企业|Innovative SME','专精特新中小企业|Specialised SME','专精特新“小巨人”|Little Giant','制造业单项冠军|Manufacturing champion'];
   const isEn = () => document.documentElement.lang.startsWith('en');
   const t = value => (Array.isArray(value) ? value : value.split('|'))[isEn()?1:0];
@@ -396,7 +396,7 @@
     layout.append(bodyHost);shell.append(el('div',{class:'px-eyebrow'},'INDUSTRIAL POLICY EXPLORER'),layout);
     const stableFilters=el('div',{class:'px-filters'},levelGroup);
     const accepting=d=>Policy.windows(d).length>0;
-    const views={repealed:statuses.repealed,all:'全部|All',active:statuses.active,open:'正在申报|Open calls',future:statuses.future,soon:statuses.soon,expired:statuses.expired,review:statuses.review};
+    const views={all:'全部|All',repealed:statuses.repealed,active:statuses.active,open:'正在申报|Open calls',future:statuses.future,soon:statuses.soon,expired:statuses.expired,review:statuses.review};
     let calendarView='all',calendarOpen=false;
     function calendar(){
       const box=el('details',{class:'calendar'});
@@ -501,7 +501,7 @@
     });
     document.addEventListener('guide:policyrequest',e=>{
       const record=all.find(m=>m.id===e.detail&&m.sectors.includes(sector)&&current(m));
-      if(record)open(record.title,[record]);
+      if(record)open(record.title,record.doc.id==='land'?all.filter(m=>m.doc.id==='land'&&current(m)):[record]);
     });
     render();fallback.replaceWith(shell);
     document.dispatchEvent(new Event('guide:controls'));

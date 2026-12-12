@@ -135,19 +135,11 @@
     drag(track);shelf.replaceChildren(bar,track);track.scrollLeft=offset;
     keepVisible(track,track.querySelector('[aria-pressed=true]'));emit('controls');
   }
-  function printArchive(){
-    if(!db)return;
-    const out=one('#history-print');out.replaceChildren();
-    for(const key of Object.keys(labels)){
-      out.append(make('h3','',t(labels[key])));
-      for(const row of db[key])out.append(make('p','',(key==='events'?t(row.time)+'   ':'')+t(row.name)+'  ·  '+t(row.summary)));
-    }
-  }
   const activate=()=>{if(db&&!host.dataset.topic&&(host.classList.contains('active')||one('#living.active')||location.hash==='#heritage')){render();emit('context')}};
   document.addEventListener('guide:context',activate);
   document.addEventListener('guide:history',()=>{if(db){routeState();render()}});
   document.addEventListener('guide:language',()=>{if(host.dataset.topic)render()});
-  window.addEventListener('beforeprint',printArchive);
+
   async function init(){
     try{
       db=await guideData('heritage');routeState();
