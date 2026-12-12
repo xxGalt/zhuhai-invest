@@ -32,12 +32,7 @@
     if(p.author)caption.append('  ·  ',link(p.source,p.author),'  /  ',link(p.licenseURL,p.license));
     img.onerror=()=>{
       if(!fig.isConnected)return;
-      if(p.author){
-        const alt=id==='temples'?['guoan','tingshu']:['shaoyi','guoan'];
-        const fallback=make('div','archive-pair');
-        for(const key of alt)fallback.append(picture(key));
-        fig.replaceWith(fallback);
-      }else fig.replaceWith(make('b','portrait-label',t(p.name)));
+      fig.replaceWith(make('b','portrait-label',t(p.name)));
     };
     img.src=p.path;fig.append(img,caption);return fig;
   }
@@ -59,7 +54,7 @@
       for(const row of db[cat].filter(x=>related(item,x)).slice(0,3))
         connections.append(action(t(row.name)+' ↗',()=>show(row)));
     }
-    panel.append(connections);
+    if(item.archiveURL)connections.append(link(item.archiveURL,words('查阅人物档案 ↗','Open archive ↗')));panel.append(connections);
     if(['places','venues'].includes(item.category)){
       const query=item.id==='home'?'唐绍仪故居':item.name[0];
       panel.append(link('https://uri.amap.com/search?keyword='+encodeURIComponent('珠海市 '+query)+'&city=珠海&callnative=0',words('在高德地图中查找 ↗','Find on Amap ↗')));
@@ -68,7 +63,7 @@
   }
   document.addEventListener('guide:heritage',details);
   function drawView(item){
-    const key=item.image||({events:'villa',places:'garden',living:'hall',venues:'villa'})[topic];
+    const key=item.image;
     const box=make('div','exhibit-body'),copy=make('div','exhibit-note');
     if(item.id==='today')box.append(picture('garden'),nowPhoto());
     else if(key)box.append(picture(key));
@@ -128,7 +123,7 @@
       btn.setAttribute('aria-pressed',String(row===item));
       const line=make('small','',topic==='events'?t(row.time):String(index+1).padStart(2,'0'));
       if(topic==='people'&&row.image){
-        const img=make('img');img.src=row.imagePath;img.loading='lazy';img.alt='';img.draggable=false;line.replaceChildren(img);
+        const img=make('img');img.src=row.imagePath;img.loading='lazy';img.alt='';img.draggable=false;img.onerror=()=>line.replaceChildren(make('span','',t(row.name)));line.replaceChildren(img);
       }
       btn.append(line,make('b','',t(row.name)));
       if(topic==='people')btn.append(make('em','',english?row.name[0]:row.name[1]));

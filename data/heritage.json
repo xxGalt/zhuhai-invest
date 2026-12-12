@@ -1,53 +1,61 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "photography": {
     "garden": {
       "name": [
         "共乐园",
         "Gongle Garden"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "path": "assets/heritage/garden.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A20250920_Gongle_Yuan.jpg",
       "author": "Yumeto",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/20250920_Gongle_Yuan.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "temples": {
       "name": [
         "唐家三庙",
         "Tangjia Three Temples"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "path": "assets/heritage/temples.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
       "author": "瑞丽江的河水",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "hall": {
       "name": [
         "唐家庙宇内景",
         "Temple interior, Tangjia"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg/1280px-20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
+      "path": "assets/heritage/hall.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
       "author": "Yumeto",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "villa": {
       "name": [
         "共乐园 · 园内别墅",
         "Villa in Gongle Garden"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/20250920_Tianyuan_Bieshu.jpg/1280px-20250920_Tianyuan_Bieshu.jpg",
+      "path": "assets/heritage/villa.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A20250920_Tianyuan_Bieshu.jpg",
       "author": "Yumeto",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/20250920_Tianyuan_Bieshu.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "tingshu": {
       "name": [
@@ -408,7 +416,7 @@
       ],
       "relatedPeople": [],
       "image": "garden",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "imagePath": "assets/heritage/garden.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/whjgxxgk/whgxxgk/content/mpost_3668767.html"
@@ -584,7 +592,8 @@
       "sources": [
         "https://edinburgh.china-consulate.gov.cn/xwdt/202604/t20260430_11902899.htm",
         "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3830487.html"
-      ]
+      ],
+      "archiveURL": "https://edinburgh.china-consulate.gov.cn/xwdt/202604/t20260430_11902899.htm"
     },
     {
       "id": "suzhaozheng",
@@ -685,7 +694,8 @@
       "sources": [
         "https://pub-zhtb.hizh.cn/a/202606/03/AP6a1f01afe4b0328449badd5b.html",
         "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
-      ]
+      ],
+      "archiveURL": "https://www.filmarchive.gov.hk/sc/web/hkfa/2024/tts/pe-event-2024-tts.html"
     },
     {
       "id": "law",
@@ -1084,7 +1094,7 @@
         "shaoyi"
       ],
       "image": "garden",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "imagePath": "assets/heritage/garden.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=17"
@@ -1148,7 +1158,7 @@
       ],
       "relatedPeople": [],
       "image": "temples",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "imagePath": "assets/heritage/temples.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html",
@@ -1415,7 +1425,7 @@
       ],
       "relatedPeople": [],
       "image": "temples",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "imagePath": "assets/heritage/temples.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
