@@ -15,6 +15,7 @@ on:
     - cron: '12 16 * * *'
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: books-${{ github.ref }}
   cancel-in-progress: true
@@ -24,12 +25,35 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
-      - run: |
+      - name: Check content and policy calendar
+        id: edition
+        run: |
+          digest=$(git ls-files -s -- '*.html' '*.css' '*.js' '*.mjs' '*.svg' 'assets/**' 'data/**' | sha256sum | cut -d' ' -f1)
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+          if [[ "${{ github.event_name }}" != workflow_dispatch ]] && [[ -f publications/index.json ]] && node -e 'const i=require("./publications/index.json");process.exit(i.digest===process.argv[1] && (!i.validThrough||i.validThrough>=process.argv[2])?0:1)' "$digest" "$(TZ=Asia/Shanghai date +%F)"; then
+            echo "cached=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.edition.outputs.cached != 'yes'
+        run: |
           sudo apt-get update -qq >/dev/null
           sudo apt-get install -y fonts-noto-cjk poppler-utils webp imagemagick
           npm install --no-save playwright@1.56.1
           npx playwright install chromium
-      - run: |
+      - if: steps.edition.outputs.cached != 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_DIGEST: ${{ steps.edition.outputs.digest }}
+        run: |
           python3 -m http.server 8099 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
-          node scripts/check.mjs
-          node scripts/visual.mjs
+          node scripts/publish.mjs
+          PREVIEW=1 node scripts/visual.mjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/heritage publications
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish validated investment guides"
+            git push
+            if [[ "$GITHUB_REF_NAME" == main ]]; then
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+            fi
+          fi

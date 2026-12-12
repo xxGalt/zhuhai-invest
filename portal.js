@@ -110,16 +110,16 @@ function navigate(index,options={}) {
   }
   if(!desktopOn){arrive();target.scrollIntoView({behavior:'auto',block:'start'});return}
   const start=main.scrollTop, end=target.offsetTop-main.offsetTop;
-  if(options.focus!==false)target.focus({preventScroll:true});
+  if(options.focus!==false){moving=true;target.focus({preventScroll:true});moving=false}
   if(reduced.matches||options.instant||Math.abs(end-start)<1){main.scrollTop=end;arrive();return}
   const distance=end-start;travel=Math.sign(distance);
   if(Math.abs(distance)>main.clientHeight*1.15){
     moving=true;
-    const begin=performance.now();
+    const begin=performance.now();let switched=false;
     function crossfade(now){
       const t=Math.min(1,(now-begin)/475);
       main.style.opacity=String(1-.95*Math.sin(Math.PI*t)**2);
-      if(t>=.5&&main.scrollTop!==end){main.scrollTop=end;arrive()}
+      if(t>=.5&&!switched){switched=true;main.scrollTop=end;arrive()}
       if(t<1)animation=requestAnimationFrame(crossfade);
       else{stopAnimation();if(queued&&now<queueUntil&&!inPanel())requestTurn(queued,now)}
     }
@@ -197,7 +197,7 @@ document.addEventListener('keydown',e=>{
 });
 let scrollFrame=0;
 window.addEventListener('scroll',()=>{
-  if(desktopOn||dialog.open||scrollFrame)return;
+  if(desktopOn||inPanel()||scrollFrame)return;
   scrollFrame=requestAnimationFrame(()=>{
     scrollFrame=0;
     const i=chapters.reduce((last,s,j)=>s.getBoundingClientRect().top<=innerHeight*.38?j:last,0);

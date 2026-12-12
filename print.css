@@ -88,3 +88,28 @@ img{display:block;max-width:100%;width:100%;height:16em;object-fit:cover}
 address{margin:1em 0;font-size:.75em;font-style:normal;line-height:1.8}
 @media screen{.page{margin:22px auto}}
 @media print{nav,iframe{display:none}body,main{margin:0;width:auto}.page{margin:0}}
+
+.page .node{position:relative}
+.page .node:before{content:'';position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--tone)}
+.page .node-logos .brand-mark-slot{height:40px}
+.page .chart-air .node:first-child{grid-row:1/3}
+.page .chart-air .node:nth-child(5){grid-column:3;grid-row:2}
+.page .chart-air .node:nth-child(4){grid-column:2;grid-row:2}
+.page .chart-sw .node{padding-top:4px}
+.page .chart-sw .brand-trigger{min-height:54px}
+.page .chart-ic,.page .chart-optics{margin-block:2em}
+.page .chart-ic .node-logos,.page .chart-optics .node-logos{margin-block:1.65em}
+.page .industry .refs{font-size:.95em}
+.page .measures article{background:linear-gradient(to right,#90dacc var(--rate),transparent var(--rate)) top left/100% 2px no-repeat}
+.page .count2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.page .count1{grid-template-columns:1fr;max-width:72%}
+.page .count1 img,.page .count2 img{height:14em}
+.page .archive.count1 .year{height:5em}
+.page .archive.count1 .year,.page .archive.count2 .year{background:transparent}
+.page .count2 article,.page .count1 article{font-size:1.13em}
+.page .count1 img{object-fit:contain;object-position:left}
+.page .area{padding:.7em}
+.page .ch5 .record{margin-top:1.5em}
+.page .chart-energy .node:last-child{grid-column:1/-1}
+.page .node-logos li{min-width:55px}
+.page .node-logos .brand-trigger{width:100%}

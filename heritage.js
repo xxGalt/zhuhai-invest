@@ -68,7 +68,7 @@
     const box=make('div','exhibit-body'),copy=make('div','exhibit-note');
     if(item.id==='today')box.append(picture('garden'),nowPhoto());
     else if(key)box.append(picture(key));
-    else box.append(make('div','archive-type',item.name[0]));
+    else box.append(make('div','archive-type',t(item.name)));
     const title=item.id==='today'?words('开放求新，崇文重教。','Openness, learning and discovery.'):t(item.name);
     copy.append(make('small','',t(item.time)+'   /   '+t(item.place)),action(title+'  ↗',()=>show(item)),make('p','',item.id==='today'?words('从近代实业先驱，到今天的科技创新。','From industrial pioneers to the innovators of today.'):t(item.summary)));
     if(topic==='events')for(const id of item.relatedPeople){

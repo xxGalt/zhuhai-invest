@@ -737,8 +737,10 @@
       "imagePath": null,
       "verified": "2026-12-12",
       "sources": [
-        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700502.html"
-      ]
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700502.html",
+        "https://cafamuseum.org/artist/detail/99"
+      ],
+      "archiveURL": "https://cafamuseum.org/artist/detail/99"
     },
     {
       "id": "tong",
@@ -937,8 +939,10 @@
       "imagePath": null,
       "verified": "2026-12-12",
       "sources": [
-        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
-      ]
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html",
+        "https://ic.cas.cn/team/ys/202307/t20230725_6828731.html"
+      ],
+      "archiveURL": "https://ic.cas.cn/team/ys/202307/t20230725_6828731.html"
     },
     {
       "id": "overseas",

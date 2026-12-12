@@ -8,7 +8,13 @@ const t=(z,e)=>Array.isArray(z)?z[+en]:e===undefined?z.split('|')[+en]:en?e:z;
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const photo=(path,cls='')=>'<img class="'+cls+'" src="'+esc(path)+'" alt="">';
 const base='https://xxgalt.github.io/zhuhai-invest/guide.html';
-const chunk=(arr,n,cb)=>{for(let i=0;i<arr.length;i+=n)cb(arr.slice(i,i+n),i)};
+const chunk=(arr,n,cb)=>{
+ let i=0;
+ while(i<arr.length){
+  const count=Math.ceil((arr.length-i)/Math.ceil((arr.length-i)/n));
+  cb(arr.slice(i,i+count),i);i+=count;
+ }
+};
 const paper=a4?'297mm 210mm':'16in 9in';
 document.documentElement.lang=en?'en':'zh-CN';
 document.body.classList.toggle('a4',a4);
@@ -49,7 +55,7 @@ async function build(){
     w.selectSector(i,false);
     const links=[6,7,10,13].map(n=>'<a href="'+link(n,keys[i])+'">'+title(n)+' ↗</a>').join('　');
     page(5,names[i],html('p',s)+html('.metrics',s)+html('.sector-map',s)+html('.record',s)+'<div class="refs">'+links+'</div>','industry',keys[i]);
-    if(special)page(5,t('招商方向与项目对接','Investment opportunities'),'<div class="pair"><div>'+photo('assets/industry.webp')+html('.record',s)+'</div><div>'+many('.match-strip>div').slice(0,4).map(x=>'<p class="entry">'+esc(x.textContent.trim())+'</p>').join('')+'</div></div>');
+    if(special)page(5,t('招商方向与项目对接','Investment opportunities'),'<div class="pair"><div>'+photo('assets/industry.webp')+html('.record',s)+'</div><div>'+many('.match-strip>div').slice(0,4).map(x=>'<p class="entry">'+[...x.children].map(n=>[...n.children].length>1?[...n.children].map(b=>esc(b.textContent)).join(' · '):esc(n.textContent)).join('<br>')+'</p>').join('')+'</div></div>');
  });
  if(include(6)){
    if(!special)page(6,title(6),html('.research-stats')+html('.lab-layout'));
@@ -61,7 +67,7 @@ async function build(){
  }
  if(include(7)){
    let filtered=parks.filter((p,i)=>special?p.sectors.includes(key):!single||!query.get('parks')||query.get('parks').split(',').includes(String(i)));
-   chunk(filtered,3,rows=>page(7,title(7),'<div class="parks">'+rows.map(p=>'<article>'+(p.photos[0]?photo(p.photos[0]):'<div class="area">'+t(p.size)+'</div>')+'<h3><a href="'+esc(p.url)+'">'+t(p.name)+' ↗</a></h3><b>'+t(p.focus)+'</b><p>'+t(p.address)+'</p><p>'+t(p.size)+'</p><p>'+t(p.spec)+'</p><p>'+t(p.status)+'</p></article>').join('')+'</div><p>'+t('面积含不同分期及子载体，不累加。可用面积、承重、供电和交期须按单元确认。','Areas overlap. Check availability, load limits, power and handover for each unit.')+'</p>'))
+   chunk(filtered,3,rows=>page(7,title(7),'<div class="parks count'+rows.length+'">'+rows.map(p=>'<article>'+(p.photos[0]?photo(p.photos[0]):'<div class="area">'+t(p.size)+'</div>')+'<h3><a href="'+esc(p.url)+'">'+t(p.name)+' ↗</a></h3><b>'+t(p.focus)+'</b><p>'+t(p.address)+'</p><p>'+t(p.size)+'</p><p>'+t(p.spec)+'</p><p>'+t(p.status)+'</p></article>').join('')+'</div><p>'+t('面积含不同分期及子载体，不累加。可用面积、承重、供电和交期须按单元确认。','Areas overlap. Check availability, load limits, power and handover for each unit.')+'</p>'))
  }
  if(include(8)){
    const terms=valid.filter(m=>['instalments','schedule'].includes(m.id));
@@ -79,10 +85,10 @@ async function build(){
    const ms=valid.filter(m=>m.sectors.includes(id));
    const limit=en?4:6;
    chunk(ms,limit,items=>{
-    page(10,names[i],'<p>'+t('政策有效期与申报窗口分别管理。资格、基数与批次按正式通知核定。','Validity dates do not imply an open call. Confirm eligibility and the assessment basis for each round.')+'</p><div class="measures">'+items.map(m=>{
+    page(10,names[i],'<p>'+t('政策有效期与申报窗口分别管理。资格、基数与批次按正式通知核定。','Validity dates do not imply an open call. Confirm eligibility and the assessment basis for each round.')+'</p><div class="measures count'+items.length+'">'+items.map(m=>{
       const amount=m.capWan!=null?(en?'RMB '+(m.capWan/100)+'m':m.capWan+'万元'):'';
       const rate=m.ratePercent==null?'':m.ratePercent+'%';
-      return '<article><small>'+m.doc.documentNumber+'　·　'+t('有效至 ','Valid to ')+m.doc.effectiveTo+'　'+(Policy.status(m.doc,day,m)==='soon'?t('临近到期','Expiring soon'):t('有效','In force'))+'</small><h3>'+t(m.title)+'</h3><strong>'+[rate,amount].filter(Boolean).join('　/　')+'</strong><p>'+t(m.basis)+'</p></article>'
+      return '<article style="--rate:'+Math.min(100,Math.max(0,m.ratePercent||0))+'%"><small>'+(m.doc.documentNumber||t([m.doc.title,m.doc.titleEn]))+'　·　'+t('有效至 ','Valid to ')+m.doc.effectiveTo+'　'+(Policy.status(m.doc,day,m)==='soon'?t('临近到期','Expiring soon'):t('有效','In force'))+'</small><h3>'+t(m.title)+'</h3><strong>'+[rate,amount].filter(Boolean).join('　/　')+'</strong><p>'+t(m.basis)+'</p></article>'
     }).join('')+'</div>','policy',id)
    })
   })
@@ -100,7 +106,7 @@ async function build(){
      if(single&&id!==(query.get('heritage')||'events'))continue;
      let rows=h[id];
      if(single&&rows.some(x=>x.id===query.get('entry')))rows=rows.filter(x=>x.id===query.get('entry'));
-     chunk(rows,id==='people'?4:3,items=>page(12,t(label),'<div class="archive '+id+'">'+items.map(x=>'<article>'+(x.image?art(x.image):'<div class="year">'+t(x.time)+'</div>')+'<h3>'+t(x.name)+'</h3><small>'+t(x.place)+'</small><p>'+t(x.summary)+'</p></article>').join('')+'</div>','history'))
+     chunk(rows,id==='people'?4:3,items=>page(12,t(label),'<div class="archive '+id+' count'+items.length+'">'+items.map(x=>'<article>'+(x.image?art(x.image):'<div class="year">'+t(x.time)+'</div>')+'<h3>'+t(x.name)+'</h3><small>'+t(x.place)+'</small><p>'+t(x.summary)+'</p></article>').join('')+'</div>','history'))
    }
  }
  if(include(13))page(13,title(13),html('.contact-card')+'<a class="entry" href="'+base+'">xxgalt.github.io/zhuhai-invest　↗</a>');
@@ -116,7 +122,7 @@ async function build(){
    while((content.offsetHeight>p.clientHeight*.79||content.scrollWidth>content.clientWidth+2)&&scale>.72){scale-=.025;content.style.zoom=scale;if(content.getBoundingClientRect().height<p.clientHeight*.79&&content.scrollWidth<=content.clientWidth+2)break}
    if(content.getBoundingClientRect().bottom>p.getBoundingClientRect().top+p.clientHeight*.915||p.scrollWidth>p.clientWidth+3)over.push([i+1,p.className,content.offsetHeight,p.scrollWidth]);
  }
- window.overflowPages=over;
+ if(!root.children.length)throw Error('No pages');window.overflowPages=over;
  output.textContent=root.children.length+t(' 页 · 打印时开启背景图形并关闭页眉页脚',' pages · Enable backgrounds and disable browser headers');
  document.querySelector('nav button').hidden=false;
  window.pdfReady=true;
