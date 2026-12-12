@@ -1,8 +1,13 @@
 (() => {
   'use strict';
-  const controls = new Map();
-  const selector = '.rail,.bar,.mobilebar,.tabs.sectors,.tabs.filters,.px-nav,.policy-level';
-  const resizing = new ResizeObserver(entries => entries.forEach(({target}) => position(target)));
+  const controls = new WeakMap();
+  const selector = '.rail,.bar,.mobilebar,.tabs.sectors,.tabs.filters,#heritage-tabs,.cal-tabs,.px-nav,.policy-level';
+  const resizing = typeof ResizeObserver==='function'?new ResizeObserver(entries=>entries.forEach(({target})=>position(target))):null;
+  const changes=new MutationObserver(records=>{
+    const groups=new Set(records.map(r=>r.target.closest('.glass-group')));
+    groups.forEach(group=>{if(group)position(group)});
+  });
+  let observed=[];
   function position(group) {
     const state = controls.get(group);
     if (!state || !group.clientWidth) return;
@@ -10,12 +15,17 @@
       || (group.matches('.mobilebar') && document.querySelector('#home.active') && group.querySelector('a'));
     group.classList.toggle('lit', Boolean(target));
     if (!target) return;
+    if(group.matches('.tabs')&&!state.preview&&group.scrollWidth>group.clientWidth){
+      const left=target.offsetLeft-group.scrollLeft;
+      if(left<0||left+target.offsetWidth>group.clientWidth)group.scrollTo({left:target.offsetLeft-(group.clientWidth-target.offsetWidth)/2,behavior:reduced.matches?'auto':'smooth'});
+    }
     group.style.setProperty('--sx', target.offsetLeft+'px');
     group.style.setProperty('--sy', target.offsetTop+'px');
     group.style.setProperty('--sw', target.offsetWidth+'px');
     group.style.setProperty('--sh', target.offsetHeight+'px');
   }
   function connect() {
+    if(observed.some(el=>!el.isConnected)){changes.disconnect();resizing?.disconnect();observed=[];}
     for (const group of document.querySelectorAll(selector)) {
       if (!controls.has(group)) {
         const state={preview:null};
@@ -26,8 +36,11 @@
           group.addEventListener('pointerover',preview);group.addEventListener('pointerleave',clear);
           group.addEventListener('focusin',preview);group.addEventListener('focusout',clear);
         }
-        new MutationObserver(()=>position(group)).observe(group,{attributes:true,subtree:true,attributeFilter:['aria-current','aria-pressed']});
-        resizing.observe(group);
+      }
+      if(!observed.includes(group)){
+        observed.push(group);
+        changes.observe(group,{attributes:true,subtree:true,attributeFilter:['aria-current','aria-pressed']});
+        resizing?.observe(group);
       }
       position(group);
     }
@@ -46,7 +59,7 @@
     if(!c.logo)return null;
     const wrap=element('span','portfolio-mark');
     for(const key of ['white','color']){
-      const img=element('img',key);img.src=c.logo[key];img.alt='';wrap.append(img);
+      const img=element('img',key);img.loading='lazy';img.src=c.logo[key];img.alt='';wrap.append(img);
     }
     return wrap;
   }
@@ -64,12 +77,19 @@
       element('strong','case-outcome',text(c.display)),element('p','',text(c.business)),element('p','',text(c.outcome)),
       element('p','resource-note',text(c.disclosure)));
   });
-  fetch('data/investments.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{
+  guideData('investments').then(data=>{
     function render(){
-      const leads=element('div','lead-cases'),listed=element('div','listed-cases'),grid=element('div','portfolio-grid');
-      data.companies.forEach((c,i)=>(i<2?leads:listed).append(company(c,i<2)));
-      grid.append(leads,listed);
-      area.replaceChildren(element('h3','portfolio-heading',text(['代表性被投企业','Selected portfolio companies'])),grid);
+      const grid=element('div','portfolio-grid');
+      const groups=[['并购案例','Acquisition'],['上市案例','Listings'],['成长型投资','Early & growth capital']];
+      [[data.companies[0]],data.companies.slice(1),data.growth].forEach((items,i)=>{
+        const group=element('div','case-group');
+        group.append(element('h3','portfolio-heading',text(groups[i])));
+        items.forEach(c=>{
+          const b=company(c,i===0);
+          b.append(element('small','case-sector',text(c.sector)),element('p','print-copy',text(c.outcome)+' '+text(c.disclosure)));
+          group.append(b);
+        });grid.append(group);
+      });area.replaceChildren(grid);
     }
     document.addEventListener('guide:language',render);render();
   }).catch(()=>{area.hidden=true});

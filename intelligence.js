@@ -22,7 +22,7 @@
     {sectors:['energy','ai','air','optics','ic'],process:['assembly','volume'],address:'金唐路沿线|Jintang Road corridor',size:'约60万㎡ · 项目总建面|Approx. 600,000 m² · entire project',spec:'部分厂房层高最高7.8米，单层超过5,000㎡。|Selected buildings offer heights up to 7.8 m and floors above 5,000 m².',status:'已开园投产|Operating park',photos:['assets/factory.webp','assets/bay7-exterior.webp'],captions:['厂房内部|Workshop interior','园区外景|Park exterior'],url:'https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3477245.html'},
     {sectors:['med'],process:['clean','testing','assembly'],address:'高新区香山路1888号|1888 Xiangshan Road, High-Tech Zone',size:'约60万㎡ · 项目整体|Approx. 600,000 m² · overall programme',spec:'按产品分类核对洁净分区、排放许可及注册检验。|Review clean zoning, discharge approvals and registration testing by product.',status:'分地块建设与交付，已有企业进驻|Phased delivery with tenant occupancy',photos:['assets/medical.webp'],captions:['厂房内部|Workshop interior'],url:'https://zhgxjs.com/info/41.html'},
     {sectors:['ic','optics','energy'],process:['clean','assembly','volume','testing'],address:'北围片区 · 新沙五路625号|625 Xinsha Fifth Road, Beiwei',size:'一期一号厂房单层约1.2万㎡|Approx. 12,000 m² per floor in Phase I, Building 1',spec:'一期一号厂房首层10米，货梯最大载重5吨。|Phase I Building 1: 10 m ground floor and freight lifts up to 5 tonnes.',status:'按具体栋号核对单元及交期|Check unit and handover by building',photos:['assets/chip.webp'],captions:['厂房内部|Workshop interior'],url:'https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/gkmlpt/content/3/3504/mpost_3504319.html'},
-    {sectors:['ai','sw'],process:['assembly','testing'],address:'京珠高速西侧 · 京珠西B组团|West of the expressway · Jingzhuxi Cluster B',size:'约10.2万㎡ · 园区建筑面积|Approx. 102,000 m² · gross floor area',spec:'B组团定位于人工智能与机器人制造，A组团以研发办公与配套为主。|Cluster B focuses on AI and robotics manufacturing. Cluster A serves R&D offices and supporting uses.',status:'已建成运营，空置单元按批核实|Operating; unit availability requires confirmation',photos:[],captions:[],url:'https://zhgxjs.com/info/37.html'}
+    {sectors:['ai','sw'],process:['assembly','testing'],address:'京珠高速西侧 · 京珠西B组团|West of the expressway · Jingzhuxi Cluster B',size:'约10.2万㎡ · 园区建筑面积|Approx. 102,000 m² · gross floor area',spec:'B组团定位于人工智能与机器人制造，A组团以研发办公与配套为主。|Cluster B focuses on AI and robotics manufacturing. Cluster A serves R&D offices and supporting uses.',status:'已建成运营，空置单元按批核实|Operating; unit availability requires confirmation',photos:['assets/parks/floor-a.webp','assets/parks/floor-b.webp','assets/parks/offices.webp'],captions:['京珠西A组团 · A1塔楼奇数层（2023）|Cluster A · A1 odd floors (2023)','京珠西A组团 · A1塔楼偶数层（2023）|Cluster A · A1 even floors (2023)','京珠西A组团 · 独栋办公三层（2023）|Cluster A · detached offices, level 3 (2023)'],url:'https://zhgxjs.com/info/37.html'}
   ];
   const processTypes={assembly:'设备装配|Equipment assembly',testing:'中试检测|Pilot testing',volume:'规模制造|Volume production',clean:'洁净工艺对接|Clean-process review'};
   const parkCards=all('#space .park');
@@ -48,17 +48,53 @@
   const printFacts=node('div',{class:'facility-print'});
   facilities.forEach((f,i)=>{const title=parkCards[i].querySelector('h3').cloneNode(true);printFacts.append(title,facilityFacts(i))});
   one('.parkgrid').after(printFacts);
+  const facts=['园区定位|Focus','适配产业|Industries','建筑面积|Gross floor area','可供厂房面积|Available area','标准层面积|Typical floor','建筑层高|Floor height','楼面承重|Floor load','货梯参数|Freight lift','供电容量|Power','洁净空间|Clean space','建设及交付|Delivery'];
+  const specs=[
+    ['智造超级工厂|Advanced manufacturing','部分厂房超5,000㎡|Over 5,000 m² in select buildings','最高7.8 m|Up to 7.8 m'],
+    ['医疗器械与生物医药|Medical devices & biomedicine',null,null,null,'按产品核对分区与排放|Check zoning & discharge by product'],
+    ['半导体制造|Semiconductor manufacturing','一期1号约12,000㎡|Phase I Bldg 1, ~12,000 m²','一期1号首层10 m|Phase I Bldg 1, ground floor 10 m','一期1号最大5 t|Phase I Bldg 1, up to 5 t'],
+    ['B组团智能制造，A组团研发办公|B manufacturing, A offices','A组团塔楼1,300–1,400㎡|A towers 1,300–1,400 m²','A组团塔楼4.5 m，独栋4.2 m|A towers 4.5 m, detached offices 4.2 m']
+  ];
+  const comparison=node('details',{class:'comparison'});
+  const table=node('table'),scroll=node('div',{class:'table-scroll',tabindex:'0'},table);
+  comparison.append(node('summary',{},label('对比园区参数|Compare facilities')),scroll,
+    node('p',{},label('“—” 表示需按楼栋核实。可供面积、负荷及交付日期请联系招商团队确认。|A dash means building-specific confirmation is needed. Contact the team for availability, loads and handover.')),btn('联系招商团队|Contact the team',()=>openSheet('contact')));
+  one('#facility-filters').after(comparison);
+  function compare(printing=false){
+    const ids=facilities.map((f,i)=>i).filter(i=>!parkCards[i].hidden||printing);
+    comparison.hidden=!ids.length;
+    table.replaceChildren(node('tr',{},node('th',{},tr('项目|Parameter')),...ids.map(i=>node('th',{},parkName(i)))));
+    facts.forEach((key,j)=>{
+      const row=node('tr',{},node('th',{scope:'row'},tr(key)));
+      ids.forEach(i=>{
+        const f=facilities[i],s=specs[i];
+        const val=[s[0],null,f.size,null,s[1],s[2],null,s[3],null,s[4],f.status][j];
+        row.append(node('td',{},j===1?f.sectors.map(k=>tr(names[sectorKeys.indexOf(k)])).join(' / '):val?tr(val):'—'));
+      });table.append(row);
+    });
+  }
+  document.addEventListener('guide:language',()=>compare());
+  addEventListener('beforeprint',()=>compare(true));addEventListener('afterprint',()=>compare());
+  const zoom=node('dialog',{class:'plan-zoom'});
+  const full=node('img'),exit=btn('关闭|Close',()=>zoom.close());
+  zoom.append(exit,full);document.body.append(zoom);zoom.onclick=e=>{if(e.target===zoom)zoom.close()};
+  panel.addEventListener('keydown',e=>{if(e.target.matches('.facility-gallery img')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.click()}});
+  panel.addEventListener('click',e=>{
+    const img=e.target.closest('.facility-gallery img');
+    if(!img)return;
+    full.src=img.src;full.alt=img.alt;zoom.showModal()
+  });
   function filter(){
     const mode=one('#space [data-filter][aria-pressed=true]')?.dataset.filter||'0';
     parkCards.forEach((p,i)=>{const f=facilities[i];p.hidden=(mode!=='0'&&!p.dataset.filters.split(' ').includes(mode))||
       (sSelect.value&&!f.sectors.includes(sSelect.value))||(pSelect.value&&!f.process.includes(pSelect.value))});
-    parkEmpty.hidden=parkCards.some(p=>!p.hidden);
+    parkEmpty.hidden=parkCards.some(p=>!p.hidden);compare();
   }
   sSelect.onchange=()=>{if(sSelect.value)selectSector(sectorKeys.indexOf(sSelect.value));filter()};pSelect.onchange=filter;
   document.addEventListener('guide:parkfilter',filter);
   document.addEventListener('guide:parkdetails',({detail:i})=>{
     const f=facilities[i],gallery=node('div',{class:'facility-gallery'});
-    f.photos.forEach((src,j)=>gallery.append(node('figure',{},node('img',{src,alt:tr(f.captions[j])}),node('figcaption',{},label(f.captions[j])))));
+    f.photos.forEach((src,j)=>gallery.append(node('figure',{},node('img',{src,alt:tr(f.captions[j]),tabindex:'0',role:'button'}),node('figcaption',{},label(f.captions[j])))));
     panel.querySelector('h3').after(gallery,facilityFacts(i),node('a',{class:'operator',href:f.url,target:'_blank',rel:'noopener'},label('园区公开介绍与图集 ↗|Park profile and imagery ↗')));
   });
   let company;
@@ -75,7 +111,7 @@
     if(company.website)panel.append(node('a',{class:'operator',href:company.website,target:'_blank',rel:'noopener'},label('企业官网 ↗|Company website ↗')));
   });
   let policies=[];
-  fetch('data/policies.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{policies=d;renderMatch()}).catch(()=>{});
+  guideData('policies').then(d=>{policies=d;renderMatch()}).catch(()=>{});
   function shortlist(stageIndex,needIndex){
     const now=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
     const ms=policies.filter(d=>d.status==='verified'&&d.effectiveTo>=now&&(!d.effectiveFrom||d.effectiveFrom<=now)).flatMap(d=>d.measures).filter(m=>m.sectors.includes(sectorKeys[sector]));
@@ -163,7 +199,7 @@
     viewport.addEventListener('pointermove',e=>{if(drag?.id!==e.pointerId)return;x=e.clientX-drag.px;y=e.clientY-drag.py;paint()});
     viewport.addEventListener('lostpointercapture',()=>drag=null);
     viewport.addEventListener('keydown',e=>{if(e.target!==viewport||scale===1)return;const dirs={ArrowUp:[0,30],ArrowDown:[0,-30],ArrowRight:[-30,0],ArrowLeft:[30,0]};if(dirs[e.key]){e.preventDefault();x+=dirs[e.key][0];y+=dirs[e.key][1];paint()}});
-    new ResizeObserver(paint).observe(viewport);paint();
+    if(typeof ResizeObserver==='function')new ResizeObserver(paint).observe(viewport);paint();
   }
   const local=one('[data-map=land]'),localSelect=selectBox('按产业查看园区|Facilities by industry',Object.fromEntries(sectorKeys.map((k,i)=>[k,names[i]]))).lastElementChild;
   localSelect.setAttribute('aria-label',tr('产业地图筛选|Filter industry map'));

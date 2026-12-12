@@ -5,7 +5,7 @@
     "documentNumber": "珠府办〔2025〕8号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/zfgfxwj/content/post_3840921.html",
-    "lastVerified": "2026-12-09",
+    "lastVerified": "2026-12-12",
     "effectiveFrom": "2025-12-01",
     "effectiveTo": "2026-12-31",
     "status": "verified",
@@ -149,7 +149,9 @@
     "sectors": [
       "ic",
       "optics"
-    ]
+    ],
+    "titleEn": "Municipal IC measures",
+    "applicationWindows": []
   },
   {
     "id": "sic",
@@ -297,7 +299,9 @@
     "sectors": [
       "ic",
       "optics"
-    ]
+    ],
+    "titleEn": "Zone semiconductor and IC measures",
+    "applicationWindows": []
   },
   {
     "id": "med",
@@ -524,7 +528,9 @@
     "startBasis": "自印发之日起施行",
     "sectors": [
       "med"
-    ]
+    ],
+    "titleEn": "Zone health and biomedicine measures",
+    "applicationWindows": []
   },
   {
     "id": "citysw",
@@ -627,7 +633,9 @@
     ],
     "sectors": [
       "sw"
-    ]
+    ],
+    "titleEn": "Municipal information services policy",
+    "applicationWindows": []
   },
   {
     "id": "ai",
@@ -945,7 +953,9 @@
     ],
     "sectors": [
       "ai"
-    ]
+    ],
+    "titleEn": "Municipal AI and robotics measures",
+    "applicationWindows": []
   },
   {
     "id": "tech",
@@ -1146,7 +1156,9 @@
       "general",
       "med",
       "optics"
-    ]
+    ],
+    "titleEn": "Industrial upgrades and innovation",
+    "applicationWindows": []
   },
   {
     "id": "air",
@@ -1154,7 +1166,7 @@
     "documentNumber": "珠府〔2024〕45号",
     "level": "city",
     "source": "https://www.zhuhai.gov.cn/zw/fggw/ztfl/gyjt/content/post_3673601.html",
-    "lastVerified": "2026-12-09",
+    "lastVerified": "2026-12-12",
     "effectiveFrom": "2024-06-12",
     "effectiveTo": "2026-12-31",
     "status": "verified",
@@ -1343,7 +1355,9 @@
     ],
     "sectors": [
       "air"
-    ]
+    ],
+    "titleEn": "Municipal low-altitude aviation measures",
+    "applicationWindows": []
   },
   {
     "id": "inno",
@@ -1450,15 +1464,17 @@
       "general",
       "med",
       "optics"
-    ]
+    ],
+    "titleEn": "Innovation in the zone",
+    "applicationWindows": []
   },
   {
     "id": "land",
     "title": "关于珠海高新区强化自然资源保障推动产业高质量发展的若干措施",
     "documentNumber": "珠高〔2026〕75号",
     "level": "zone",
-    "source": "https://www.zhuhai.gov.cn/zw/fggw/gfxwj/gxq/content/post_3959304.html",
-    "lastVerified": "2026-12-06",
+    "source": "https://www.zhuhai-hitech.gov.cn/gfxwj/content/post_3959298.html",
+    "lastVerified": "2026-12-12",
     "effectiveFrom": "2026-12-12",
     "effectiveTo": "2029-12-11",
     "status": "verified",
@@ -1493,7 +1509,9 @@
     ],
     "sectors": [
       "general"
-    ]
+    ],
+    "titleEn": "Natural resources and industrial land",
+    "applicationWindows": []
   },
   {
     "id": "housing",
@@ -1544,7 +1562,9 @@
     ],
     "sectors": [
       "general"
-    ]
+    ],
+    "titleEn": "Housing for young professionals",
+    "applicationWindows": []
   },
   {
     "id": "growth",
@@ -1627,7 +1647,9 @@
     "sectors": [
       "general",
       "sw"
-    ]
+    ],
+    "titleEn": "Zone industrial action plan",
+    "applicationWindows": []
   },
   {
     "id": "zsoft",
@@ -1704,7 +1726,9 @@
     "sectors": [
       "ai",
       "sw"
-    ]
+    ],
+    "titleEn": "Zone software and AI measures",
+    "applicationWindows": []
   },
   {
     "id": "oldmed",
@@ -1723,7 +1747,9 @@
     "measures": [],
     "sectors": [
       "med"
-    ]
+    ],
+    "titleEn": "Municipal biomedicine measures",
+    "applicationWindows": []
   },
   {
     "id": "zair",
@@ -1766,7 +1792,9 @@
     ],
     "sectors": [
       "air"
-    ]
+    ],
+    "titleEn": "Zone low-altitude aviation measures",
+    "applicationWindows": []
   },
   {
     "id": "airplan",
@@ -1809,6 +1837,8 @@
     ],
     "sectors": [
       "air"
-    ]
+    ],
+    "titleEn": "Aviation planning rules",
+    "applicationWindows": []
   }
 ]

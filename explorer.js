@@ -37,19 +37,16 @@
   }
   const current=m=>['active','soon'].includes(status(m.doc));
   const money=n=>isEn()?(n>=100?'RMB '+n/100+'m':'RMB '+n*10+'k'):n.toLocaleString('zh-CN')+'万元';
-  const dataFile=async name=>{
-    const resp=await fetch(new URL('data/'+name+'.json',document.baseURI));
-    if(!resp.ok)throw Error(String(resp.status));return resp.json();
-  };
+  const dataFile=guideData;
   const wall=(items)=>{
     const list=el('ul',{class:'brand-wall'});
     for(const item of items){
       const cell=el('li',{}),name=el('span',{class:'brand-name'},item.shortName);
       if(item.logo){
-        const mark=el('span',{class:'brand-mark-slot'}),pic=el('img',{src:item.darkLogo||item.logo,alt:'',decoding:'async'});
+        const mark=el('span',{class:'brand-mark-slot'}),pic=el('img',{src:item.darkLogo||item.logo,alt:'',decoding:'async',loading:'lazy'});
         pic.onerror=()=>{mark.remove();cell.classList.add('brand-text')}; mark.append(pic);
         if(item.darkLogo && item.colorLogo && item.colorLogo!==item.darkLogo){
-          const colour=el('img',{src:item.colorLogo,alt:'',class:'brand-colour',decoding:'async'});
+          const colour=el('img',{src:item.colorLogo,alt:'',class:'brand-colour',decoding:'async',loading:'lazy'});
           colour.onload=()=>mark.classList.add('has-colour');mark.append(colour);
         }
         cell.append(mark);
@@ -61,6 +58,221 @@
     }
     return list;
   };
+  const paths=[
+  [
+    [
+      "base",
+      "掩模与工艺设备|Masks & process tools",
+      "enterprise-04 sitech"
+    ],
+    [
+      "base",
+      "芯片设计|Chip design",
+      "allwinner actions injoinic"
+    ],
+    [
+      "base",
+      "化合物制造|Compound devices",
+      "innoscience enterprise-07"
+    ],
+    [
+      "base",
+      "封装装备|Packaging tools",
+      "maxwell"
+    ],
+    [
+      "seek",
+      "先进封测服务|Advanced packaging & testing"
+    ],
+    [
+      "use",
+      "音频与电源管理|Audio & power management"
+    ]
+  ],
+  [
+    [
+      "base",
+      "化合物半导体材料|Compound substrates",
+      "enterprise-11",
+      "磷化铟、锑化镓|InP and GaSb"
+    ],
+    [
+      "link",
+      "化合物晶圆制造|Compound foundry",
+      "enterprise-07",
+      "砷化镓射频工艺|GaAs RF processes"
+    ],
+    [
+      "base",
+      "光器件与精密加工|Precision optical components",
+      "afrlaser enterprise-10"
+    ],
+    [
+      "seek",
+      "光模块与光交换|Optical modules & switches",
+      "",
+      "高速互联|High-speed links"
+    ],
+    [
+      "use",
+      "算力及高速网络|AI & high-speed networks",
+      "",
+      "数据中心|Data centres"
+    ]
+  ],
+  [
+    [
+      "base",
+      "抗体研发|Antibodies",
+      "enterprise-12"
+    ],
+    [
+      "base",
+      "组织修复|Tissue repair",
+      "eswinmed"
+    ],
+    [
+      "base",
+      "血液净化与监护|Blood purification & monitoring",
+      "jafron enterprise-15"
+    ],
+    [
+      "base",
+      "内窥镜|Endoscopy",
+      "pusheng"
+    ],
+    [
+      "link",
+      "临床与注册验证|Clinical & regulatory studies"
+    ],
+    [
+      "seek",
+      "精密医用材料|Medical materials"
+    ]
+  ],
+  [
+    [
+      "base",
+      "计算与存储|Compute & storage",
+      "unigroup"
+    ],
+    [
+      "base",
+      "云基础设施|Cloud infrastructure",
+      "enterprise-17"
+    ],
+    [
+      "base",
+      "企业数字化|Enterprise software",
+      "ygsoft enterprise-21"
+    ],
+    [
+      "base",
+      "银行运营|Bank operations",
+      "sct"
+    ],
+    [
+      "seek",
+      "行业数据服务|Sector data services"
+    ]
+  ],
+  [
+    [
+      "seek",
+      "储能与功率器件|Storage & power electronics"
+    ],
+    [
+      "base",
+      "智能电网装备|Grid equipment",
+      "cyg"
+    ],
+    [
+      "base",
+      "电力安全|Power safety",
+      "ut"
+    ],
+    [
+      "link",
+      "配电系统协作|Distribution networks"
+    ],
+    [
+      "use",
+      "园区能源管理|Industrial energy management"
+    ]
+  ],
+  [
+    [
+      "base",
+      "驱动及自动化|Drives & automation",
+      "abb"
+    ],
+    [
+      "base",
+      "视觉感知|Imaging",
+      "raysharp"
+    ],
+    [
+      "base",
+      "无人船艇|Uncrewed boats",
+      "yunzhou"
+    ],
+    [
+      "link",
+      "产业协作对接|Industry dialogue",
+      "enterprise-26"
+    ],
+    [
+      "seek",
+      "具身智能与末端执行器|Embodied AI & end effectors"
+    ],
+    [
+      "use",
+      "工业巡检|Industrial inspection"
+    ]
+  ],
+  [
+    [
+      "base",
+      "数字基础设施|Digital infrastructure",
+      "crsc"
+    ],
+    [
+      "link",
+      "遥感与智能芯片|Sensing & AI chips",
+      "enterprise-28 enterprise-29"
+    ],
+    [
+      "link",
+      "微小卫星|Small satellites",
+      "enterprise-30"
+    ],
+    [
+      "base",
+      "飞行器与系统|Aircraft & systems",
+      "ziyan enterprise-34 enterprise-35"
+    ],
+    [
+      "seek",
+      "民用测试与认证|Civil testing & certification"
+    ],
+    [
+      "use",
+      "巡检与测绘|Inspection & mapping"
+    ]
+  ]
+];
+  const roles={base:'已有基础|Established',seek:'重点招商|Investment priority',link:'潜在协作|Potential partner',use:'应用场景|End use'};
+  function drawChain(article,companies){
+    const list=paths[+article.dataset.sector],graph=el('div',{class:'network'});
+    list.forEach(([kind,title,ids,caption],i)=>{
+      const cell=el('div',{class:'node '+kind},el('small',{},'0'+(i+1)+'   '+t(roles[kind])),el('b',{},t(title)));
+      if(caption)cell.append(el('span',{},t(caption)));
+      if(ids)cell.append(wall(ids.split(' ').map(id=>companies.find(c=>c.id===id)).filter(Boolean)));
+      graph.append(cell)
+    });
+    const note=el('small',{class:'scope-note'},t('连线表示产业环节，企业间供货关系未作认定。|Lines connect industry functions and do not imply supply contracts.'));
+    article.querySelector('.chain,.sector-map').replaceWith(el('div',{class:'sector-map'},graph,note));
+  }
   function mountBrands(enterprises){
     document.dispatchEvent(new CustomEvent('guide:directory',{detail:enterprises}));
     const group=i=>enterprises.filter(x=>x.sectors.includes(rosterOrder[i]));
@@ -73,11 +285,13 @@
       rosterOrder.forEach((id,i)=>print.append(el('h4',{},t(profiles[id][0])),wall(group(i))));
       root.after(print);
     }
-    document.querySelectorAll('.sector[data-sector]').forEach(article=>{
+    const draw=()=>document.querySelectorAll('.sector[data-sector]').forEach(article=>{
+      drawChain(article,enterprises);
       const record=article.querySelector('.record');
       record.classList.add('brand-record');
       record.lastElementChild.replaceChildren(wall(group(Number(article.dataset.sector))));
     });
+    draw();document.addEventListener('guide:language',draw);
   }
   function mountPolicies(docs){
     const fallback=document.querySelector('#support .policy, #support .policygrid');
@@ -130,10 +344,10 @@
       dl.append(line('适用主体|Who can apply',t(m.doc.eligibility)));
       if(current(m) && m.capWan!==null)dl.append(line('金额上限|Award ceiling',money(m.capWan)));
       if(current(m) && m.ratePercent!==null)dl.append(line('支持比例|Support rate',m.ratePercent+'%'));
-      dl.append(line('条件与计算口径|Conditions & calculation',t(m.basis)));
+      if(current(m))dl.append(line('条件与计算口径|Conditions & calculation',t(m.basis)));
       const from=m.doc.effectiveFrom||t('自印发之日|Date of issue');
       dl.append(line('有效期|Validity',m.doc.effectiveTo?from+' — '+m.doc.effectiveTo:t('有效期限待正式文件确认|Dates pending verification')));
-      dl.append(line('申报窗口|Application window',m.doc.id==='zsoft'?t('已核实的2026批次已截止。|The verified 2026 round has closed.'):t('当前受理窗口待核对当期通知。|Check the current call for an open application window.')));
+      dl.append(line('申报窗口|Application window',accepting(m.doc)?m.doc.applicationWindows.filter(w=>w.verified&&w.source&&w.start<=today()&&today()<=w.end).map(w=>w.start+' – '+w.end).join(', '):state==='expired'?t('已失效|Expired'):m.doc.id==='zsoft'?t('已核实的2026批次已截止。|The verified 2026 round has closed.'):t('当前受理窗口待核对当期通知。|Check the current call for an open application window.')));
       const article=el('article',{class:'policy-clause'},el('small',{},t(levels[m.doc.level])+' · '+t(statuses[state])),el('h4',{},t(m.title)),dl);
       if(m.estimate&&current(m)&&!printing)article.append(calculator(m));
       return article;
@@ -178,6 +392,33 @@
     const layout=el('div',{class:'px-layout'},nav),bodyHost=el('div',{class:'px-body'});
     layout.append(bodyHost);shell.append(el('div',{class:'px-eyebrow'},'INDUSTRIAL POLICY EXPLORER'),layout);
     const stableFilters=el('div',{class:'px-filters'},levelGroup);
+    const accepting=d=>['active','soon'].includes(status(d))&&d.applicationWindows?.some(w=>w.source&&w.verified&&w.start<=today()&&today()<=w.end);
+    const views={all:'全部|All',active:statuses.active,open:'正在申报|Open calls',future:statuses.future,soon:statuses.soon,expired:statuses.expired,review:statuses.review};
+    let calendarView='all',calendarOpen=false;
+    function calendar(){
+      const box=el('details',{class:'calendar'});
+      box.open=calendarOpen;box.ontoggle=()=>{calendarOpen=box.open;document.dispatchEvent(new Event('guide:controls'))};
+      box.append(el('summary',{},t('政策动态日历|Policy calendar')+'   /   '+today()+'   ·   '+t(views.soon)+' '+docs.filter(d=>status(d)==='soon').length));
+      const tabs=el('div',{class:'tabs cal-tabs'}),rows=el('div',{class:'cal-rows'});
+      function refresh(){
+        for(const b of tabs.children)b.setAttribute('aria-pressed',String(b.dataset.view===calendarView));
+        rows.replaceChildren();
+        const eligible=docs.filter(d=>calendarView==='all'||(calendarView==='open'?accepting(d):status(d)===calendarView));
+        eligible.sort((a,b)=>(a.effectiveTo||'9999').localeCompare(b.effectiveTo||'9999'));
+        for(const d of eligible){
+          const title=[d.title,d.titleEn],range=d.effectiveTo?(d.effectiveFrom||t('印发起|Issue'))+' – '+d.effectiveTo:'—';
+          const row=button('',()=>open(title,all.filter(m=>m.doc===d),[range+' · '+statuses[status(d)].split('|')[0],range+' · '+statuses[status(d)].split('|')[1]]));
+          row.append(el('time',{},range),el('span',{},t(title)),el('b',{},t(statuses[status(d)])+(accepting(d)?' · '+t(views.open):'')));
+          rows.append(row);
+        }
+        if(!eligible.length)rows.append(el('p',{},t('暂无已核实的对应记录。|No verified entries for this filter.')));
+      }
+      for(const [id,label] of Object.entries(views)){
+        const b=button(t(label),()=>{calendarView=id;refresh()});b.dataset.view=id;tabs.append(b);
+      }
+      refresh();box.append(tabs,el('p',{},t('日期为政策有效期。仅有明确受理通知的批次列入正在申报。|Dates show policy validity. Open calls require a separate verified notice.')),rows);
+      return box;
+    }
     function render(){
       const p=profiles[sector];
       const lookup=all.filter(m=>m.sectors.includes(sector)&&status(m.doc)!=='expired');
@@ -231,7 +472,7 @@
       bodyHost.prepend(head);while(filters.nextElementSibling)filters.nextElementSibling.remove();
       if(cards.childElementCount)body.append(cards);
       if(!matches.length)body.append(el('p',{role:'status'},t('当前条件下没有已收录的匹配条款。|No recorded measure matches these filters.')));
-      body.append(el('h4',{},t(p[1])),chart);
+      body.append(calendar(),el('h4',{},t(p[1])),chart);
       if(sector==='air'){
         const bars=el('div',{class:'px-bars'});
         highlighted.filter(m=>['airlarge','aircargo','airmid'].includes(m.id)).forEach(m=>{
@@ -251,7 +492,8 @@
     let printing=false;
     function printAll(){
       printing=true;
-      print.replaceChildren();
+      print.replaceChildren(el('h3',{},t('政策日历|Policy calendar')));
+      for(const d of docs) print.append(el('p',{},t([d.title,d.titleEn])+' · '+t(statuses[status(d)])+' · '+(d.effectiveTo||'—')));
       Object.entries(profiles).forEach(([id,p])=>{
         const list=all.filter(m=>m.sectors.includes(id)&&status(m.doc)!=='expired');
         print.append(el('h3',{},t(p[0])),...list.map(detail));
@@ -270,7 +512,7 @@
     });
     render();printAll();fallback.replaceWith(shell,print);
     document.dispatchEvent(new Event('guide:controls'));
-    new MutationObserver(()=>{render();printAll();if(opening)open(opening.label,opening.items,opening.extra)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    document.addEventListener('guide:language',()=>{render();printAll();if(opening)open(opening.label,opening.items,opening.extra)});
     let day=today();const refresh=()=>{const now=today();if(now===day)return;day=now;if(pane.open)close();render();printAll()};
     addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',refresh);setInterval(refresh,60000);
   }

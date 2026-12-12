@@ -1,0 +1,1783 @@
+{
+  "version": "4.2",
+  "photography": {
+    "garden": {
+      "name": [
+        "共乐园",
+        "Gongle Garden"
+      ],
+      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3A20250920_Gongle_Yuan.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-12"
+    },
+    "temples": {
+      "name": [
+        "唐家三庙",
+        "Tangjia Three Temples"
+      ],
+      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3A%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "author": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-12"
+    },
+    "hall": {
+      "name": [
+        "唐家庙宇内景",
+        "Temple interior, Tangjia"
+      ],
+      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg/1280px-20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3A20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-12"
+    },
+    "villa": {
+      "name": [
+        "共乐园 · 园内别墅",
+        "Villa in Gongle Garden"
+      ],
+      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/20250920_Tianyuan_Bieshu.jpg/1280px-20250920_Tianyuan_Bieshu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File%3A20250920_Tianyuan_Bieshu.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-12"
+    },
+    "tingshu": {
+      "name": [
+        "唐廷枢",
+        "Tang Tingshu"
+      ],
+      "path": "assets/heritage/tingshu.webp",
+      "source": "2612珠海高新区营商环境推介，第5页，近代人物档案肖像",
+      "rights": "历史档案肖像，取自招商推介资料原图，仅取人物，不含版面或当代艺术作品。",
+      "checked": "2026-12-12"
+    },
+    "guoan": {
+      "name": [
+        "唐国安",
+        "Tang Guo’an"
+      ],
+      "path": "assets/heritage/guoan.webp",
+      "source": "2612珠海高新区营商环境推介，第5页，近代人物档案肖像",
+      "rights": "历史档案肖像，取自招商推介资料原图，仅取人物，不含版面或当代艺术作品。",
+      "checked": "2026-12-12"
+    },
+    "shaoyi": {
+      "name": [
+        "唐绍仪",
+        "Tang Shaoyi"
+      ],
+      "path": "assets/heritage/shaoyi.webp",
+      "source": "2612珠海高新区营商环境推介，第5页，近代人物档案肖像",
+      "rights": "历史档案肖像，取自招商推介资料原图，仅取人物，不含版面或当代艺术作品。",
+      "checked": "2026-12-12"
+    },
+    "suzhaozheng": {
+      "name": [
+        "苏兆征",
+        "Su Zhaozheng"
+      ],
+      "path": "assets/heritage/suzhaozheng.webp",
+      "source": "2612珠海高新区营商环境推介，第5页，近代人物档案肖像",
+      "rights": "历史档案肖像，取自招商推介资料原图，仅取人物，不含版面或当代艺术作品。",
+      "checked": "2026-12-12"
+    }
+  },
+  "events": [
+    {
+      "id": "shore",
+      "name": [
+        "珠江口的早期生活",
+        "Life along the estuary"
+      ],
+      "category": "events",
+      "place": [
+        "淇澳岛",
+        "Qi’ao Island"
+      ],
+      "time": [
+        "约4800年前",
+        "c. 4,800 years ago"
+      ],
+      "heading": [
+        "珠江口的早期生活",
+        "Life along the estuary"
+      ],
+      "summary": [
+        "后沙湾遗址保存了新石器时代沿海生活的痕迹。约4800年指遗存年代，唐家古镇的形成要晚得多。",
+        "Neolithic remains at Houshawan show how people lived on the coast about 4,800 years ago. Tangjia Old Town developed much later."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxtzzx/gkmlpt/content/3/3895/post_3895087.html"
+      ]
+    },
+    {
+      "id": "village",
+      "name": [
+        "村落初成",
+        "Early settlements"
+      ],
+      "category": "events",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "唐宋时期",
+        "Tang and Song"
+      ],
+      "heading": [
+        "村落初成",
+        "Early settlements"
+      ],
+      "summary": [
+        "唐代起，这片海湾陆续出现村落。唐家村的聚落历史可追溯至唐末。",
+        "Villages began to form around the bay during the Tang dynasty. Tangjia traces its settlement to the late Tang."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/attachment/0/239/239298/2639901.pdf#page=1",
+        "https://www.zhmuseum.org.cn/yanjiu/msfqInfo?id=34"
+      ]
+    },
+    {
+      "id": "resistance",
+      "name": [
+        "淇澳抗英",
+        "Resistance on Qi’ao"
+      ],
+      "category": "events",
+      "place": [
+        "淇澳岛",
+        "Qi’ao Island"
+      ],
+      "time": [
+        "1833",
+        "1833"
+      ],
+      "heading": [
+        "淇澳抗英",
+        "Resistance on Qi’ao"
+      ],
+      "summary": [
+        "村民在天后宫前集结，抵抗英美鸦片贩子的侵扰。白石街及附近遗址保存着这段海疆记忆。",
+        "Residents assembled outside Tin Hau Temple to resist British and American opium traders. Baishi Street and the sites nearby recall that confrontation."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=24"
+      ]
+    },
+    {
+      "id": "industry",
+      "name": [
+        "实业与留学",
+        "Industry and study abroad"
+      ],
+      "category": "events",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "19世纪中后期",
+        "Mid–late 1800s"
+      ],
+      "heading": [
+        "实业与留学",
+        "Industry and study abroad"
+      ],
+      "summary": [
+        "唐廷枢投身轮船航运与煤矿经营。黄宽赴英学医，唐国安远赴美国求学。",
+        "Tang Tingshu managed steamships and coal mines. Huang Kuan studied medicine in Britain, while Tang Guo’an went to the United States."
+      ],
+      "relatedPeople": [
+        "tingshu",
+        "huang",
+        "guoan"
+      ],
+      "image": "tingshu",
+      "imagePath": "assets/heritage/tingshu.webp",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3472683.html",
+        "https://xsg.tsinghua.edu.cn/info/1004/2090.htm",
+        "https://edinburgh.china-consulate.gov.cn/xwdt/202604/t20260430_11902899.htm"
+      ]
+    },
+    {
+      "id": "school",
+      "name": [
+        "共和与新学",
+        "A republic and a new school"
+      ],
+      "category": "events",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "1912",
+        "1912"
+      ],
+      "heading": [
+        "共和与新学",
+        "A republic and a new school"
+      ],
+      "summary": [
+        "唐绍仪出任中华民国首任内阁总理。同年，唐国安出任清华学校首任校长。",
+        "Tang Shaoyi became the Republic of China’s first premier. That same year, Tang Guo’an became the first president of Tsinghua School."
+      ],
+      "relatedPeople": [
+        "guoan",
+        "shaoyi"
+      ],
+      "image": "guoan",
+      "imagePath": "assets/heritage/guoan.webp",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://xsg.tsinghua.edu.cn/info/1004/2090.htm",
+        "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/attachment/0/392/392479/3753571.pdf#page=11"
+      ]
+    },
+    {
+      "id": "county",
+      "name": [
+        "中山模范县",
+        "Zhongshan Model County"
+      ],
+      "category": "events",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "1929",
+        "1929"
+      ],
+      "heading": [
+        "中山模范县",
+        "Zhongshan Model County"
+      ],
+      "summary": [
+        "中山县获定为全国模范县，县政府设在唐家村。",
+        "Zhongshan was named a national model county, with its administration based in Tangjia Village."
+      ],
+      "relatedPeople": [
+        "shaoyi"
+      ],
+      "image": "shaoyi",
+      "imagePath": "assets/heritage/shaoyi.webp",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhmuseum.org.cn/yanjiu/msfqInfo?id=34"
+      ]
+    },
+    {
+      "id": "zhuhai",
+      "name": [
+        "珠海建县",
+        "Zhuhai County"
+      ],
+      "category": "events",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "1953",
+        "1953"
+      ],
+      "heading": [
+        "珠海建县",
+        "Zhuhai County"
+      ],
+      "summary": [
+        "珠海县设立，唐家村再度成为县政府所在地。",
+        "With the creation of Zhuhai County, Tangjia Village again served as a county seat."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhmuseum.org.cn/yanjiu/msfqInfo?id=34"
+      ]
+    },
+    {
+      "id": "zone",
+      "name": [
+        "国家级高新区",
+        "National high-tech zone"
+      ],
+      "category": "events",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "1992",
+        "1992"
+      ],
+      "heading": [
+        "国家级高新区",
+        "National high-tech zone"
+      ],
+      "summary": [
+        "国务院批准成立珠海国家高新区。",
+        "The State Council approved the establishment of Zhuhai National High-Tech Zone."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zcyz/tzgx/gxgk/content/post_3880796.html"
+      ]
+    },
+    {
+      "id": "merger",
+      "name": [
+        "区镇合一",
+        "Integrated administration"
+      ],
+      "category": "events",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "2006",
+        "2006"
+      ],
+      "heading": [
+        "区镇合一",
+        "Integrated administration"
+      ],
+      "summary": [
+        "高新区与唐家湾镇实行区镇合一，主园区设在唐家湾。",
+        "The zone and town came under a unified administration, with the main park in Tangjiawan."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zcyz/tzgx/gxgk/content/post_3880796.html"
+      ]
+    },
+    {
+      "id": "listing",
+      "name": [
+        "中国历史文化名镇",
+        "National heritage designation"
+      ],
+      "category": "events",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "2007",
+        "2007"
+      ],
+      "heading": [
+        "中国历史文化名镇",
+        "National heritage designation"
+      ],
+      "summary": [
+        "唐家湾镇入选第三批中国历史文化名镇。唐家历史文化街区是古镇的核心区域。",
+        "Tangjiawan joined the third group of nationally designated historic and cultural towns. The historic district of Tangjia forms its core."
+      ],
+      "relatedPeople": [],
+      "image": "garden",
+      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/whjgxxgk/whgxxgk/content/mpost_3668767.html"
+      ]
+    },
+    {
+      "id": "today",
+      "name": [
+        "珠西科学城",
+        "West Zhuhai Science City"
+      ],
+      "category": "events",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "珠西科学城",
+        "West Zhuhai Science City"
+      ],
+      "summary": [
+        "从岭南街巷到大学校园，唐家湾的城市空间也容纳着科研机构、创新平台和制造企业。",
+        "Historic lanes and university campuses share the bay with research institutes, technical platforms and manufacturers."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zcyz/tzgx/gxgk/content/post_3880796.html",
+        "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/attachment/0/392/392479/3753571.pdf#page=11"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "tingshu",
+      "name": [
+        "唐廷枢",
+        "Tang Tingshu"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "19世纪",
+        "19th century"
+      ],
+      "heading": [
+        "近代实业家",
+        "Industrial pioneer"
+      ],
+      "summary": [
+        "从轮船招商局到开平矿务局，唐廷枢把航运、煤矿和铁路带进同一场工业实践。唐胥铁路承担了运煤任务。",
+        "Tang managed the China Merchants Steam Navigation Company and established the Kaiping mines. The Tangshan–Xugezhuang railway moved coal, connecting his interests in mining, rail and shipping."
+      ],
+      "relatedPeople": [
+        "tingshu"
+      ],
+      "image": "tingshu",
+      "imagePath": "assets/heritage/tingshu.webp",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11736707.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3472683.html",
+        "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/attachment/0/392/392479/3753571.pdf#page=11"
+      ]
+    },
+    {
+      "id": "guoan",
+      "name": [
+        "唐国安",
+        "Tang Guo’an"
+      ],
+      "category": "people",
+      "place": [
+        "鸡山",
+        "Jishan"
+      ],
+      "time": [
+        "1912",
+        "1912"
+      ],
+      "heading": [
+        "清华学校首任校长",
+        "First president of Tsinghua School"
+      ],
+      "summary": [
+        "少年赴美，曾在耶鲁大学学习。回国后参与清华学堂筹办，1912年出任清华学校首任校长。",
+        "A member of the Chinese Educational Mission to the United States, Tang attended Yale. He later helped establish Tsinghua and became its first president in 1912."
+      ],
+      "relatedPeople": [
+        "guoan"
+      ],
+      "image": "guoan",
+      "imagePath": "assets/heritage/guoan.webp",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://xsg.tsinghua.edu.cn/info/1004/2090.htm",
+        "https://static.nfnews.com/content/202609/02/c12779443.html?enterColumnId=14"
+      ]
+    },
+    {
+      "id": "shaoyi",
+      "name": [
+        "唐绍仪",
+        "Tang Shaoyi"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "1912 · 1929",
+        "1912 · 1929"
+      ],
+      "heading": [
+        "政治家、外交家",
+        "Statesman and diplomat"
+      ],
+      "summary": [
+        "早年赴美求学，后投身外交。1912年出任中华民国首任内阁总理，后来参与中山模范县建设。他在唐家营建的园林今天名为共乐园。",
+        "Educated in the US, Tang entered diplomacy and became the first premier of the Republic of China in 1912. He later worked on local government in Zhongshan. His garden survives as Gongle Garden."
+      ],
+      "relatedPeople": [
+        "shaoyi"
+      ],
+      "image": "shaoyi",
+      "imagePath": "assets/heritage/shaoyi.webp",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhmuseum.org.cn/yanjiu/msfqInfo?id=34",
+        "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/attachment/0/392/392479/3753571.pdf#page=11",
+        "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=17"
+      ]
+    },
+    {
+      "id": "huang",
+      "name": [
+        "黄宽",
+        "Huang Kuan (Wong Fun)"
+      ],
+      "category": "people",
+      "place": [
+        "东岸村",
+        "Dong’an Village"
+      ],
+      "time": [
+        "19世纪",
+        "19th century"
+      ],
+      "heading": [
+        "近代西医先驱",
+        "Pioneer of Western medicine in China"
+      ],
+      "summary": [
+        "黄宽从东岸村出发，在英国爱丁堡大学取得医学博士学位。归国后，他把临床诊疗与医学教学结合起来。",
+        "Born in Dong’an, Huang earned a medical degree at the University of Edinburgh. Back in China, he combined clinical practice with teaching."
+      ],
+      "relatedPeople": [
+        "huang"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://edinburgh.china-consulate.gov.cn/xwdt/202604/t20260430_11902899.htm",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3830487.html"
+      ]
+    },
+    {
+      "id": "suzhaozheng",
+      "name": [
+        "苏兆征",
+        "Su Zhaozheng"
+      ],
+      "category": "people",
+      "place": [
+        "淇澳岛",
+        "Qi’ao Island"
+      ],
+      "time": [
+        "20世纪20年代",
+        "1920s"
+      ],
+      "heading": [
+        "工人运动领袖",
+        "Labour leader"
+      ],
+      "summary": [
+        "出生于淇澳岛，早年当过海员，参与领导香港海员大罢工和省港大罢工，是中国共产党早期重要领导人。",
+        "Born on Qi’ao, Su went to sea before becoming a labour organiser. An early leader of the Communist Party of China, he helped lead the Hong Kong seamen’s strike and the Canton–Hong Kong strike."
+      ],
+      "relatedPeople": [
+        "suzhaozheng"
+      ],
+      "image": "suzhaozheng",
+      "imagePath": "assets/heritage/suzhaozheng.webp",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700493.html",
+        "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/attachment/0/392/392479/3753571.pdf#page=11"
+      ]
+    },
+    {
+      "id": "guyuan",
+      "name": [
+        "古元",
+        "Gu Yuan"
+      ],
+      "category": "people",
+      "place": [
+        "那洲",
+        "Nazhou"
+      ],
+      "time": [
+        "20世纪",
+        "20th century"
+      ],
+      "heading": [
+        "版画家、美术教育家",
+        "Printmaker and educator"
+      ],
+      "summary": [
+        "古元出生于那洲。他用木刻描绘普通人的劳动和生活，后来担任中央美术学院院长。",
+        "Born in Nazhou, Gu used woodcuts to depict ordinary people at work and at home. He later headed the Central Academy of Fine Arts."
+      ],
+      "relatedPeople": [
+        "guyuan"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700502.html"
+      ]
+    },
+    {
+      "id": "tong",
+      "name": [
+        "唐涤生",
+        "Tong Tik-sang"
+      ],
+      "category": "people",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "20世纪",
+        "20th century"
+      ],
+      "heading": [
+        "粤剧编剧家",
+        "Cantonese opera playwright"
+      ],
+      "summary": [
+        "唐涤生祖籍唐家湾。《帝女花》《紫钗记》《再世红梅记》让他的唱词与戏剧情节流传于粤港澳舞台。",
+        "Tong’s ancestral home was Tangjiawan. His librettos include The Flower Princess, The Purple Hairpin and The Reincarnation of Red Plum."
+      ],
+      "relatedPeople": [
+        "tong"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/a/202606/03/AP6a1f01afe4b0328449badd5b.html",
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "law",
+      "name": [
+        "唐宝锷",
+        "Tang Bao’e"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "法学与律师业",
+        "Law"
+      ],
+      "summary": [
+        "留学日本，参与创立中华律师公会。",
+        "He studied in Japan and helped establish the Chinese Bar Association."
+      ],
+      "relatedPeople": [
+        "law"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "wire",
+      "name": [
+        "唐元湛",
+        "Tang Yuanzhan"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "电报事业",
+        "Telegraphy"
+      ],
+      "summary": [
+        "曾赴美留学，后任上海电报总局局长。",
+        "He studied in the US and later headed the Shanghai Telegraph Bureau."
+      ],
+      "relatedPeople": [
+        "wire"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "liang",
+      "name": [
+        "梁如浩",
+        "Liang Ruhao"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "近代外交",
+        "Diplomacy"
+      ],
+      "summary": [
+        "早年随留美幼童赴美，民国时期曾任外交总长。",
+        "A student of the Chinese Educational Mission, he later served as foreign minister."
+      ],
+      "relatedPeople": [
+        "liang"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "women",
+      "name": [
+        "梁定慧",
+        "Liang Dinghui"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "革命运动",
+        "Revolutionary movement"
+      ],
+      "summary": [
+        "曾加入中国同盟会，参与近代革命运动。",
+        "She joined the Tongmenghui, a revolutionary alliance."
+      ],
+      "relatedPeople": [
+        "women"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "chem",
+      "name": [
+        "梁树权",
+        "Liang Shuquan"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "20世纪",
+        "20th century"
+      ],
+      "heading": [
+        "分析化学",
+        "Analytical chemistry"
+      ],
+      "summary": [
+        "分析化学家、教育家，中国科学院首批学部委员。",
+        "A chemist and educator, he was among the first members of the Chinese Academy of Sciences."
+      ],
+      "relatedPeople": [
+        "chem"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "overseas",
+      "name": [
+        "唐廷桂",
+        "Tang Tinggui"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "华侨社群",
+        "Overseas Chinese communities"
+      ],
+      "summary": [
+        "唐家走出的近代华侨社群领袖。",
+        "An overseas Chinese community leader with roots in Tangjia."
+      ],
+      "relatedPeople": [
+        "overseas"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "tea",
+      "name": [
+        "唐翘卿",
+        "Tang Qiaoqing"
+      ],
+      "category": "people",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "近代茶业",
+        "Tea trade"
+      ],
+      "summary": [
+        "参与创办上海茶业企业，经营茶叶贸易。",
+        "He established tea businesses in Shanghai."
+      ],
+      "relatedPeople": [
+        "tea"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
+      ]
+    },
+    {
+      "id": "mo1",
+      "name": [
+        "莫仕扬",
+        "Mo Shiyang"
+      ],
+      "category": "people",
+      "place": [
+        "会同村",
+        "Huitong Village"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "会同侨商",
+        "Huitong merchant"
+      ],
+      "summary": [
+        "莫仕扬、莫藻泉、莫干生祖孙三代在香港从事商业活动。会同村的祠堂、碉楼与宅院保存着侨乡记忆。",
+        "Three generations of the Mo family worked in Hong Kong commerce. Huitong’s ancestral halls, towers and homes reflect the village’s overseas ties."
+      ],
+      "relatedPeople": [
+        "mo1"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3615411.html"
+      ]
+    },
+    {
+      "id": "mo2",
+      "name": [
+        "莫藻泉",
+        "Mo Zaoquan"
+      ],
+      "category": "people",
+      "place": [
+        "会同村",
+        "Huitong Village"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "会同侨商",
+        "Huitong merchant"
+      ],
+      "summary": [
+        "莫仕扬、莫藻泉、莫干生祖孙三代在香港从事商业活动。会同村的祠堂、碉楼与宅院保存着侨乡记忆。",
+        "Three generations of the Mo family worked in Hong Kong commerce. Huitong’s ancestral halls, towers and homes reflect the village’s overseas ties."
+      ],
+      "relatedPeople": [
+        "mo2"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3615411.html"
+      ]
+    },
+    {
+      "id": "mo3",
+      "name": [
+        "莫干生",
+        "Mo Gansheng"
+      ],
+      "category": "people",
+      "place": [
+        "会同村",
+        "Huitong Village"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "会同侨商",
+        "Huitong merchant"
+      ],
+      "summary": [
+        "莫仕扬、莫藻泉、莫干生祖孙三代在香港从事商业活动。会同村的祠堂、碉楼与宅院保存着侨乡记忆。",
+        "Three generations of the Mo family worked in Hong Kong commerce. Huitong’s ancestral halls, towers and homes reflect the village’s overseas ties."
+      ],
+      "relatedPeople": [
+        "mo3"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3615411.html"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "oldtown",
+      "name": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "category": "places",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "历史地标",
+        "Historic site"
+      ],
+      "heading": [
+        "古镇街巷",
+        "Historic lanes"
+      ],
+      "summary": [
+        "山房路和大同路串起祠堂、旧宅和商铺。沿街的岭南民居与中西合璧建筑，记录了侨乡与外界的往来。",
+        "Shanfang and Datong roads link ancestral halls, homes and shops. Lingnan houses stand beside buildings that blend Chinese and Western design."
+      ],
+      "relatedPeople": [
+        "tingshu",
+        "law",
+        "tea",
+        "tong"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhmuseum.org.cn/yanjiu/msfqInfo?id=34",
+        "https://www.zhuhai-hitech.gov.cn/tjwz/gkmlpt/content/3/3833/post_3833546.html",
+        "https://www.ccdi.gov.cn/lswhn/wenhua/202511/t20251121_460202.html"
+      ]
+    },
+    {
+      "id": "garden",
+      "name": [
+        "共乐园",
+        "Gongle Garden"
+      ],
+      "category": "places",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "近代园林",
+        "Garden history"
+      ],
+      "summary": [
+        "唐绍仪的私家园林曾名小玲珑山馆。园中的亭榭、林荫与别墅留下了近代岭南园林的印记。",
+        "Tang Shaoyi’s private garden was once called Xiaolinglong Shanguan. Its shaded paths, pavilions and villa reflect modern Lingnan garden design."
+      ],
+      "relatedPeople": [
+        "shaoyi"
+      ],
+      "image": "garden",
+      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=17"
+      ]
+    },
+    {
+      "id": "home",
+      "name": [
+        "唐绍仪故居与望慈山房",
+        "Tang Shaoyi’s residence and Wangci Shanfang"
+      ],
+      "category": "places",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "人物故居",
+        "Historic homes"
+      ],
+      "summary": [
+        "故居由两间两层楼房并建。望慈山房是唐绍仪为纪念母亲而命名的别墅。",
+        "Two adjoining two-storey buildings form Tang’s former home. He named the separate villa Wangci Shanfang in memory of his mother."
+      ],
+      "relatedPeople": [
+        "shaoyi"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=17"
+      ]
+    },
+    {
+      "id": "temples",
+      "name": [
+        "唐家三庙",
+        "Tangjia Three Temples"
+      ],
+      "category": "places",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "历史地标",
+        "Historic site"
+      ],
+      "heading": [
+        "民间信仰",
+        "Community traditions"
+      ],
+      "summary": [
+        "三庙既是传统建筑群，也是金花诞等地方节庆的活动空间。",
+        "These neighbouring temples remain a gathering place for local celebrations, including the birthday of the goddess Jinhua."
+      ],
+      "relatedPeople": [],
+      "image": "temples",
+      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html",
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/jytabl/content/post_3814818.html"
+      ]
+    },
+    {
+      "id": "clan",
+      "name": [
+        "瑞芝唐公祠",
+        "Ruizhi Tang Ancestral Hall"
+      ],
+      "category": "places",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "清代",
+        "Qing dynasty"
+      ],
+      "heading": [
+        "祠堂与村史",
+        "Ancestral hall"
+      ],
+      "summary": [
+        "唐瑞芝家族的祠堂如今是唐家村史馆。宗族建筑成为讲述聚落和地方人物历史的空间。",
+        "The ancestral hall of Tang Ruizhi’s family now houses a museum of the village and its residents."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.ccdi.gov.cn/lswhn/wenhua/202511/t20251121_460202.html"
+      ]
+    },
+    {
+      "id": "huitong",
+      "name": [
+        "会同古村",
+        "Huitong Old Village"
+      ],
+      "category": "places",
+      "place": [
+        "会同村",
+        "Huitong Village"
+      ],
+      "time": [
+        "历史地标",
+        "Historic site"
+      ],
+      "heading": [
+        "岭南侨乡",
+        "Overseas connections"
+      ],
+      "summary": [
+        "三街八巷间，南北碉楼、莫氏大宗祠、栖霞仙馆与青云桥勾勒出村落格局。莫氏三代的商业经历连接会同与香港。今天，书店、展览与电影小馆也走进老建筑。",
+        "Two watchtowers, the Mo ancestral hall, Qixia Villa and Qingyun Bridge frame a network of three streets and eight lanes. The Mo family traded in Hong Kong. Old buildings now host books, exhibitions and film."
+      ],
+      "relatedPeople": [
+        "mo1",
+        "mo2",
+        "mo3"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3615411.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3731470.html",
+        "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/attachment/0/392/392479/3753571.pdf#page=11"
+      ]
+    },
+    {
+      "id": "qiao",
+      "name": [
+        "淇澳岛",
+        "Qi’ao Island"
+      ],
+      "category": "places",
+      "place": [
+        "淇澳岛",
+        "Qi’ao Island"
+      ],
+      "time": [
+        "历史地标",
+        "Historic site"
+      ],
+      "heading": [
+        "海岛记忆",
+        "Island history"
+      ],
+      "summary": [
+        "后沙湾遗址、天后宫、白石街、苏兆征故居与红树林，在同一座岛上串起考古、近代海疆、工人运动与滨海生态。",
+        "The Houshawan site, Tin Hau Temple, Baishi Street, Su Zhaozheng’s home and the mangroves connect archaeology, labour history and coastal ecology."
+      ],
+      "relatedPeople": [
+        "suzhaozheng"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxtzzx/gkmlpt/content/3/3895/post_3895087.html",
+        "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=24",
+        "https://www.gddsw.com.cn/zhs/3628"
+      ]
+    },
+    {
+      "id": "nazhou",
+      "name": [
+        "那洲",
+        "Nazhou"
+      ],
+      "category": "places",
+      "place": [
+        "那洲",
+        "Nazhou"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "版画之乡",
+        "Printmaking"
+      ],
+      "summary": [
+        "古元故居和陈列馆把版画家的成长经历带回村落，呈现艺术与日常生活的联系。",
+        "Gu Yuan’s family home and exhibition hall bring his life and art back into the village where he grew up."
+      ],
+      "relatedPeople": [
+        "guyuan"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700502.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    },
+    {
+      "id": "dongan",
+      "name": [
+        "东岸村",
+        "Dong’an Village"
+      ],
+      "category": "places",
+      "place": [
+        "东岸村",
+        "Dong’an Village"
+      ],
+      "time": [
+        "近代",
+        "Modern era"
+      ],
+      "heading": [
+        "医学教育",
+        "Medical education"
+      ],
+      "summary": [
+        "东岸是黄宽的故乡。村史中的海外求学故事，记录了西医传入岭南的一段历程。",
+        "The village where Huang Kuan grew up preserves the story of his studies abroad and the spread of Western medicine in Lingnan."
+      ],
+      "relatedPeople": [
+        "huang"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3830487.html",
+        "https://edinburgh.china-consulate.gov.cn/xwdt/202604/t20260430_11902899.htm"
+      ]
+    }
+  ],
+  "living": [
+    {
+      "id": "songs",
+      "name": [
+        "鸡山中秋对歌会",
+        "Jishan Mid-Autumn Song Exchange"
+      ],
+      "category": "living",
+      "place": [
+        "鸡山",
+        "Jishan"
+      ],
+      "time": [
+        "中秋",
+        "Mid-Autumn"
+      ],
+      "heading": [
+        "省级非遗",
+        "Provincial intangible heritage"
+      ],
+      "summary": [
+        "中秋相聚，一方起唱，另一方用民歌作答。村民以歌交往，也把曲调传给下一代。",
+        "At Mid-Autumn, neighbours take turns singing questions and replies, passing local melodies on to younger singers."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    },
+    {
+      "id": "dragon",
+      "name": [
+        "淇澳端午祈福巡游",
+        "Qi’ao Dragon Boat Festival Procession"
+      ],
+      "category": "living",
+      "place": [
+        "淇澳岛",
+        "Qi’ao Island"
+      ],
+      "time": [
+        "端午",
+        "Dragon Boat Festival"
+      ],
+      "heading": [
+        "省级非遗",
+        "Provincial intangible heritage"
+      ],
+      "summary": [
+        "端午时节，村民结队巡游，为滨海社区祈福。",
+        "During the Dragon Boat Festival, residents walk together to seek blessings for their coastal community."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    },
+    {
+      "id": "jinhua",
+      "name": [
+        "唐家三庙金花诞",
+        "Jinhua Festival at the Three Temples"
+      ],
+      "category": "living",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "金花诞",
+        "Jinhua Festival"
+      ],
+      "heading": [
+        "市级非遗",
+        "Municipal intangible heritage"
+      ],
+      "summary": [
+        "居民在庙宇周边相聚，祭祀和庙会延续着街坊间的联系。",
+        "Rituals and a temple fair bring neighbours together to celebrate the goddess Jinhua."
+      ],
+      "relatedPeople": [],
+      "image": "temples",
+      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    },
+    {
+      "id": "snacks",
+      "name": [
+        "唐家湾茶果",
+        "Tangjiawan tea snacks"
+      ],
+      "category": "living",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "民俗",
+        "Living tradition"
+      ],
+      "heading": [
+        "市级非遗",
+        "Municipal intangible heritage"
+      ],
+      "summary": [
+        "一份份手工茶果，是岭南家庭茶聚与节庆待客的点心。",
+        "Handmade sweet and savoury snacks accompany tea and festive gatherings in Lingnan homes."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    },
+    {
+      "id": "pastry",
+      "name": [
+        "唐家麦记饼艺",
+        "Mak Kee pastry craft"
+      ],
+      "category": "living",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "民俗",
+        "Living tradition"
+      ],
+      "heading": [
+        "市级非遗",
+        "Municipal intangible heritage"
+      ],
+      "summary": [
+        "从制馅、成形到烘制，传统饼食的手上功夫在作坊中传承。",
+        "Preparing fillings, shaping pastries and baking them are skills passed down in the workshop."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    },
+    {
+      "id": "paper",
+      "name": [
+        "岭南苏裱技艺",
+        "Lingnan painting and calligraphy mounting"
+      ],
+      "category": "living",
+      "place": [
+        "唐家古镇",
+        "Tangjia Old Town"
+      ],
+      "time": [
+        "民俗",
+        "Living tradition"
+      ],
+      "heading": [
+        "装裱与修复",
+        "Mounting and conservation"
+      ],
+      "summary": [
+        "装裱师以纸、绢等材料托裱书画，在修复中延长作品的保存时间。",
+        "Mounting specialists support paintings and calligraphy with paper and silk to preserve fragile works."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/whjgxxgk/whgxxgk/content/post_3728561.html"
+      ]
+    },
+    {
+      "id": "food",
+      "name": [
+        "唐家湾泥煨鸡",
+        "Tangjiawan clay-baked chicken"
+      ],
+      "category": "living",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "地方饮食",
+        "Local cuisine"
+      ],
+      "summary": [
+        "用泥包裹、慢火煨熟，是唐家湾的一种地方烹饪方式。",
+        "A casing of clay holds in moisture as the chicken cooks slowly."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    }
+  ],
+  "venues": [
+    {
+      "id": "study",
+      "name": [
+        "珠海留学文化馆",
+        "Zhuhai Museum of Overseas Study"
+      ],
+      "category": "venues",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "珠海留学文化馆",
+        "Zhuhai Museum of Overseas Study"
+      ],
+      "summary": [
+        "从香山学子走向世界的经历，了解近代留学与教育交流。",
+        "Discover the journeys of students from Xiangshan and the history of international education."
+      ],
+      "relatedPeople": [
+        "guoan",
+        "huang"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3827988.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
+      ]
+    },
+    {
+      "id": "memorial",
+      "name": [
+        "唐国安纪念馆",
+        "Tang Guo’an Memorial Hall"
+      ],
+      "category": "venues",
+      "place": [
+        "鸡山",
+        "Jishan"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "唐国安纪念馆",
+        "Tang Guo’an Memorial Hall"
+      ],
+      "summary": [
+        "沿着留美、回国与办学的经历，认识清华学校的早期历史。",
+        "Follow Tang from his studies in America to the founding years of Tsinghua."
+      ],
+      "relatedPeople": [
+        "guoan"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://static.nfnews.com/content/202609/02/c12779443.html?enterColumnId=14",
+        "https://www.sigs.tsinghua.edu.cn/2014/0423/c7687a14155/page.htm"
+      ]
+    },
+    {
+      "id": "memory",
+      "name": [
+        "唐家湾乡思馆",
+        "Tangjiawan Local Memories Museum"
+      ],
+      "category": "venues",
+      "place": [
+        "唐家湾",
+        "Tangjiawan"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "唐家湾乡思馆",
+        "Tangjiawan Local Memories Museum"
+      ],
+      "summary": [
+        "通过社区记忆和生活物件认识唐家湾的日常变迁。",
+        "Everyday objects and community memories tell the story of a changing town."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3827988.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3720457.html"
+      ]
+    },
+    {
+      "id": "film",
+      "name": [
+        "会同古村电影小馆",
+        "Huitong Village Film Museum"
+      ],
+      "category": "venues",
+      "place": [
+        "会同村",
+        "Huitong Village"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "会同古村电影小馆",
+        "Huitong Village Film Museum"
+      ],
+      "summary": [
+        "传统村落中的小型电影文化空间。",
+        "A small space devoted to film culture in the old village."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3827988.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3731470.html"
+      ]
+    },
+    {
+      "id": "arts",
+      "name": [
+        "会同群艺馆",
+        "Huitong Community Arts Centre"
+      ],
+      "category": "venues",
+      "place": [
+        "会同村",
+        "Huitong Village"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "会同群艺馆",
+        "Huitong Community Arts Centre"
+      ],
+      "summary": [
+        "会同五巷的旧屋活化利用，为村落引入新的艺术活动。",
+        "An adapted house on Fifth Lane accommodates community arts."
+      ],
+      "relatedPeople": [],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3731470.html"
+      ]
+    },
+    {
+      "id": "gu",
+      "name": [
+        "古元故居陈列馆",
+        "Gu Yuan Former Residence Exhibition Hall"
+      ],
+      "category": "venues",
+      "place": [
+        "那洲",
+        "Nazhou"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "古元故居陈列馆",
+        "Gu Yuan Former Residence Exhibition Hall"
+      ],
+      "summary": [
+        "从家乡生活与创作经历认识古元的版画世界。",
+        "Explore Gu’s printmaking through his roots in Nazhou."
+      ],
+      "relatedPeople": [
+        "guyuan"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700502.html"
+      ]
+    },
+    {
+      "id": "su",
+      "name": [
+        "苏兆征故居陈列馆",
+        "Su Zhaozheng Memorial Museum"
+      ],
+      "category": "venues",
+      "place": [
+        "淇澳岛",
+        "Qi’ao Island"
+      ],
+      "time": [
+        "当代",
+        "Today"
+      ],
+      "heading": [
+        "苏兆征故居陈列馆",
+        "Su Zhaozheng Memorial Museum"
+      ],
+      "summary": [
+        "从淇澳海员到工人运动领袖，展览沿着苏兆征的人生轨迹展开。",
+        "The exhibition traces Su’s journey from seafarer to labour leader."
+      ],
+      "relatedPeople": [
+        "suzhaozheng"
+      ],
+      "image": null,
+      "imagePath": null,
+      "verified": "2026-12-12",
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html",
+        "https://www.gddsw.com.cn/zhs/3628"
+      ]
+    }
+  ]
+}

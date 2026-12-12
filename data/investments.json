@@ -313,5 +313,111 @@
         "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/gyqyxxgk/content/mpost_3612250.html"
       ]
     }
+  ],
+  "growth": [
+    {
+      "shortName": [
+        "潜鸟创新",
+        "Qianniao Innovation"
+      ],
+      "sector": [
+        "跨介质机器人",
+        "Air–water robotics"
+      ],
+      "display": [
+        "天使轮",
+        "Angel"
+      ],
+      "disclosure": [
+        "2026-09-22",
+        "2026-09-22"
+      ],
+      "business": [
+        "研发能在空中、水面与水下切换的无人航行器。",
+        "Develops vehicles that move between flight, surface travel and underwater navigation."
+      ],
+      "outcome": [
+        "元禾原点领投，珠海高新金投跟投。团队已开展海上实测，珠海量产基地尚未确认。",
+        "Oriza Seed led the round with participation from Zhuhai Gaoxin Jintou. The team has conducted sea trials. No Zhuhai production site has been confirmed."
+      ],
+      "sources": [
+        "https://finance.sina.com.cn/jjxw/2026-09-22/doc-inissuic8825228.shtml",
+        "https://www.shangdaovc.cn/h-nd-14719.html"
+      ],
+      "fullName": [
+        "跨介质机器人",
+        "Air–water robotics"
+      ],
+      "investor": "珠海高新金投"
+    },
+    {
+      "shortName": [
+        "光元一创",
+        "Guangyuan Yichuang"
+      ],
+      "sector": [
+        "光学与医疗器械",
+        "Medical optics"
+      ],
+      "display": [
+        "天使轮",
+        "Angel"
+      ],
+      "disclosure": [
+        "2026-07-21",
+        "2026-07-21"
+      ],
+      "business": [
+        "面向医疗器械开发光学仪器及相关服务。",
+        "Develops optical instruments for medical applications."
+      ],
+      "outcome": [
+        "企业于2026年3月在珠海成立。珠海高新金投参与天使轮，资金用于产品与技术开发。",
+        "Established in Zhuhai in March 2026. Zhuhai Gaoxin Jintou backed its angel round for product and technology development."
+      ],
+      "sources": [
+        "https://vc.pedaily.cn/company/904381.html",
+        "https://vc.pedaily.cn/invest/y2026-s319-c2510-f2740"
+      ],
+      "fullName": [
+        "光学与医疗器械",
+        "Medical optics"
+      ],
+      "investor": "珠海高新金投"
+    },
+    {
+      "shortName": [
+        "芯曜工研",
+        "Xinyao Gongyan"
+      ],
+      "sector": [
+        "集成电路",
+        "Integrated circuits"
+      ],
+      "display": [
+        "天使+轮",
+        "Angel+"
+      ],
+      "disclosure": [
+        "2025-12",
+        "2025-12"
+      ],
+      "business": [
+        "聚焦集成电路设计和生产。",
+        "Focuses on integrated circuit design and production."
+      ],
+      "outcome": [
+        "珠海高新金投投资天使+轮，支持珠海企业发展芯片业务。产线规模和投产时间尚未披露。",
+        "Zhuhai Gaoxin Jintou backed this Zhuhai chip company in an Angel+ round. Production capacity and start dates have not been disclosed."
+      ],
+      "sources": [
+        "https://vc.pedaily.cn/invest/s319-c2510-r3133"
+      ],
+      "fullName": [
+        "集成电路",
+        "Integrated circuits"
+      ],
+      "investor": "珠海高新金投"
+    }
   ]
 }

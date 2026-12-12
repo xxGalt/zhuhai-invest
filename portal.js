@@ -2,6 +2,23 @@
 const one = (selector, root = document) => root.querySelector(selector);
 const all = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const main = one('main');
+const release=new URL(document.currentScript.src).searchParams.get('v');
+const datasets=new Map();
+function guideData(name){
+  if(!datasets.has(name))datasets.set(name,fetch('data/'+name+'.json?v='+release)
+    .then(r=>{if(!r.ok)throw Error(name+' '+r.status);return r.json()})
+    .catch(err=>{datasets.delete(name);throw err}));
+  return datasets.get(name);
+}
+const aliases={industries:'industry',companies:'ecosystem',policy:'support',policies:'support',parks:'space',funds:'capital',lifestyle:'living',history:'heritage',contact:'reach'};
+function route(){
+  const url=new URL(location.href),key=url.hash.slice(1);
+  if(Object.prototype.hasOwnProperty.call(aliases,key))url.hash=aliases[key];
+  if(['ic','med','sw','optics','ai','air','energy'].includes(key)){url.searchParams.set('sector',key);url.hash='ecosystem'}
+  if(url.href!==location.href)history.replaceState(null,'',url);
+  return url;
+}
+const initialRoute=route();
 const sectorKeys=['ic','optics','med','sw','energy','ai','air'];
 const contextChanged=()=>document.dispatchEvent(new Event('guide:context'));
 function sharedSector(){return sectorKeys.indexOf(new URL(location.href).searchParams.get('sector'))}
@@ -13,6 +30,7 @@ const desktop = matchMedia('screen and (min-width:1024px) and (hover:hover) and 
 const reduced = matchMedia('(prefers-reduced-motion:reduce)');
 let english = false;
 try { english = localStorage.getItem('zhuhai-language') === 'en'; } catch {}
+if(initialRoute.searchParams.has('lang'))english=initialRoute.searchParams.get('lang')==='en';
 let current = 0, sector = 0, desktopOn = false, animation = 0, moving = false;
 let lastWheel = -Infinity, consumed = false, accumulated = 0, direction = 0;
 let lastFocus, noticeTimer, dialogType = '', presentation = false;
@@ -32,14 +50,15 @@ function translate(root = document) {
 function setLanguage() {
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   translate();
-  document.title = words('珠海高新区 · 智能招商指南 4.1','Zhuhai High-Tech Zone · Investment Intelligence 4.1');
+  document.title = words('珠海高新区 · 数字招商门户 4.2','Zhuhai High-Tech Zone · Investment Guide 4.2');
   one('#lang').textContent = words('English','简体中文');
   updatePresentation();
   mark(current,false);
   document.dispatchEvent(new Event('guide:language'));
 }
+const menuItems=one('template#menuview').content.querySelectorAll('a span');
 function chapterName(i) {
-  const item = one('template#menuview').content.querySelectorAll('a span')[i];
+  const item = menuItems[i];
   return words(item.textContent,item.dataset.en);
 }
 const dots = chapters.map((s,i) => {
@@ -62,12 +81,12 @@ function mark(i,url=true) {
     b.firstChild.textContent = label;
     chapters[j].classList.toggle('active',j===i);
   });
-  progress.textContent = String(i+1).padStart(2,'0')+' / 12　'+chapterName(i);
+  progress.textContent = String(i+1).padStart(2,'0')+' / '+chapters.length+'　'+chapterName(i);
   contextChanged();
   if (url && location.hash !== '#'+chapters[i].id) history.replaceState(null,'','#'+chapters[i].id);
 }
 function indexFromHash() {
-  const id = location.hash.slice(1);
+  const id = route().hash.slice(1);
   // Preserve the old meeting-tool link after merging its section into Contact.
   const found = chapters.findIndex(s => s.id === (id==='contact'?'reach':id));
   return Math.max(0,found);
@@ -77,7 +96,7 @@ function stopAnimation() {
 }
 function navigate(index,options={}) {
   const i=Math.max(0,Math.min(chapters.length-1,index)), target=chapters[i];
-  stopAnimation();
+  stopAnimation();queued=0;
   if(options.reset) target.scrollTop=0;
   const hash='#'+target.id;
   if(options.history==='push'&&location.hash!==hash)history.pushState(null,'',hash);
@@ -86,13 +105,24 @@ function navigate(index,options={}) {
   const start=main.scrollTop, end=target.offsetTop-main.offsetTop;
   if(options.focus!==false)target.focus({preventScroll:true});
   if(reduced.matches||options.instant||Math.abs(end-start)<1){main.scrollTop=end;return}
-  const then=performance.now();
+  const distance=end-start;
+  if(Math.abs(distance)>main.clientHeight*1.15){
+    main.scrollTop=end;
+    target.animate?.([{opacity:.42,transform:'translateY('+Math.sign(distance)*18+'px)'},{opacity:1,transform:'none'}],{duration:440,easing:'ease-out'});
+    return;
+  }
+  const then=performance.now(),duration=560+Math.min(1,Math.abs(distance)/main.clientHeight)*100;
+  target.querySelector('figure')?.animate?.([{transform:'translateY('+Math.sign(distance)*14+'px)'},{transform:'none'}],{duration,easing:'ease-out'});
   main.classList.add('moving');moving=true;
   function step(now){
-    const t=Math.min(1,(now-then)/680);
-    main.scrollTop=start+(end-start)*(t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2);
+    const t=Math.min(1,Math.max(0,(now-then)/duration));
+    main.scrollTop=start+(end-start)*(1-(1-t)**4*(1+3*t));
     if(t<1)animation=requestAnimationFrame(step);
-    else{main.scrollTop=end;stopAnimation()}
+    else{
+      main.scrollTop=end;stopAnimation();
+      const dir=queued;queued=0;
+      if(dir&&now<queueUntil&&!inPanel())requestTurn(dir,now);
+    }
   }
   animation=requestAnimationFrame(step);
 }
@@ -104,29 +134,47 @@ function configure(){
   else if(location.hash){navigate(index,{instant:true,focus:false,history:'silent'})}
 }
 function canScroll(el,dir){return dir>0?el.scrollTop+el.clientHeight<el.scrollHeight-2:el.scrollTop>2}
+let lastDelta=0,turnAt=-Infinity,queued=0,queueUntil=0;
+function inPanel(){return dialog.open||document.documentElement.classList.contains('policy-open')}
+function requestTurn(dir,now){
+  if(moving&&now-turnAt<380){queued=dir;queueUntil=now+440;return}
+  turnAt=now;navigate(current+dir);
+}
 document.addEventListener('wheel',e=>{
-  if(!desktopOn||dialog.open||document.documentElement.classList.contains("policy-open")||e.defaultPrevented||e.ctrlKey||e.target.closest('select,input,textarea,[contenteditable=true]')||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+  if(!desktopOn||inPanel()||e.defaultPrevented||e.ctrlKey||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+  if(e.target.closest('input,select,textarea,[contenteditable=true],.mapart.zoomed'))return;
+  if(e.target.closest('.tabs,.archive-track,.table-scroll')&&Math.abs(e.deltaX)>4)return;
   e.preventDefault();
-  const now=performance.now(), d=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?main.clientHeight:1);
-  if(now-lastWheel>230){consumed=false;accumulated=0;direction=0}
-  lastWheel=now;
-  if(moving){consumed=true;return}
+  const now=performance.now(),gap=now-lastWheel;
+  const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?main.clientHeight:1),delta=Math.abs(dy),dir=Math.sign(dy);
+  const reverse=dir!==direction,discrete=e.deltaMode!==0||(Number.isInteger(delta)&&delta>=80);
+  const fresh=gap>(discrete?105:165)||(gap>55&&delta>Math.max(lastDelta*2.5,22));
+  lastWheel=now;lastDelta=delta;
+  if(reverse&&delta<3&&!fresh)return;
+  if(reverse||fresh){accumulated=0;consumed=false;direction=dir}
   if(consumed)return;
   const s=chapters[current];
-  if(canScroll(s,d)){s.scrollTop+=d;accumulated=0;if(!canScroll(s,d))consumed=true;return}
-  if(direction!==Math.sign(d)){direction=Math.sign(d);accumulated=0}
-  accumulated+=Math.abs(d);
-  if(accumulated>=32){consumed=true;navigate(current+direction)}
+  if(!moving&&canScroll(s,dir)){
+    s.scrollTop+=dy;accumulated=0;consumed=!canScroll(s,dir);return;
+  }
+  accumulated+=delta;
+  if(accumulated<34)return;
+  consumed=true;
+  if(moving&&Math.sign(chapters[current].offsetTop-main.offsetTop-main.scrollTop)!==dir){queued=0;turnAt=now;navigate(current+dir);return}
+  requestTurn(dir,now);
 },{passive:false});
 document.addEventListener('keydown',e=>{
+  if(one('.plan-zoom[open]'))return;
   if(e.key==='Escape'&&dialog.open){closeSheet();return}
   if(!desktopOn||dialog.open||document.documentElement.classList.contains("policy-open")||e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
-  if(e.target.closest('button,input,select,textarea,summary,[contenteditable=true],a'))return;
+  if(e.target.closest('input,select,textarea,summary,[contenteditable=true],.mapart.zoomed'))return;
+  if(e.target.closest('.tabs,.archive-track,.table-scroll')&&['ArrowLeft','ArrowRight'].includes(e.key))return;
   const steps={ArrowDown:1,ArrowRight:1,PageDown:1,ArrowUp:-1,ArrowLeft:-1,PageUp:-1};
   if(!(e.key in steps)&&e.key!=='Home'&&e.key!=='End')return;
-  e.preventDefault();if(e.repeat||moving)return;
+  e.preventDefault();if(e.repeat)return;
   if(e.key==='Home'||e.key==='End'){navigate(e.key==='Home'?0:chapters.length-1,{reset:true});return}
   const dir=steps[e.key],s=chapters[current];
+  if(moving){navigate(current+dir);return}
   if(!['ArrowLeft','ArrowRight'].includes(e.key)&&canScroll(s,dir)){s.scrollTop+=dir*(e.key.startsWith('Page')?s.clientHeight*.85:90);return}
   navigate(current+dir);
 });
@@ -170,10 +218,12 @@ function filterParks(i){
   document.dispatchEvent(new Event('guide:parkfilter'));
 }
 function openSheet(type){
+  if(moving)navigate(current,{instant:true,focus:false});
   if(!dialog.open){lastFocus=document.activeElement;if(dialog.showModal)dialog.showModal();else dialog.setAttribute('open','');document.body.classList.add('modal')}
   panel.replaceChildren();dialogType=type;
   if(type==='menu'||type==='visit')panel.append(one('#'+type+'view').content.cloneNode(true));
   else if(type==='contact')panel.append(one('.contact-card',one('#reach')).cloneNode(true));
+  else if(type==='heritage')document.dispatchEvent(new Event('guide:heritage'));
   else if(type==='investment')document.dispatchEvent(new Event('guide:investment'));
   else if(type==='enterprise')document.dispatchEvent(new Event('guide:company'));
   else if(type.startsWith('park')){
@@ -212,13 +262,16 @@ function generate(){
   document.dispatchEvent(new Event('guide:advice'));
 }
 function toast(s){clearTimeout(noticeTimer);one('#notice').textContent=s;noticeTimer=setTimeout(()=>one('#notice').textContent='',2300)}
+function shareBase(){
+ const u=new URL(location.href);u.hash='';u.searchParams.set('lang',english?'en':'zh');return u.href;
+}
 async function copyLink(chapter){
- const url=location.href.split('#')[0]+(chapter?'#'+chapters[current].id:'');
+ const url=shareBase()+(chapter?'#'+chapters[current].id:'');
  try{await navigator.clipboard.writeText(url);toast(words('链接已复制','Link copied'))}
  catch{window.prompt(words('复制此链接','Copy this link'),url)}
 }
 async function share(){
- const url=location.href.split('#')[0]+'#'+chapters[current].id;
+ const url=shareBase()+'#'+chapters[current].id;
  if(navigator.share){try{await navigator.share({title:document.title,url});return}catch(e){if(e.name==='AbortError')return}}
  openSheet('guide');
 }
@@ -234,7 +287,7 @@ async function togglePresentation(){
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,a');if(!b)return;
  if(b.matches('a[href^="#"]')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){const index=chapters.findIndex(s=>'#'+s.id===b.hash);if(index<0)return;e.preventDefault();if(dialog.open)closeSheet();if(b.hasAttribute('data-sector-link'))selectSector(+b.dataset.sectorLink);navigate(index,{reset:true,history:'push'});return}
- if(b.id==='lang'){english=!english;try{localStorage.setItem('zhuhai-language',english?'en':'zh')}catch{}setLanguage();return}
+ if(b.id==='lang'){english=!english;history.replaceState(null,'',shareBase()+location.hash);try{localStorage.setItem('zhuhai-language',english?'en':'zh')}catch{}setLanguage();return}
  if(b.id==='present')togglePresentation();
  else if(b.hasAttribute('data-contact'))openSheet('contact');
  else if(b.hasAttribute('data-menu'))openSheet('menu');
@@ -249,7 +302,7 @@ document.addEventListener('click',e=>{
  else if(b.hasAttribute('data-share'))share();
  else if(b.hasAttribute('data-copy'))copyLink(false);
  else if(b.hasAttribute('data-copy-chapter'))copyLink(true);
- else if(b.hasAttribute('data-print')){if(dialog.open)closeSheet();window.print()}
+ else if(b.hasAttribute('data-print')){if(dialog.open)closeSheet();Promise.allSettled(['heritage','enterprises','investments','policies'].map(guideData)).then(()=>window.print())}
 });
 panel.addEventListener('change',e=>{if(['track','stage','need'].includes(e.target.id)){visitState[e.target.id]=+e.target.value;if(e.target.id==='track'){selectSector(visitState.track);visitState.park='';panel.querySelector('[data-selected-park]')?.remove()}
  if(visitState.generated)generate()}});

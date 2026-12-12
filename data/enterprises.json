@@ -267,8 +267,8 @@
         "GaAs RF wafer processes"
       ],
       "chain": [
-        "化合物晶圆制造",
-        "Compound wafer fabrication"
+        "砷化镓射频晶圆代工。光通信方向仅列为工艺协作机会，未确认光芯片供货。",
+        "GaAs RF foundry services. Process collaboration in photonics is a possibility. Supply of optical chips has not been established."
       ],
       "local": [
         "位于唐家湾科新二路88号，高新区集成电路产业园。",
@@ -276,7 +276,10 @@
       ]
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.hxfoundry.com/about/",
-    "logoChecked": "2026-12-10"
+    "logoChecked": "2026-12-10",
+    "profileSources": [
+      "https://www.hxfoundry.com/about/"
+    ]
   },
   {
     "id": "maxwell",
@@ -490,11 +493,11 @@
       "med"
     ],
     "website": "https://www.essex.com.cn",
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
+    "logo": "assets/logos/essex-white.svg",
+    "colorLogo": "assets/logos/essex-color.svg",
+    "darkLogo": "assets/logos/essex-white.svg",
     "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
+    "rights": "依照所提供标识进行轮廓描摹，非品牌方原生 SVG，商标归原权利人。",
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
@@ -518,8 +521,8 @@
       "https://www.essex.com.cn/about/?lang=cn",
       "https://www.essexbio.com/?lang=cn"
     ],
-    "logoSource": "https://www.essex.com.cn/u_file/photo/20220818/1486726f48.png",
-    "logoChecked": "2026-12-10"
+    "logoSource": "用户提供的亿胜标识、2024高新区营商环境推介（生物医药）第16页",
+    "logoChecked": "2026-12-12"
   },
   {
     "id": "jafron",
@@ -1024,6 +1027,46 @@
     "logoChecked": "2026-12-10"
   },
   {
+    "id": "crsc",
+    "shortName": "中国通号",
+    "fullName": "中国铁路通信信号集团有限公司",
+    "sectors": [
+      "air"
+    ],
+    "logo": "assets/logos/crsc-white.svg",
+    "colorLogo": "assets/logos/crsc-color.svg",
+    "darkLogo": "assets/logos/crsc-white.svg",
+    "website": "https://www.crsc.cn/",
+    "sources": [
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3891/post_3891896.html",
+      "https://www.crsc.cn/news/tsi_4691_9732_82709.html",
+      "https://www.crsc.cn/news/tsi_1764_4776_83145.html"
+    ],
+    "lastChecked": "2026-12-12",
+    "profile": {
+      "localEnglishName": "China Railway Signal & Communication Group",
+      "business": [
+        "集团在低空数字基础设施领域布局空域管理、低空智能管控与综合运营服务。",
+        "The group develops digital infrastructure for airspace management, low-altitude traffic coordination and flight services."
+      ],
+      "products": [
+        "通信、导航、监视与低空交通管理服务系统。",
+        "Communications, navigation, surveillance and low-altitude traffic management systems."
+      ],
+      "chain": [
+        "低空基础设施与运营管理",
+        "Digital infrastructure and operations"
+      ],
+      "local": [
+        "2026年3月25日，湾区低空研究院（广东）有限公司在珠海高新区揭牌。中国通号与北京理工大学、珠海市合作，研究低空复杂环境感知及低空与轨道交通协同。",
+        "On 25 March 2026, the Greater Bay Area low-altitude research institute was inaugurated in the zone. CRSC, Beijing Institute of Technology and Zhuhai are collaborating on environmental sensing and the integration of aviation and rail transport."
+      ]
+    },
+    "logoSource": "用户提供的中国通号标识、2612珠海高新区营商环境推介第19页，视觉识别 https://thjs.crsc.cn/2824.html",
+    "logoChecked": "2026-12-12",
+    "rights": "依照所提供标识进行轮廓描摹，非品牌方原生 SVG，商标归原权利人。"
+  },
+  {
     "id": "enterprise-28",
     "shortName": "欧比特",
     "fullName": "珠海航宇微科技股份有限公司",
@@ -1129,64 +1172,6 @@
     "profileSources": [
       "https://www.innohere.com/ir/128549/business.html",
       "https://www.innohere.com/ir/128549/general.html"
-    ],
-    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
-  },
-  {
-    "id": "enterprise-31",
-    "shortName": "骏驰智联",
-    "fullName": "珠海骏驰智联科技有限公司",
-    "sectors": [
-      "air"
-    ],
-    "website": null,
-    "logo": "assets/logos/enterprise-31-white.svg",
-    "colorLogo": "assets/logos/enterprise-31-color.svg",
-    "darkLogo": "assets/logos/enterprise-31-white.svg",
-    "sources": [],
-    "rights": "企业标识仅用于本指南的企业识别，商标归权利人。素材依据见 logoSource。",
-    "identitySources": [
-      "https://pccz.court.gov.cn/filedownloads/pcajxxw/202511/b4604d07791145eabde531c9a3f3f98d/6e0977e0b3874c838e402799059e19e1/6e0977e0b3874c838e402799059e19e1.pdf?fn=%EF%BC%882025%EF%BC%89%E7%B2%A404%E7%A0%B458%E5%8F%B725%E7%A0%B458%E5%8F%B7+%E9%AA%8F%E9%A9%B0+%E7%94%B3%E6%8A%A5%E5%80%BA%E6%9D%83%E5%85%AC%E5%91%8A.pdf#page=1"
-    ],
-    "lastChecked": "2026-12-06",
-    "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
-    "logoChecked": "2026-12-10"
-  },
-  {
-    "id": "enterprise-32",
-    "shortName": "谷天",
-    "fullName": "广东谷天科技创新有限公司",
-    "sectors": [
-      "air"
-    ],
-    "website": null,
-    "logo": null,
-    "colorLogo": null,
-    "darkLogo": null,
-    "sources": [],
-    "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
-    "identitySources": [
-      "https://m.zhipin.com/companys/93debddcdcd6d2231H1y2dS4F1E~.html"
-    ],
-    "lastChecked": "2026-12-09",
-    "profile": {
-      "business": [
-        "民用航空模型与配件",
-        "Civil aircraft models and accessories"
-      ],
-      "products": [
-        "航模直升机及动力配件",
-        "Model helicopters and power accessories"
-      ],
-      "chain": [
-        "民用航空产品",
-        "Civil aviation products"
-      ]
-    },
-    "profileSources": [
-      "https://m.zhipin.com/companys/93debddcdcd6d2231H1y2dS4F1E~.html",
-      "https://www.zhuhai-hitech.gov.cn/zjgx/gxgk/content/post_3878527.html"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
     "logoChecked": "2026-12-10"
