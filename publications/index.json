@@ -1,0 +1,136 @@
+{
+  "version": "4.3.0",
+  "generated": "2026-12-13",
+  "verified": "2026-12-13",
+  "validThrough": "2026-12-31",
+  "files": {
+    "full-zh-wide.pdf": {
+      "pages": 53,
+      "size": 8002926
+    },
+    "full-zh-a4.pdf": {
+      "pages": 53,
+      "size": 7985339
+    },
+    "full-en-wide.pdf": {
+      "pages": 57,
+      "size": 5995250
+    },
+    "full-en-a4.pdf": {
+      "pages": 57,
+      "size": 5978471
+    },
+    "ic-zh-wide.pdf": {
+      "pages": 16,
+      "size": 2655300
+    },
+    "ic-zh-a4.pdf": {
+      "pages": 16,
+      "size": 2655125
+    },
+    "ic-en-wide.pdf": {
+      "pages": 17,
+      "size": 1667166
+    },
+    "ic-en-a4.pdf": {
+      "pages": 17,
+      "size": 1667676
+    },
+    "optics-zh-wide.pdf": {
+      "pages": 15,
+      "size": 2453293
+    },
+    "optics-zh-a4.pdf": {
+      "pages": 15,
+      "size": 2453592
+    },
+    "optics-en-wide.pdf": {
+      "pages": 17,
+      "size": 1474100
+    },
+    "optics-en-a4.pdf": {
+      "pages": 17,
+      "size": 1474408
+    },
+    "med-zh-wide.pdf": {
+      "pages": 14,
+      "size": 2383102
+    },
+    "med-zh-a4.pdf": {
+      "pages": 14,
+      "size": 2383602
+    },
+    "med-en-wide.pdf": {
+      "pages": 16,
+      "size": 1442341
+    },
+    "med-en-a4.pdf": {
+      "pages": 16,
+      "size": 1442449
+    },
+    "sw-zh-wide.pdf": {
+      "pages": 14,
+      "size": 2493973
+    },
+    "sw-zh-a4.pdf": {
+      "pages": 14,
+      "size": 2494164
+    },
+    "sw-en-wide.pdf": {
+      "pages": 15,
+      "size": 1565888
+    },
+    "sw-en-a4.pdf": {
+      "pages": 15,
+      "size": 1566380
+    },
+    "energy-zh-wide.pdf": {
+      "pages": 14,
+      "size": 2327635
+    },
+    "energy-zh-a4.pdf": {
+      "pages": 14,
+      "size": 2327759
+    },
+    "energy-en-wide.pdf": {
+      "pages": 15,
+      "size": 1418094
+    },
+    "energy-en-a4.pdf": {
+      "pages": 15,
+      "size": 1418275
+    },
+    "ai-zh-wide.pdf": {
+      "pages": 16,
+      "size": 2628332
+    },
+    "ai-zh-a4.pdf": {
+      "pages": 16,
+      "size": 2628943
+    },
+    "ai-en-wide.pdf": {
+      "pages": 18,
+      "size": 1627718
+    },
+    "ai-en-a4.pdf": {
+      "pages": 18,
+      "size": 1627942
+    },
+    "air-zh-wide.pdf": {
+      "pages": 14,
+      "size": 2357437
+    },
+    "air-zh-a4.pdf": {
+      "pages": 14,
+      "size": 2357153
+    },
+    "air-en-wide.pdf": {
+      "pages": 15,
+      "size": 1421333
+    },
+    "air-en-a4.pdf": {
+      "pages": 15,
+      "size": 1421576
+    }
+  }
+}
