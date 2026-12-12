@@ -1,25 +1,25 @@
 {
-  "digest": "cd37b9a75ca2cbf0b7b8657e6a5185af3b8f12f003b86f061cd20ae05201bf00",
+  "digest": "368d9c75dfadb741c949f80673384c8557e9743bd3059b4c5d9c0fc60b887327",
   "version": "4.3.0",
   "generated": "2026-12-13",
   "verified": "2026-12-13",
   "validThrough": "2026-12-31",
   "files": {
     "full-zh-wide.pdf": {
-      "pages": 53,
-      "size": 8240714
+      "pages": 54,
+      "size": 9003970
     },
     "full-zh-a4.pdf": {
-      "pages": 53,
-      "size": 8227211
+      "pages": 54,
+      "size": 8990460
     },
     "full-en-wide.pdf": {
-      "pages": 57,
-      "size": 6221948
+      "pages": 58,
+      "size": 6975348
     },
     "full-en-a4.pdf": {
-      "pages": 57,
-      "size": 6207333
+      "pages": 58,
+      "size": 6960749
     },
     "ic-zh-wide.pdf": {
       "pages": 16,
@@ -103,19 +103,19 @@
     },
     "ai-zh-wide.pdf": {
       "pages": 16,
-      "size": 2699066
+      "size": 2706382
     },
     "ai-zh-a4.pdf": {
       "pages": 16,
-      "size": 2699456
+      "size": 2706813
     },
     "ai-en-wide.pdf": {
       "pages": 18,
-      "size": 1676144
+      "size": 1678334
     },
     "ai-en-a4.pdf": {
       "pages": 18,
-      "size": 1676250
+      "size": 1678408
     },
     "air-zh-wide.pdf": {
       "pages": 14,
