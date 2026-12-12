@@ -33,6 +33,24 @@ jobs:
           if [[ "${{ github.event_name }}" != workflow_dispatch ]] && [[ -f publications/index.json ]] && node -e 'const i=require("./publications/index.json");process.exit(i.digest===process.argv[1] && (!i.validThrough||i.validThrough>=process.argv[2])?0:1)' "$digest" "$(TZ=Asia/Shanghai date +%F)"; then
             echo "cached=yes" >> "$GITHUB_OUTPUT"
           fi
+      - name: Verify production guide and downloads after Pages publish
+        if: steps.edition.outputs.cached == 'yes' && github.ref_name == 'main' && github.event_name == 'push'
+        run: |
+          site="https://xxgalt.github.io/zhuhai-invest"
+          for attempt in {1..32}; do
+            if curl -fsSL --max-time 12 "$site/publications/index.json?build=$GITHUB_SHA" -o /tmp/manifest && cmp -s publications/index.json /tmp/manifest; then
+              break
+            fi
+            sleep 8
+          done
+          cmp publications/index.json /tmp/manifest
+          curl -fsSL "$site/guide.html?build=$GITHUB_SHA" -o /tmp/live
+          grep -q 'export.js?v=4.3.0' /tmp/live
+          for name in full-zh-wide full-en-a4 ic-zh-wide air-en-wide; do
+            curl -fsSL --retry 2 "$site/publications/$name.pdf?build=$GITHUB_SHA" -o /tmp/book
+            cmp "publications/$name.pdf" /tmp/book
+            echo "$name.pdf OK"
+          done
       - if: steps.edition.outputs.cached != 'yes'
         run: |
           sudo apt-get update -qq >/dev/null
@@ -41,7 +59,7 @@ jobs:
           npx playwright install chromium
       - if: steps.edition.outputs.cached != 'yes'
         env:
-          GH_TOKEN: ${{ github.token }}
+          PAGES_TOKEN: ${{ github.token }}
           INPUT_DIGEST: ${{ steps.edition.outputs.digest }}
         run: |
           python3 -m http.server 8099 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
@@ -54,6 +72,6 @@ jobs:
             git commit -m "Publish validated investment guides"
             git push
             if [[ "$GITHUB_REF_NAME" == main ]]; then
-              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+              GH_TOKEN="$PAGES_TOKEN" gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
             fi
           fi

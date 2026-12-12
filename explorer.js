@@ -509,7 +509,7 @@
     document.addEventListener('guide:language',()=>{render();;if(opening)open(opening.label,opening.items,opening.extra)});
     let day=today();const refresh=()=>{const now=today();if(now===day)return;day=now;if(pane.open)close();render();document.dispatchEvent(new Event("guide:day"));};
     setInterval(()=>{if(!document.hidden)refresh()},60000);
-    addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',refresh);setInterval(refresh,60000);
+    addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',refresh);
   }
   dataFile('policies').then(mountPolicies).catch(e=>console.warn('Policy explorer:',e.message));
   dataFile('enterprises').then(mountCharts).catch(e=>console.warn('Enterprise directory:',e.message));
