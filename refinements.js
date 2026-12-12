@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const controls = new WeakMap();
-  const selector = '.rail,.bar,.mobilebar,.tabs.sectors,.tabs.filters,#heritage-tabs,.cal-tabs,.px-nav,.policy-level';
+  const selector = '.rail,.bar,.mobilebar,.tabs.sectors,.tabs.filters,#heritage-tabs,.cal-tabs,.export-tabs,.px-nav,.policy-level';
   const resizing = typeof ResizeObserver==='function'?new ResizeObserver(entries=>entries.forEach(({target})=>position(target))):null;
   const changes=new MutationObserver(records=>{
     const groups=new Set(records.map(r=>r.target.closest('.glass-group')));
@@ -73,7 +73,7 @@
   }
   document.addEventListener('guide:investment',()=>{
     if(!selected)return;
-    const c=selected;panel.append(element('small','subhead',text(c.sector)),element('h2','',text(c.shortName)),element('p','',text(c.fullName)),
+    const c=selected;panel.append(element('small','subhead',text(c.sector)),element('h2','',text(c.shortName)),element('p','',english?text(c.fullName)+' · '+c.fullName[0]:text(c.fullName)),
       element('strong','case-outcome',text(c.display)),element('p','',text(c.business)),element('p','',text(c.outcome)),
       element('p','resource-note',text(c.disclosure)));
   });
@@ -81,7 +81,7 @@
     function render(){
       const grid=element('div','portfolio-grid');
       const groups=[['并购案例','Acquisition'],['上市案例','Listings'],['成长型投资','Early & growth capital']];
-      [[data.companies[0]],data.companies.slice(1),data.growth].forEach((items,i)=>{
+      [[data.companies[0]],data.companies.slice(1),data.growth.filter(x=>x.verification==='reported')].forEach((items,i)=>{
         const group=element('div','case-group');
         group.append(element('h3','portfolio-heading',text(groups[i])));
         items.forEach(c=>{

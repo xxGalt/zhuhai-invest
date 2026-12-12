@@ -13,7 +13,7 @@
     border:1px solid #e6f4ff63;border-radius:21px;
     background:linear-gradient(150deg,#deefff38,#b5d7eb12 53%,#acc5ec2e);
     box-shadow:inset 0 1px 1px #ffffff44,inset 0 -1px 4px #c5e1fa1a,0 2px 5px #0002;
-    opacity:0;transition:transform 430ms cubic-bezier(.21,.83,.23,1),width 400ms cubic-bezier(.26,.88,.23,1),height 430ms ease,opacity 170ms;
+    opacity:0;transition:transform 430ms cubic-bezier(.2,.86,.26,1.035),width 400ms cubic-bezier(.26,.88,.23,1.07),height 430ms ease,opacity 170ms;
   }
   .glass-group.lit::before{opacity:1}
   .glass-group>button,.glass-group>a{position:relative;z-index:0;border:0;background:none;color:#ced9e2;box-shadow:none;transition:color .18s,transform .18s}

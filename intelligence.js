@@ -10,21 +10,300 @@
   const link=(text,hash)=>node('a',{href:'#'+hash},label(text));
   const names=['半导体与集成电路|Semiconductors & ICs','光通信与光电|Optical communications','生物医药与医疗器械|Biomedicine & devices','软件与信息服务|Software & services','新能源与智能电网|New energy & grids','人工智能与机器人|AI & robotics','低空经济|Civil aviation'];
   const resources=[
-    {parks:[2,0],lab:'RISC-V生态应用创新中心|RISC-V ecosystem innovation centre',scenario:'芯片开发工具、流片及封测试用|Design tools, tape-out and packaging validation',policies:['eda','mask14','clean']},
+    {parks:[2,5,0],lab:'RISC-V生态应用创新中心|RISC-V ecosystem innovation centre',scenario:'芯片开发工具、流片及封测试用|Design tools, tape-out and packaging validation',policies:['eda','mask14','clean']},
     {parks:[2,0],lab:'高校光电研究团队与公共检测平台|University photonics teams and shared testing',scenario:'高速光器件接口与可靠性验证|High-speed interface and reliability testing',policies:['upgrade','clean','lab']},
-    {parks:[1],lab:'广东省医疗器械质量监督检验所珠海实验室|Zhuhai medical-device quality testing laboratory',scenario:'核对注册检验范围与洁净生产条件|Review registration testing and clean production',policies:['trial','medplant','foreigncert']},
-    {parks:[3],lab:'人工智能创新中心与珠西科学城智算资源|AI innovation centre and Science City computing resources',scenario:'行业软件、数据治理与场景试点|Enterprise software, data governance and pilots',policies:['swrd','swplatform','swcert']},
-    {parks:[0,2],lab:'高校电力电子与控制研究团队|University power electronics and control groups',scenario:'储能设备、配电及能源管理验证|Storage, distribution and energy-management validation',policies:['green','digital','upgrade']},
-    {parks:[3,0],lab:'人工智能与具身智能创新中心|AI and embodied intelligence innovation centres',scenario:'机器人样机、产线及巡检验证|Robot prototyping, line integration and inspection trials',policies:['robot','compute','model']},
-    {parks:[0],lab:'高校与公共技术服务平台|Universities and shared technical services',scenario:'民用产品测试、适航文件与试验排期|Civil product testing, certification records and scheduling',policies:['flight','airlarge','landingsite']}
+    {parks:[1,10],lab:'广东省医疗器械质量监督检验所珠海实验室|Zhuhai medical-device quality testing laboratory',scenario:'核对注册检验范围与洁净生产条件|Review registration testing and clean production',policies:['trial','medplant','foreigncert']},
+    {parks:[4,8,7],lab:'AI+ OPC 创客社区与智算资源|AI+ OPC community and computing',scenario:'行业软件、数据治理与场景试点|Enterprise software, data governance and pilots',policies:['swrd','swplatform','swcert']},
+    {parks:[0,9,2],lab:'高校电力电子与控制研究团队|University power electronics and control groups',scenario:'储能设备、配电及能源管理验证|Storage, distribution and energy-management validation',policies:['green','digital','upgrade']},
+    {parks:[3,0],lab:'具身智能创新中心与 OPC 社区|Embodied AI centre & OPC',scenario:'机器人样机、产线及巡检验证|Robot prototyping, line integration and inspection trials',policies:['robot','compute','model']},
+    {parks:[0],lab:'银坑动态测试基地|Yinkeng flight tests',scenario:'民用产品测试、适航文件与试验排期|Civil product testing, certification records and scheduling',policies:['flight','airlarge','landingsite']}
   ];
   const facilities=[
-    {sectors:['energy','ai','air','optics','ic'],process:['assembly','volume'],address:'金唐路沿线|Jintang Road corridor',size:'约60万㎡ · 项目总建面|Approx. 600,000 m² · entire project',spec:'部分厂房层高最高7.8米，单层超过5,000㎡。|Selected buildings offer heights up to 7.8 m and floors above 5,000 m².',status:'已开园投产|Operating park',photos:['assets/factory.webp','assets/bay7-exterior.webp'],captions:['厂房内部|Workshop interior','园区外景|Park exterior'],url:'https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3477245.html'},
-    {sectors:['med'],process:['clean','testing','assembly'],address:'高新区香山路1888号|1888 Xiangshan Road, High-Tech Zone',size:'约60万㎡ · 项目整体|Approx. 600,000 m² · overall programme',spec:'按产品分类核对洁净分区、排放许可及注册检验。|Review clean zoning, discharge approvals and registration testing by product.',status:'分地块建设与交付，已有企业进驻|Phased delivery with tenant occupancy',photos:['assets/medical.webp'],captions:['厂房内部|Workshop interior'],url:'https://zhgxjs.com/info/41.html'},
-    {sectors:['ic','optics','energy'],process:['clean','assembly','volume','testing'],address:'北围片区 · 新沙五路625号|625 Xinsha Fifth Road, Beiwei',size:'一期一号厂房单层约1.2万㎡|Approx. 12,000 m² per floor in Phase I, Building 1',spec:'一期一号厂房首层10米，货梯最大载重5吨。|Phase I Building 1: 10 m ground floor and freight lifts up to 5 tonnes.',status:'按具体栋号核对单元及交期|Check unit and handover by building',photos:['assets/chip.webp'],captions:['厂房内部|Workshop interior'],url:'https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/gkmlpt/content/3/3504/mpost_3504319.html'},
-    {sectors:['ai','sw'],process:['assembly','testing'],address:'京珠高速西侧 · 京珠西B组团|West of the expressway · Jingzhuxi Cluster B',size:'约10.2万㎡ · 园区建筑面积|Approx. 102,000 m² · gross floor area',spec:'B组团定位于人工智能与机器人制造，A组团以研发办公与配套为主。|Cluster B focuses on AI and robotics manufacturing. Cluster A serves R&D offices and supporting uses.',status:'已建成运营，空置单元按批核实|Operating; unit availability requires confirmation',photos:['assets/parks/floor-a.webp','assets/parks/floor-b.webp','assets/parks/offices.webp'],captions:['京珠西A组团 · A1塔楼奇数层（2023）|Cluster A · A1 odd floors (2023)','京珠西A组团 · A1塔楼偶数层（2023）|Cluster A · A1 even floors (2023)','京珠西A组团 · 独栋办公三层（2023）|Cluster A · detached offices, level 3 (2023)'],url:'https://zhgxjs.com/info/37.html'}
-  ];
-  const processTypes={assembly:'设备装配|Equipment assembly',testing:'中试检测|Pilot testing',volume:'规模制造|Volume production',clean:'洁净工艺对接|Clean-process review'};
+  {
+    "sectors": [
+      "energy",
+      "ai",
+      "air",
+      "optics",
+      "ic"
+    ],
+    "process": [
+      "assembly",
+      "volume"
+    ],
+    "address": "金唐路沿线|Jintang Road corridor",
+    "size": "约60万㎡ · 项目总建面|Approx. 600,000 m² · entire project",
+    "spec": "部分厂房层高最高7.8米，单层超过5,000㎡。|Selected buildings offer heights up to 7.8 m and floors above 5,000 m².",
+    "status": "已开园投产|Operating park",
+    "photos": [
+      "assets/factory.webp",
+      "assets/bay7-exterior.webp"
+    ],
+    "captions": [
+      "厂房内部|Workshop interior",
+      "园区外景|Park exterior"
+    ],
+    "url": "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3477245.html",
+    "name": "港湾7号 · 智造超级工厂|Tech Bay 7 · Superfactory",
+    "groups": "3",
+    "focus": "先进制造|Manufacturing",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "med"
+    ],
+    "process": [
+      "clean",
+      "testing",
+      "assembly"
+    ],
+    "address": "高新区香山路1888号|1888 Xiangshan Road, High-Tech Zone",
+    "size": "约60万㎡ · 项目整体|Approx. 600,000 m² · overall programme",
+    "spec": "按产品分类核对洁净分区、排放许可及注册检验。|Review clean zoning, discharge approvals and registration testing by product.",
+    "status": "分地块建设与交付，已有企业进驻|Phased delivery with tenant occupancy",
+    "photos": [
+      "assets/medical.webp"
+    ],
+    "captions": [
+      "厂房内部|Workshop interior"
+    ],
+    "url": "https://zhgxjs.com/info/41.html",
+    "name": "港湾8号 · 大湾区医疗器械生物医药产业园|Tech Bay 8 · Medical & Biopharma",
+    "groups": "4",
+    "focus": "医疗器械与生物医药|Medical devices & biomedicine",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "ic",
+      "optics",
+      "energy"
+    ],
+    "process": [
+      "clean",
+      "assembly",
+      "volume",
+      "testing"
+    ],
+    "address": "北围片区 · 新沙五路625号|625 Xinsha Fifth Road, Beiwei",
+    "size": "一期一号厂房单层约1.2万㎡|Approx. 12,000 m² per floor in Phase I, Building 1",
+    "spec": "一期一号厂房首层10米，货梯最大载重5吨。|Phase I Building 1: 10 m ground floor and freight lifts up to 5 tonnes.",
+    "status": "按具体栋号核对单元及交期|Check unit and handover by building",
+    "photos": [
+      "assets/chip.webp"
+    ],
+    "captions": [
+      "厂房内部|Workshop interior"
+    ],
+    "url": "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/gkmlpt/content/3/3504/mpost_3504319.html",
+    "name": "格创 · 芯谷|Gechuang · Chip Valley",
+    "groups": "3 4",
+    "focus": "集成电路与智能制造|ICs & smart manufacturing",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "ai",
+      "sw"
+    ],
+    "process": [
+      "assembly",
+      "testing"
+    ],
+    "address": "京珠高速西侧 · 京珠西B组团|West of the expressway · Jingzhuxi Cluster B",
+    "size": "约10.2万㎡ · 园区建筑面积|Approx. 102,000 m² · gross floor area",
+    "spec": "B组团定位于人工智能与机器人制造，A组团以研发办公与配套为主。|Cluster B focuses on AI and robotics manufacturing. Cluster A serves R&D offices and supporting uses.",
+    "status": "已建成运营，空置单元按批核实|Operating; unit availability requires confirmation",
+    "photos": [],
+    "captions": [],
+    "url": "https://zhgxjs.com/info/37.html",
+    "name": "港湾5号 · 人工智能与机器人产业园|Tech Bay 5 · AI & Robotics",
+    "groups": "3 4",
+    "focus": "B组团 · 机器人制造|Cluster B · robotics",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "ic",
+      "sw",
+      "ai"
+    ],
+    "process": [
+      "office"
+    ],
+    "size": "28万㎡ · 全园|280,000 m² overall",
+    "address": "唐家湾港湾大道旁|Gangwan Avenue",
+    "spec": "港区、湾区及创意云端，含办公与孵化空间。|Three precincts offer offices and incubation space.",
+    "status": "已有企业入驻|Occupied",
+    "url": "https://zhgxjs.com/info/29.html",
+    "photos": [
+      "assets/harbour-960.webp"
+    ],
+    "captions": [
+      "港湾1号 · 科创园|Tech Bay 1 · Science Park"
+    ],
+    "name": "港湾1号 · 科创园|Tech Bay 1 · Science Park",
+    "groups": "1",
+    "focus": "孵化、软件与芯片设计|Incubation, software and IC design",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "ic"
+    ],
+    "process": [
+      "office"
+    ],
+    "size": "2.6万㎡ · 产业空间|26,000 m² business space",
+    "address": "港湾1号科创园内|Within Science Park",
+    "spec": "另配约8,000㎡配套，部分复式办公层高6.5米。子载体面积不另累加。|About 8,000 m² of amenities alongside 6.5 m duplex offices. Included in the parent park.",
+    "status": "单元按期核实|Verify individual units",
+    "url": "https://zhgxjs.com/info/30.html",
+    "photos": [],
+    "captions": [],
+    "name": "港湾1号 · 创意云端|Tech Bay 1 · Creative Cloud",
+    "groups": "1 4",
+    "focus": "集成电路设计孵化|IC design incubation",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "sw",
+      "ic",
+      "ai",
+      "med",
+      "optics",
+      "energy",
+      "air"
+    ],
+    "process": [
+      "office"
+    ],
+    "size": "6万㎡|60,000 m²",
+    "address": "科技创新海岸|Innovation Coast",
+    "spec": "孵化、成果展示及项目路演。|Incubation, technology showcases and pitching.",
+    "status": "国家级科技企业孵化器|National technology incubator",
+    "url": "https://zhgxjs.com/info/18.html",
+    "photos": [],
+    "captions": [],
+    "name": "港湾2号 · 双博基地|Tech Bay 2 · Research Incubator",
+    "groups": "1",
+    "focus": "博士博士后创业与成果转化|Doctoral and postdoctoral ventures",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "sw",
+      "ai",
+      "ic",
+      "optics"
+    ],
+    "process": [
+      "office"
+    ],
+    "size": "24.5万㎡|245,000 m²",
+    "address": "京珠高速出口处|Jingzhu Expressway exit",
+    "spec": "共7栋，含3栋独栋办公产品。|Seven buildings including three standalone offices.",
+    "status": "交付按栋确认|Confirm handover by building",
+    "url": "https://zhgxjs.com/info/33.html",
+    "photos": [],
+    "captions": [],
+    "name": "港湾3号 · 总部经济园|Tech Bay 3 · Headquarters",
+    "groups": "2",
+    "focus": "企业总部与研发办公|Headquarters and R&D",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "sw",
+      "ai",
+      "ic",
+      "optics"
+    ],
+    "process": [
+      "office"
+    ],
+    "size": "10.9万㎡|109,000 m²",
+    "address": "京珠西A组团|Jingzhuxi Cluster A",
+    "spec": "研发与技术服务。A1塔楼标准层约1,300至1,400㎡。|Technology services. Typical A1 floors span 1,300–1,400 m².",
+    "status": "按单元核实|Check individual units",
+    "url": "https://zhgxjs.com/info/35.html",
+    "photos": [
+      "assets/parks/floor-a.webp",
+      "assets/parks/floor-b.webp",
+      "assets/parks/offices.webp"
+    ],
+    "captions": [
+      "京珠西A组团 · A1塔楼奇数层（2023）|Cluster A · A1 odd floors (2023)",
+      "京珠西A组团 · A1塔楼偶数层（2023）|Cluster A · A1 even floors (2023)",
+      "京珠西A组团 · 独栋办公三层（2023）|Cluster A · detached offices, level 3 (2023)"
+    ],
+    "name": "港湾5号 · 科技创新走廊|Tech Bay 5 · Innovation Corridor",
+    "groups": "1 2",
+    "focus": "A组团 · 科研办公|Cluster A · research offices",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "ai",
+      "energy",
+      "ic",
+      "air"
+    ],
+    "process": [
+      "volume",
+      "assembly"
+    ],
+    "size": "7.6万㎡ · 一二期|76,000 m² · both phases",
+    "address": "金鼎片区|Jinding",
+    "spec": "两期两栋厂房，设吊装口和工业电梯。|Two blocks with hoisting openings and industrial lifts.",
+    "status": "已有企业入驻|Operating",
+    "url": "https://zhgxjs.com/info/38.html",
+    "photos": [],
+    "captions": [],
+    "name": "港湾6号 · 金鸿工业园|Tech Bay 6 · Jinhong",
+    "groups": "3",
+    "focus": "工业上楼与研发制造|Multi-storey manufacturing",
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "sectors": [
+      "med",
+      "ai"
+    ],
+    "process": [
+      "volume"
+    ],
+    "size": "26.19万㎡ · 项目|261,900 m² project",
+    "address": "那洲与会同片区|Nazhou–Huitong",
+    "spec": "规划甲类库房、污水处理、双回路供电与冷链。|Plans include Class A storage, wastewater treatment, dual feeds and cold chains.",
+    "status": "建设进度与交付待核|Verify construction and handover",
+    "url": "https://zhgxjs.com/info/772.html",
+    "photos": [],
+    "captions": [],
+    "name": "港湾9号 · 大湾区生物智造健康产业园|Tech Bay 9 · Biomanufacturing",
+    "groups": "4",
+    "focus": "生物制造、健康食品与新材料|Biomanufacturing, food and materials",
+    "verifiedAt": "2026-12-13"
+  }
+];
+  window.parkCatalog=facilities;
+  const grid=one('.parkgrid');
+  facilities.forEach((f,i)=>{
+    const card=node('article',{class:'park','data-filters':f.groups});
+    if(i<3||i===4)card.append(node('img',{src:f.photos[0],alt:tr(f.name),loading:'lazy'}));
+    else card.append(node('div',{class:'facility-area'},label(f.size)));
+    card.append(node('h3',{},label(f.name)),node('button',{'data-park':i,type:'button'},label('查看园区 ↗|View park ↗')),node('div',{class:'parkcopy'},node('p',{},label(f.focus))));
+    grid.append(card);
+  });
+  const browse=node('div',{class:'park-browse'});
+  for(const dir of [-1,1]){
+    const arrow=btn(dir===1?'下一组 →|Next →':'← 上一组|← Previous',()=>grid.scrollBy({left:dir*grid.clientWidth*.82,behavior:reduced.matches?'auto':'smooth'}));
+    browse.append(arrow);
+  }
+  one('#facility-filters').append(browse);
+  const processTypes={office:'研发办公|R&D offices',assembly:'设备装配|Equipment assembly',testing:'中试检测|Pilot testing',volume:'规模制造|Volume production',clean:'洁净工艺对接|Clean-process review'};
   const parkCards=all('#space .park');
   const parkName=i=>parkCards[i].querySelector('h3').textContent.trim();
   function field(heading,body){return node('div',{class:'resource-field'},node('small',{},label(heading)),node('p',{},label(body)))}
@@ -45,36 +324,30 @@
   const parkEmpty=node('p',{hidden:''},label('当前筛选条件下没有已收录的园区。|No listed facility matches these filters.'));
   const sSelect=sectorFilter.lastChild,pSelect=processFilter.lastChild;
   one('#facility-filters').append(sectorFilter,processFilter,parkEmpty);
-  const printFacts=node('div',{class:'facility-print'});
-  facilities.forEach((f,i)=>{const title=parkCards[i].querySelector('h3').cloneNode(true);printFacts.append(title,facilityFacts(i))});
-  one('.parkgrid').after(printFacts);
-  const facts=['园区定位|Focus','适配产业|Industries','建筑面积|Gross floor area','可供厂房面积|Available area','标准层面积|Typical floor','建筑层高|Floor height','楼面承重|Floor load','货梯参数|Freight lift','供电容量|Power','洁净空间|Clean space','建设及交付|Delivery'];
-  const specs=[
-    ['智造超级工厂|Advanced manufacturing','部分厂房超5,000㎡|Over 5,000 m² in select buildings','最高7.8 m|Up to 7.8 m'],
-    ['医疗器械与生物医药|Medical devices & biomedicine',null,null,null,'按产品核对分区与排放|Check zoning & discharge by product'],
-    ['半导体制造|Semiconductor manufacturing','一期1号约12,000㎡|Phase I Bldg 1, ~12,000 m²','一期1号首层10 m|Phase I Bldg 1, ground floor 10 m','一期1号最大5 t|Phase I Bldg 1, up to 5 t'],
-    ['B组团智能制造，A组团研发办公|B manufacturing, A offices','A组团塔楼1,300–1,400㎡|A towers 1,300–1,400 m²','A组团塔楼4.5 m，独栋4.2 m|A towers 4.5 m, detached offices 4.2 m']
-  ];
+  const facts=['园区定位|Focus','适配产业|Industries','面积及口径|Area & scope','项目位置|Location','工艺条件|Specifications','交付状态|Status'];
   const comparison=node('details',{class:'comparison'});
   const table=node('table'),scroll=node('div',{class:'table-scroll',tabindex:'0'},table);
   comparison.append(node('summary',{},label('对比园区参数|Compare facilities')),scroll,
     node('p',{},label('“—” 表示需按楼栋核实。可供面积、负荷及交付日期请联系招商团队确认。|A dash means building-specific confirmation is needed. Contact the team for availability, loads and handover.')),btn('联系招商团队|Contact the team',()=>openSheet('contact')));
   one('#facility-filters').after(comparison);
-  function compare(printing=false){
-    const ids=facilities.map((f,i)=>i).filter(i=>!parkCards[i].hidden||printing);
-    comparison.hidden=!ids.length;
-    table.replaceChildren(node('tr',{},node('th',{},tr('项目|Parameter')),...ids.map(i=>node('th',{},parkName(i)))));
-    facts.forEach((key,j)=>{
-      const row=node('tr',{},node('th',{scope:'row'},tr(key)));
-      ids.forEach(i=>{
-        const f=facilities[i],s=specs[i];
-        const val=[s[0],null,f.size,null,s[1],s[2],null,s[3],null,s[4],f.status][j];
-        row.append(node('td',{},j===1?f.sectors.map(k=>tr(names[sectorKeys.indexOf(k)])).join(' / '):val?tr(val):'—'));
-      });table.append(row);
-    });
+  const picked=new Set([0,2]), options=node('div',{class:'compare-options'});
+  comparison.firstChild.after(options);
+  facilities.forEach((f,i)=>{
+    const input=node('input',{type:'checkbox'});
+    input.checked=picked.has(i);
+    input.onchange=()=>{if(input.checked)picked.add(i);else picked.delete(i);compare()};
+    options.append(node('label',{},input,label(f.name)));
+  });
+  function compare(){
+    const ids=[...picked];
+    all('input',options).forEach(n=>n.disabled=n.checked?ids.length<=2:ids.length>=4);
+    table.replaceChildren(node('tr',{},node('th',{},'2 – 4'),...ids.map(i=>node('th',{},parkName(i)))));
+    facts.forEach((title,j)=>table.append(node('tr',{},node('th',{},tr(title)),...ids.map(i=>{
+      const f=facilities[i];
+      return node('td',{},j===1?f.sectors.map(k=>tr(names[sectorKeys.indexOf(k)])).join(' / '):tr([f.focus,null,f.size,f.address,f.spec,f.status][j]));
+    }))));
   }
-  document.addEventListener('guide:language',()=>compare());
-  addEventListener('beforeprint',()=>compare(true));addEventListener('afterprint',()=>compare());
+  document.addEventListener('guide:language',compare);
   const zoom=node('dialog',{class:'plan-zoom'});
   const full=node('img'),exit=btn('关闭|Close',()=>zoom.close());
   zoom.append(exit,full);document.body.append(zoom);zoom.onclick=e=>{if(e.target===zoom)zoom.close()};
@@ -88,7 +361,8 @@
     const mode=one('#space [data-filter][aria-pressed=true]')?.dataset.filter||'0';
     parkCards.forEach((p,i)=>{const f=facilities[i];p.hidden=(mode!=='0'&&!p.dataset.filters.split(' ').includes(mode))||
       (sSelect.value&&!f.sectors.includes(sSelect.value))||(pSelect.value&&!f.process.includes(pSelect.value))});
-    parkEmpty.hidden=parkCards.some(p=>!p.hidden);compare();
+    browse.hidden=parkCards.filter(p=>!p.hidden).length<2;
+    grid.scrollLeft=0;parkEmpty.hidden=parkCards.some(p=>!p.hidden);compare();
   }
   sSelect.onchange=()=>{if(sSelect.value)selectSector(sectorKeys.indexOf(sSelect.value));filter()};pSelect.onchange=filter;
   document.addEventListener('guide:parkfilter',filter);
@@ -113,8 +387,7 @@
   let policies=[];
   guideData('policies').then(d=>{policies=d;renderMatch()}).catch(()=>{});
   function shortlist(stageIndex,needIndex){
-    const now=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-    const ms=policies.filter(d=>d.status==='verified'&&d.effectiveTo>=now&&(!d.effectiveFrom||d.effectiveFrom<=now)).flatMap(d=>d.measures).filter(m=>m.sectors.includes(sectorKeys[sector]));
+    const ms=Policy.valid(policies).filter(m=>m.sectors.includes(sectorKeys[sector]));
     const stages=[[0,1],[1,2],[4,2],[3,4]][stageIndex]||[];
     const needs=[['space','equipment'],['cert','rd'],['rd','market','equipment'],['talent']][needIndex]||[];
     const score=m=>(stages.includes(m.stage)?3:0)+(needs.includes(m.topic)?4:0)+(resources[sector].policies.includes(m.id)?2:0);
@@ -122,6 +395,7 @@
   }
   const match=node('div',{class:'match-strip'});one('#ecosystem .inner').append(match);
   function openPark(i){openSheet('park'+i)}
+  document.addEventListener("guide:day",renderMatch);
   function renderMatch(){
     const r=resources[sector],actions=node('div',{class:'match-actions'});
     actions.append(link('匹配政策|Policies','support'),link('考察园区|Facilities','space'),link('创新平台|Research','innovation'),link('产业资本|Capital','capital'),btn('对接项目|Project enquiry',()=>{visitState.park='';openSheet('visit')}));
@@ -130,8 +404,7 @@
     });
     const parkLinks=node('div',{class:'match-actions'}),policyLinks=node('div',{class:'match-actions'});
     r.parks.forEach(i=>parkLinks.append(btn(parkName(i)+'|'+parkName(i),()=>openPark(i))));
-    const now=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-    const available=policies.filter(d=>d.status==='verified'&&d.effectiveTo>=now&&(!d.effectiveFrom||d.effectiveFrom<=now)).flatMap(d=>d.measures);
+    const available=Policy.valid(policies);
     for(const id of r.policies){
       const measure=available.find(m=>m.id===id&&m.sectors.includes(sectorKeys[sector]));
       if(measure)policyLinks.append(btn(measure.title,()=>{
@@ -163,26 +436,6 @@
     if(visitState.need===3)out.append(link('查看人才住房与安居服务|Explore talent and housing','living'));
     out.append(node('p',{class:'resource-note'},label('初步匹配，具体资格、场地条件和考察时间由招商团队核对。信息只在本机处理。|Preliminary matches. Confirm eligibility, premises and visit dates with the team. Inputs stay on this device.')));
   });
-  // Nodes in the local resource diagram are grouped by function, not surveyed coordinates.
-  const localExtras=[
-    ['港湾7号|Tech Bay 7',24,62,facilities[0].address,0],
-    ['港湾8号|Tech Bay 8',54,75,facilities[1].address,1],
-    ['格创·芯谷|Chip Valley',29,18,facilities[2].address,2],
-    ['港湾5号|Tech Bay 5',19,35,facilities[3].address,3],
-    ['珠海北站|Zhuhai North',62,14,'已运营 · 广珠城际交通节点。|Operating station on the Guangzhou–Zhuhai intercity railway.'],
-    ['唐家湾站|Tangjiawan station',48,56,'已运营 · 服务唐家湾的广珠城际车站。|Operating intercity station serving Tangjiawan.'],
-    ['高校与科研|Universities',76,48,'北京师范大学珠海校区位于金凤路18号，可对接高校团队与成果转化。|Beijing Normal University’s Zhuhai campus is at 18 Jinfeng Road. Discuss collaboration and research transfer.'],
-    ['医疗器械检验|Device testing',76,85,'省医疗器械质量监督检验所珠海实验室落地港湾8号，检测资质与排期按项目确认。|The provincial medical-device testing institute has a Zhuhai laboratory at Tech Bay 8. Confirm scope and availability.'],
-    ['兴业快线东线隧道|Xingye eastern tunnel',35,84,'在建 · 东线隧道工程仍在推进，通车以正式公告为准。|Under construction. Opening is subject to an official announcement.']
-  ];
-  function addMapNode(map,stage,entry,i){
-    const [title,x,y,copy,park]=entry;
-    const pin=node('button',{type:'button',class:'pin','data-point':i,'aria-label':tr(title),'data-label':title.split('|')[1],style:'left:'+x+'%;top:'+y+'%'},String(i+1).padStart(2,'0'));stage.append(pin);
-    const tab=node('button',{type:'button','data-point':i},label(title));one('.maptabs',map).append(tab);
-    const art=node('article',{class:'mapnote','data-note':i,hidden:''},node('h3',{},label(title)),node('p',{},label(copy)));
-    if(park!==undefined)art.append(btn('查看园区资料|View facility',()=>openPark(park),'operator'));
-    one('.mapnote',map).parentElement.append(art);
-  }
   function zoomable(map,stage,viewport){
     let scale=1,x=0,y=0,drag=null;
     const tools=node('div',{class:'map-controls'});
@@ -201,46 +454,25 @@
     viewport.addEventListener('keydown',e=>{if(e.target!==viewport||scale===1)return;const dirs={ArrowUp:[0,30],ArrowDown:[0,-30],ArrowRight:[-30,0],ArrowLeft:[30,0]};if(dirs[e.key]){e.preventDefault();x+=dirs[e.key][0];y+=dirs[e.key][1];paint()}});
     if(typeof ResizeObserver==='function')new ResizeObserver(paint).observe(viewport);paint();
   }
-  const local=one('[data-map=land]'),localSelect=selectBox('按产业查看园区|Facilities by industry',Object.fromEntries(sectorKeys.map((k,i)=>[k,names[i]]))).lastElementChild;
-  localSelect.setAttribute('aria-label',tr('产业地图筛选|Filter industry map'));
-  function syncLocalMap(){localSelect.value=sectorKeys[sector];markLocal()}
-  function markLocal(){
-    facilities.forEach((f,i)=>{for(const n of all('[data-point="'+(i+5)+'"]',local)){
-      const matched=!localSelect.value||f.sectors.includes(localSelect.value);
-      n.hidden=!matched;n.classList.toggle('matched',Boolean(localSelect.value&&matched));
-    }});
-    const selected=one('.maptabs [aria-pressed=true]',local);if(selected?.hidden)selectPoint(local,0);
+  const local=one('[data-map=land]'),viewport=one('.mapart',local),stage=node('div',{class:'map-stage'});
+  const visual=node('div',{class:'map-visual'});
+  viewport.before(visual);visual.append(viewport);
+  stage.append(one('svg',viewport));viewport.prepend(stage);viewport.tabIndex=0;
+  zoomable(local,stage,viewport);
+  const sites=node('div',{class:'match-actions'});
+  visual.append(sites);
+  function syncLocalMap(){
+    sites.replaceChildren(...resources[sector].parks.map(i=>btn(facilities[i].name,()=>openPark(i))));
   }
-  localSelect.onchange=()=>{if(localSelect.value)selectSector(sectorKeys.indexOf(localSelect.value));markLocal()};
-  {
-    const map=local;
-    const viewport=one('.mapart',map),stage=node('div',{class:'map-stage'});
-    const visual=node('div',{class:'map-visual'});viewport.before(visual);visual.append(viewport);
-    const caption=one('small',viewport);stage.append(...Array.from(viewport.children).filter(x=>x!==caption));viewport.prepend(stage);
-    viewport.tabIndex=0;viewport.setAttribute('aria-label',tr('互动地图，可放大后拖动|Interactive map. Zoom to pan.'));
-      localExtras.forEach((a,i)=>addMapNode(map,stage,a,i+5));
-      caption.replaceChildren(label('产业资源关系示意 · 非测绘点位|Resource diagram · positions are schematic'));
-      one('.maptabs',map).before(localSelect);
-    const statuses={open:'已运营|Operating',building:'在建|Under construction',planned:'规划研究|Planning study'};
-    const transport={9:'open',10:'open',13:'building'};
-    for(const [id,key] of Object.entries(transport)){
-      for(const marker of all('[data-point="'+id+'"]',map))marker.dataset.status=key;
-      const note=one('[data-note="'+id+'"]',map);
-      note.prepend(node('small',{class:'node-status','data-status':key},label(statuses[key])));
-    }
-    const legend=node('div',{class:'map-legend'});
-    for(const key of new Set(Object.values(transport)))legend.append(node('small',{'data-status':key},label(statuses[key])));
-    zoomable(map,stage,viewport);visual.append(legend);selectPoint(map,0);
-  }
+  syncLocalMap();
+  one('.land-policy').onclick=()=>{
+    const ctrl=one('.px-nav [data-id=general]');
+    if(ctrl&&Policy.valid(policies).some(m=>m.doc.id==='land')){
+      ctrl.click();document.dispatchEvent(new CustomEvent('guide:policyrequest',{detail:'instalments'}));
+    }else one('a[href="#support"]').click();
+  };
   if(sharedSector()>=0){sSelect.value=sectorKeys[sector];syncLocalMap()}
   filter();renderMatch();
-  const printDirectory=node('div',{class:'enterprise-print'});
-  document.addEventListener('guide:directory',e=>{
-    e.detail.forEach(c=>{const entry=node('article',{},node('strong',{},c.shortName));
-      if(c.fullName)entry.append(node('p',{},c.fullName));
-      if(c.profile)for(const key of ['business','products','chain','local'])if(c.profile[key])entry.append(node('p',{},label(c.profile[key])));
-      printDirectory.append(entry)});
-    one('#ecosystem .inner').append(printDirectory);
-  });
-  document.addEventListener('guide:language',()=>{renderMatch();localSelect.setAttribute('aria-label',tr('产业地图筛选|Filter industry map'));});
+
+  document.addEventListener('guide:language',()=>{renderMatch();syncLocalMap();});
 })();

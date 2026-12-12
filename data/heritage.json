@@ -1,53 +1,61 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "photography": {
     "garden": {
       "name": [
         "共乐园",
         "Gongle Garden"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "path": "assets/heritage/garden.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A20250920_Gongle_Yuan.jpg",
       "author": "Yumeto",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/20250920_Gongle_Yuan.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "temples": {
       "name": [
         "唐家三庙",
         "Tangjia Three Temples"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "path": "assets/heritage/temples.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
       "author": "瑞丽江的河水",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "hall": {
       "name": [
         "唐家庙宇内景",
         "Temple interior, Tangjia"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg/1280px-20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
+      "path": "assets/heritage/hall.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
       "author": "Yumeto",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/20251212_Inside_of_the_Tangjia_Huatang_Temple.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "villa": {
       "name": [
         "共乐园 · 园内别墅",
         "Villa in Gongle Garden"
       ],
-      "path": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/20250920_Tianyuan_Bieshu.jpg/1280px-20250920_Tianyuan_Bieshu.jpg",
+      "path": "assets/heritage/villa.webp",
       "source": "https://commons.wikimedia.org/wiki/File%3A20250920_Tianyuan_Bieshu.jpg",
       "author": "Yumeto",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "checked": "2026-12-12"
+      "checked": "2026-12-13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/20250920_Tianyuan_Bieshu.jpg",
+      "changes": "Resized and converted to WebP"
     },
     "tingshu": {
       "name": [
@@ -88,6 +96,84 @@
       "source": "2612珠海高新区营商环境推介，第5页，近代人物档案肖像",
       "rights": "历史档案肖像，取自招商推介资料原图，仅取人物，不含版面或当代艺术作品。",
       "checked": "2026-12-12"
+    },
+    "ht1": {
+      "name": [
+        "会同祠",
+        "Huitong ancestral hall"
+      ],
+      "path": "assets/heritage/ht1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3A%E4%BC%9A%E5%90%8C%E7%A5%A0.jpg",
+      "author": "古海岸遗址",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked": "2026-12-13",
+      "changes": "Resized and converted to WebP"
+    },
+    "ht2": {
+      "name": [
+        "会同北闸门",
+        "Huitong north gate"
+      ],
+      "path": "assets/heritage/ht2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3A%E4%BC%9A%E5%90%8C%E5%8C%97%E9%97%B8%E9%97%A8.jpg",
+      "author": "古海岸遗址",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked": "2026-12-13",
+      "changes": "Resized and converted to WebP"
+    },
+    "ht4": {
+      "name": [
+        "会同单孔桥",
+        "Huitong arch bridge"
+      ],
+      "path": "assets/heritage/ht4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3A%E4%BC%9A%E5%90%8C%E5%8D%95%E5%AD%94%E6%A1%A5.jpg",
+      "author": "古海岸遗址",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "checked": "2026-12-13",
+      "changes": "Resized and converted to WebP"
+    },
+    "q0": {
+      "name": [
+        "淇澳天后宫与白石街",
+        "Tin Hau Temple and Baishi Street"
+      ],
+      "path": "assets/heritage/q0.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3A20251104_%E6%B7%87%E6%BE%B3%E5%B2%9B%E5%A4%A9%E5%90%8E%E5%AE%AB%E5%92%8C%E7%99%BD%E7%9F%B3%E8%A1%97.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-13",
+      "changes": "Resized and converted to WebP"
+    },
+    "q1": {
+      "name": [
+        "淇澳天后宫与土炮台",
+        "Tin Hau Temple and battery"
+      ],
+      "path": "assets/heritage/q1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3A20251104_%E6%B7%87%E6%BE%B3%E5%B3%B6%E5%A4%A9%E5%90%8E%E5%AE%AE%E5%90%AB%E7%99%BD%E7%9F%B3%E8%A1%97%E5%9C%9F%E7%82%AE%E5%8F%B0.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-13",
+      "changes": "Resized and converted to WebP"
+    },
+    "q3": {
+      "name": [
+        "淇澳抗英遗址",
+        "Historic resistance site on Qi’ao"
+      ],
+      "path": "assets/heritage/q3.webp",
+      "source": "https://commons.wikimedia.org/wiki/File%3A20251104_%E6%B7%87%E6%BE%B3%E5%B2%9B%E6%8A%97%E8%8B%B1%E9%81%97%E5%9D%80%EF%BC%88%E5%90%AB%E5%A4%A9%E5%90%8E%E5%AE%AB%E3%80%81%E5%9C%9F%E7%82%AE%E5%8F%B0%E3%80%81%E7%99%BD%E7%9F%B3%E8%A1%97%EF%BC%89.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "checked": "2026-12-13",
+      "changes": "Resized and converted to WebP"
     }
   },
   "events": [
@@ -178,8 +264,8 @@
         "Residents assembled outside Tin Hau Temple to resist British and American opium traders. Baishi Street and the sites nearby recall that confrontation."
       ],
       "relatedPeople": [],
-      "image": null,
-      "imagePath": null,
+      "image": "q3",
+      "imagePath": "assets/heritage/q3.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=24"
@@ -408,7 +494,7 @@
       ],
       "relatedPeople": [],
       "image": "garden",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "imagePath": "assets/heritage/garden.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/zwgk/ztzl/zdlyxxgkzl/whjgxxgk/whgxxgk/content/mpost_3668767.html"
@@ -584,7 +670,8 @@
       "sources": [
         "https://edinburgh.china-consulate.gov.cn/xwdt/202604/t20260430_11902899.htm",
         "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3830487.html"
-      ]
+      ],
+      "archiveURL": "https://edinburgh.china-consulate.gov.cn/xwdt/202604/t20260430_11902899.htm"
     },
     {
       "id": "suzhaozheng",
@@ -650,8 +737,10 @@
       "imagePath": null,
       "verified": "2026-12-12",
       "sources": [
-        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700502.html"
-      ]
+        "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3700502.html",
+        "https://cafamuseum.org/artist/detail/99"
+      ],
+      "archiveURL": "https://cafamuseum.org/artist/detail/99"
     },
     {
       "id": "tong",
@@ -685,7 +774,8 @@
       "sources": [
         "https://pub-zhtb.hizh.cn/a/202606/03/AP6a1f01afe4b0328449badd5b.html",
         "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
-      ]
+      ],
+      "archiveURL": "https://www.filmarchive.gov.hk/sc/web/hkfa/2024/tts/pe-event-2024-tts.html"
     },
     {
       "id": "law",
@@ -849,8 +939,10 @@
       "imagePath": null,
       "verified": "2026-12-12",
       "sources": [
-        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html"
-      ]
+        "https://pub-zhtb.hizh.cn/s/202312/20/AP6582b670e4b01e5daa277d08.html",
+        "https://ic.cas.cn/team/ys/202307/t20230725_6828731.html"
+      ],
+      "archiveURL": "https://ic.cas.cn/team/ys/202307/t20230725_6828731.html"
     },
     {
       "id": "overseas",
@@ -1084,7 +1176,7 @@
         "shaoyi"
       ],
       "image": "garden",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/20250920_Gongle_Yuan.jpg/1280px-20250920_Gongle_Yuan.jpg",
+      "imagePath": "assets/heritage/garden.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=17"
@@ -1148,7 +1240,7 @@
       ],
       "relatedPeople": [],
       "image": "temples",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "imagePath": "assets/heritage/temples.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html",
@@ -1214,13 +1306,17 @@
         "mo2",
         "mo3"
       ],
-      "image": null,
-      "imagePath": null,
+      "image": "ht1",
+      "imagePath": "assets/heritage/ht1.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3615411.html",
         "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3731470.html",
         "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/attachment/0/392/392479/3753571.pdf#page=11"
+      ],
+      "gallery": [
+        "ht2",
+        "ht4"
       ]
     },
     {
@@ -1249,13 +1345,17 @@
       "relatedPeople": [
         "suzhaozheng"
       ],
-      "image": null,
-      "imagePath": null,
+      "image": "q0",
+      "imagePath": "assets/heritage/q0.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/zhgxtzzx/gkmlpt/content/3/3895/post_3895087.html",
         "https://www.zhmuseum.org.cn/kaogu/wenbaodanweiInfo?id=24",
         "https://www.gddsw.com.cn/zhs/3628"
+      ],
+      "gallery": [
+        "q1",
+        "q3"
       ]
     },
     {
@@ -1415,7 +1515,7 @@
       ],
       "relatedPeople": [],
       "image": "temples",
-      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg/1280px-%E5%94%90%E5%AE%B6%E4%B8%89%E5%BA%99_-_2026-05-10.jpg",
+      "imagePath": "assets/heritage/temples.webp",
       "verified": "2026-12-12",
       "sources": [
         "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3679906.html"
