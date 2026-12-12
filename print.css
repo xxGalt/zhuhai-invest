@@ -1,0 +1,90 @@
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;background:#18222c;color:#f4f8fc;font:18px/1.44 "Arial","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif}
+iframe{position:fixed;left:-3000px;top:0;width:1440px;height:900px;visibility:hidden}
+nav{position:sticky;top:0;z-index:3;background:#131c26f5;padding:14px 3vw;font-size:15px}
+nav button{padding:10px 20px;margin-left:24px;border:1px solid #fff4;border-radius:30px;background:#203950;color:white;cursor:pointer}
+main{width:max-content;margin:auto}
+.page{width:16in;height:9in;padding:40px 72px;position:relative;overflow:hidden;break-inside:avoid;--a:#274763;--b:#113737;background:radial-gradient(ellipse 86% 80% at 101% 12%,var(--a),transparent 76%),radial-gradient(ellipse 74% 89% at 4% 102%,var(--b),transparent 73%),#080e15}
+.a4 .page{width:297mm;height:210mm;padding:36px 52px;font-size:16px}
+.page+.page{break-before:page}
+.page.ch6,.page.ch5{--a:#203553;--b:#1d2b4a}
+.page.ch9{--a:#483f36;--b:#182c40}
+.page.ch12{--a:#49372a;--b:#123e3b}
+.page.ch12 h1,.archive h3,.year{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif}
+header,footer{display:flex;align-items:center;gap:22px;color:#d1dfec;font-size:13px;letter-spacing:.13em}
+header i{flex:1;height:1px;background:#fff4}
+footer{position:absolute;bottom:32px;left:4.7%;right:4.7%;justify-content:space-between;border-top:1px solid #fff4;padding-top:15px;letter-spacing:.07em;font-size:12px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:3.25em;font-weight:550;line-height:1.17;margin:24px 0;letter-spacing:-.035em}
+h3{font-size:1.27em;line-height:1.23;margin:.55em 0}
+p{margin:.55em 0;color:#dae5ed;line-height:1.48}
+a{color:inherit;text-decoration:none}
+small,figcaption,.scope-note,.refs,.subhead,.edition{color:#bdd0de;font-size:.82em}
+img{display:block;max-width:100%;width:100%;height:16em;object-fit:cover}
+.cover h1{font-size:4.8em;margin:.42em 0 .06em}
+.deck{font-size:1.42em}
+.panorama{height:auto;max-height:22em;object-fit:cover;object-position:50% 60%}
+.edition{letter-spacing:.22em;margin:17px 0}
+.pair,.split,.bay-report,.lab-layout,.lifegrid,.capital,.contact-body{display:grid;grid-template-columns:1fr 1fr;gap:2.6em;align-items:start;margin-top:1.1em}
+.pair>*{min-width:0}
+.ch2 .metrics,.universities,.fundstats,.measures{display:grid;grid-template-columns:1fr 1fr;gap:1.2em}
+.metrics,.why>div,.cases,.parks,.archive{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2em}
+.metric,.why a,.entry,article,.record{border-top:1px solid #fff4;padding-top:.62em}
+.metric strong,.record strong,.big,.fundnum,.year,.area,.measures strong{font-size:2em;font-weight:500;letter-spacing:-.035em;line-height:1.2}
+.metric small,.why b,.entry,.contact-body a,address span,.fundstats b{display:block}
+.why a,.research-stats,.lab-layout p,.cases p,.measures p,.lifegrid details{font-size:.92em}
+.why b{font-size:1.19em;margin:.25em 0}
+.why h3{margin-top:1.2em}
+.ch2 img{height:18em}
+.bay-report{grid-template-columns:1.12fr 1fr}
+.bay-report img{height:32em;object-fit:contain}
+.bay-copy article,.entry{padding:.65em 0}
+.entry{font-size:1.22em}
+.big,.fundnum{font-size:4em}
+.fundnum small{font-size:.45em}
+.industry .record{display:flex;gap:30px;margin:.8em 0}
+.refs{margin-top:1.2em}
+.network{display:grid;margin:1.6em 0 .6em;grid-template-columns:repeat(6,minmax(0,1fr));font-size:.96em}
+.chart-ic{grid-template-columns:.8fr 1.15fr 1.5fr 1.15fr 1.15fr .8fr}
+.chart-med{grid-template-columns:1fr 1.5fr 1fr 1.25fr}
+.chart-sw{grid-template-columns:2.2fr 1fr}
+.chart-air{grid-template-columns:1.2fr 2.4fr 1fr}
+.chart-energy{grid-template-columns:repeat(5,1fr)}
+.chart-ai{grid-template-columns:repeat(3,1fr)}
+.node{--tone:#b0def6;padding:13px 12px 5px 0;border-top:2px solid var(--tone)}
+.node.link{--tone:#c4b8e9;border-top-style:dashed}
+.node.seek{--tone:#eac58d}
+.node.use{--tone:#80d2be}
+.node small{color:var(--tone)}
+.node b,.node>span{display:block;line-height:1.3;margin-top:.45em}
+.node>span{font-size:.85em}
+.node-logos .brand-mark-slot{height:36px}
+.node-logos img{filter:none}
+.node-logos .brand-name{font-size:14px}
+.research-stats{margin:1em 0}
+.lab-layout img{height:14em;margin-bottom:1em}
+.parks img,.area,.archive img,.year{height:11em;width:100%;object-fit:cover}
+.area,.year{font-size:1.7em;display:flex;align-items:center;height:6.45em;color:#b7d8e7;background:linear-gradient(140deg,#fff1,transparent)}
+.year{color:#e3c5a6}
+.parks article>p{border-top:1px solid #fff2;padding-top:.55em}
+.ch8 svg{width:100%;height:17em;fill:#193245}
+.reserve>div{display:flex;justify-content:space-between;padding:.6em 0}
+.land-update{margin:1.2em 0}
+.capital{margin-bottom:1.3em}
+.cases,.archive.people{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cases article{font-size:.9em}
+.cases img{width:8em;height:2.6em;object-fit:contain;object-position:left}
+.measures{margin-top:1.3em}
+.measures article{padding-left:1em;border-left:2px solid #7ecdc2}
+.measures h3{margin:.4em 0}
+.measures strong{font-size:1.55em;color:#c5dff3}
+.archive.people img{object-fit:contain;object-position:left;filter:grayscale(1)}
+.archive figcaption{font-size:.72em;padding-top:6px}
+.lifegrid img{height:14em;margin-bottom:1em}
+.contact-card{margin:3em 0}
+.contact-card h3{font-size:3em}
+.contact-body{font-size:1.6em;align-items:center}
+.contact-body img{width:270px;height:270px;padding:14px;background:white;object-fit:contain;margin:auto}
+address{margin:1em 0;font-size:.75em;font-style:normal;line-height:1.8}
+@media screen{.page{margin:22px auto}}
+@media print{nav,iframe{display:none}body,main{margin:0;width:auto}.page{margin:0}}
