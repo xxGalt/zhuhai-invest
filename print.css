@@ -44,13 +44,6 @@ img{display:block;max-width:100%;width:100%;height:16em;object-fit:cover}
 .fundnum small{font-size:.45em}
 .industry .record{display:flex;gap:30px;margin:.8em 0}
 .refs{margin-top:1.2em}
-.network{display:grid;margin:1.6em 0 .6em;grid-template-columns:repeat(6,minmax(0,1fr));font-size:.96em}
-.chart-ic{grid-template-columns:.8fr 1.15fr 1.5fr 1.15fr 1.15fr .8fr}
-.chart-med{grid-template-columns:1fr 1.5fr 1fr 1.25fr}
-.chart-sw{grid-template-columns:2.2fr 1fr}
-.chart-air{grid-template-columns:1.2fr 2.4fr 1fr}
-.chart-energy{grid-template-columns:repeat(5,1fr)}
-.chart-ai{grid-template-columns:repeat(3,1fr)}
 .node{--tone:#b0def6;padding:13px 12px 5px 0;border-top:2px solid var(--tone)}
 .node.link{--tone:#c4b8e9;border-top-style:dashed}
 .node.seek{--tone:#eac58d}
@@ -92,14 +85,6 @@ address{margin:1em 0;font-size:.75em;font-style:normal;line-height:1.8}
 .page .node{position:relative}
 .page .node:before{content:'';position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--tone)}
 .page .node-logos .brand-mark-slot{height:40px}
-.page .chart-air .node:first-child{grid-row:1/3}
-.page .chart-air .node:nth-child(5){grid-column:3;grid-row:2}
-.page .chart-air .node:nth-child(4){grid-column:2;grid-row:2}
-.page .chart-sw .node{padding-top:4px}
-.page .chart-sw .brand-trigger{min-height:54px}
-.page .chart-ic,.page .chart-optics{margin-block:2em}
-.page .chart-ic .node-logos,.page .chart-optics .node-logos{margin-block:1.65em}
-.page .industry .refs{font-size:.95em}
 .page .measures article{background:linear-gradient(to right,#90dacc var(--rate),transparent var(--rate)) top left/100% 2px no-repeat}
 .page .count2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .page .count1{grid-template-columns:1fr;max-width:72%}
@@ -109,11 +94,28 @@ address{margin:1em 0;font-size:.75em;font-style:normal;line-height:1.8}
 .page .count2 article,.page .count1 article{font-size:1.13em}
 .page .count1 img{object-fit:contain;object-position:left}
 .page .area{padding:.7em}
-.page .ch5 .record{margin-top:1.5em}
-.page .chart-energy .node:last-child{grid-column:1/-1}
-.page .node-logos li{min-width:55px}
-.page .node-logos .brand-trigger{width:100%}
 
 .history-opener img{height:19em}
 .archive-mark b{font-size:3em;font-weight:400;margin-right:.4em;color:#e3c5a6}
 .archive-mark span{font-size:1.15em}
+
+.ch5 .network{margin:16px 0 10px;gap:9px 0}
+.ch5 .metrics{grid-template-columns:none;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column}
+.ch5 .metric strong{font-size:1.8em}
+.ch5 .metric small{display:block}
+.ch5 .node .atlas-node b{display:block;font-size:17px;margin:3px 0}
+.ch5 .node .atlas-node span{font-size:14px;color:#cfdee5}
+.ch5 .node-logos{margin:5px 0}
+.ch5 .node-logos .brand-trigger{width:100%}
+.ch5 .atlas-link{font-size:15px;min-height:0}
+.ch5 .atlas-link svg,.ch5 .atlas-node svg{display:none}
+.ch5 .scope-note{font-size:14px}
+.ch5 .record{display:flex;align-items:baseline;gap:20px;margin:.6em 0}
+.ch5 .record b{flex:none}
+.ch5 .refs{margin-top:.55em}
+.ch5 .company-pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.35em 2em}
+.ch5 .company-pages img{width:28%;height:2.1em;object-fit:contain;float:right;margin-left:.6em}
+.ch5 .company-pages h3{margin:0 0 .4em;font-size:1.36em}
+.ch5 .company-pages small{display:block;color:#a0e3db;clear:both}
+.ch5 .company-pages p{line-height:1.5;margin-top:.5em;font-size:.96em}
+.ch5 .company-pages p:last-child{color:#c1cfdb;font-size:.89em}

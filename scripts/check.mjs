@@ -14,9 +14,14 @@ console.log(await page.evaluate(async()=>{
  return JSON.stringify({parks:all('.park').length,charts:all('.network').length,companies:all('.chart-air .brand-name').map(n=>n.textContent),policy:Policy.valid(d,'2026-12-13').filter(m=>['growth','ic'].includes(m.doc.id)).map(m=>m.id),overflow:all('main>section').map(s=>[s.id,s.scrollWidth-s.clientWidth,s.scrollHeight-s.clientHeight]),ww:document.body.scrollWidth})
 }))
 await page.evaluate(async()=>{
-  if(all('.chart-air .brand-name').map(n=>n.textContent).join(' ')!=='中国通号 航宇微 亿智 赛德雷特 紫燕 旋玑科技 飞拍科技')throw Error('companies')
+  await window.atlasReady
+  if(one('.chart-air .brand-name').textContent!=='中国通号')throw Error('air lead')
   const expected=await guideData('enterprises')
-  for(const c of expected)if(!all('.network .brand-name').some(n=>n.textContent===c.shortName))throw Error('Missing '+c.id)
+  for(const c of expected){
+    const found=all('.network .brand-trigger').filter(b=>b.dataset.enterprise===c.id)
+    if(c.localStatus==='unverified'){if(found.length)throw Error('Unverified '+c.id);continue}
+    if(found.length!==c.sectors.length||!found.every(b=>b.querySelector('.brand-name').textContent===c.shortName))throw Error('Placement '+c.id)
+  }
   for(const network of all('.network')){
     const brands=all('.brand-name',network).map(b=>b.textContent)
     if(new Set(brands).size!==brands.length)throw Error('Duplicate company')
@@ -27,8 +32,26 @@ await page.evaluate(async()=>{
   if(Policy.valid(d,'2026-12-13').some(m=>m.doc.id==='growth')||Policy.valid(d,'2027-01-01').some(m=>['ic','air'].includes(m.doc.id)))throw Error('expired')
   if(Policy.valid(d,'2026-12-13').filter(m=>m.doc.id==='ic').length!==4)throw Error('clauses')
   one('.chart-air .brand-trigger').click()
-  if(!dialog.open)throw Error('company')
+  if(!dialog.open||all('.dossier-part').length!==6||getComputedStyle(one('.dossier-name')).position==='fixed'||one('.dossier-part').offsetHeight>=innerHeight)throw Error('company')
   closeSheet()
+  for(const [i,k] of sectorKeys.entries()){
+    selectSector(i)
+    const article=one('.sector:not([hidden])'),buttons=all('.atlas-node',article)
+    if(buttons.length<6||buttons.length>10)throw Error(k+' nodes')
+    const cell=one('.brand-trigger',article).closest('.node')
+    one('.atlas-node',cell).click()
+    one('.brand-trigger',panel).click()
+    if(all('.dossier-part').length!==6||!one('.atlas-return'))throw Error('detail '+k)
+    one('.atlas-return').click()
+    if(!one('.atlas-resources'))throw Error('return '+k)
+    closeSheet()
+    one('.record .atlas-link',article).click()
+    if(!dialog.open||!one('.atlas-resources'))throw Error('priority '+k)
+    closeSheet()
+    one('.atlas-cross .atlas-link',article).click()
+    if(sector===i)throw Error('connections '+k)
+  }
+  selectSector(6)
   one('[data-park="8"]').click()
   if(!dialog.open||!one('.facility-gallery img'))throw Error('park')
   closeSheet()

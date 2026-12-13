@@ -53,7 +53,7 @@ function translate(root = document) {
 function setLanguage() {
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   translate();
-  document.title = words('珠海高新区 · 数字招商门户 4.3','Zhuhai High-Tech Zone · Investment Guide 4.3');
+  document.title = words('珠海高新区 · 数字招商门户 4.4','Zhuhai High-Tech Zone · Investment Guide 4.4');
   one('#lang').textContent = words('English','简体中文');
   updatePresentation();
   mark(current,false);

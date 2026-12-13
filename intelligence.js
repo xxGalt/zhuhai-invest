@@ -371,19 +371,6 @@
     f.photos.forEach((src,j)=>gallery.append(node('figure',{},node('img',{src,alt:tr(f.captions[j]),tabindex:'0',role:'button'}),node('figcaption',{},label(f.captions[j])))));
     panel.querySelector('h3').after(gallery,facilityFacts(i),node('a',{class:'operator',href:f.url,target:'_blank',rel:'noopener'},label('园区公开介绍与图集 ↗|Park profile and imagery ↗')));
   });
-  let company;
-  document.addEventListener('guide:opencompany',e=>{company=e.detail;openSheet('enterprise')});
-  document.addEventListener('guide:company',()=>{
-    if(!company)return;
-    panel.append(node('h2',{},company.shortName));
-    if(company.profile?.localEnglishName && english)panel.append(node('p',{},company.profile.localEnglishName));
-    if(company.fullName)panel.append(node('p',{class:'legal-name',lang:'zh-CN'},company.fullName));
-    panel.append(field('产业归属|Industries',company.sectors.map(k=>tr(names[sectorKeys.indexOf(k)])).join(' / ')+'|'+company.sectors.map(k=>names[sectorKeys.indexOf(k)].split('|')[1]).join(' / ')));
-    const profile=company.profile||{};
-    for(const [k,title] of Object.entries({business:'主营业务|Business',products:'核心产品|Products',chain:'产业链环节|Value chain',local:'珠海布局|Zhuhai operations'}))if(profile[k])panel.append(field(title,profile[k]));
-    if(!profile.local)panel.append(node('p',{class:'resource-note'},label('本地项目主体、场地及投产进度需与企业核实。|Confirm the local project entity, site and delivery stage with the company.')));
-    if(company.website)panel.append(node('a',{class:'operator',href:company.website,target:'_blank',rel:'noopener'},label('企业官网 ↗|Company website ↗')));
-  });
   let policies=[];
   guideData('policies').then(d=>{policies=d;renderMatch()}).catch(()=>{});
   function shortlist(stageIndex,needIndex){
@@ -396,8 +383,16 @@
   const match=node('div',{class:'match-strip'});one('#ecosystem .inner').append(match);
   function openPark(i){openSheet('park'+i)}
   document.addEventListener("guide:day",renderMatch);
-  function renderMatch(){
+  document.addEventListener('guide:atlasresources',e=>fillResources(e.detail));
+  function fillResources(target){
     const r=resources[sector],actions=node('div',{class:'match-actions'});
+    const labs={
+      med:'珠西科学城生命健康应用场景创新中心 · 医疗器械注册检验咨询|Zhuxi Science City Life and Health Application Innovation Centre · device testing enquiries',
+      sw:'人工智能创新中心暨大湾区国产算力适配中心 · AI+ OPC 创客社区|AI Innovation Centre & Greater Bay Area Domestic Computing Adaptation Centre · AI+ OPC community',
+      ai:'珠海具身智能应用创新中心 · 人工智能创新中心 · OPC 创客社区|Zhuhai Embodied AI Centre · AI Innovation Centre · OPC community',
+      air:'湾区低空研究院 · 银坑动态测试基地（运营） · 港湾5号静态测试基地（在建）|Bay Area institute · Yinkeng (operating) · Tech Bay 5 (under construction)'
+    };
+    if(target===match)actions.append(btn('落地资源|Local resources',()=>document.dispatchEvent(new Event('guide:atlasmatch'))));
     actions.append(link('匹配政策|Policies','support'),link('考察园区|Facilities','space'),link('创新平台|Research','innovation'),link('产业资本|Capital','capital'),btn('对接项目|Project enquiry',()=>{visitState.park='';openSheet('visit')}));
     actions.addEventListener('click',e=>{
       if(e.target.closest('a[href="#space"],a[href="#support"]'))selectSector(sector);
@@ -408,12 +403,17 @@
     for(const id of r.policies){
       const measure=available.find(m=>m.id===id&&m.sectors.includes(sectorKeys[sector]));
       if(measure)policyLinks.append(btn(measure.title,()=>{
+        if(dialog.open)closeSheet();
         selectSector(sector);
         document.dispatchEvent(new CustomEvent('guide:policyrequest',{detail:id}));
       }));
     }
-    match.replaceChildren(field('创新平台|Innovation resources',r.lab),field('应用与验证|Applications & validation',r.scenario),
+    target.replaceChildren(field('创新平台|Innovation resources',labs[sectorKeys[sector]]||r.lab),field('应用与验证|Applications & validation',r.scenario),
       node('div',{},label('意向园区|Facilities to visit'),parkLinks),node('div',{},label('可核对条款|Relevant measures'),policyLinks),actions);
+  }
+  function renderMatch(){
+    const r=resources[sector];
+    fillResources(match);
     one('#innovation .resource-context')?.replaceChildren(label(r.lab),document.createTextNode(' · '),label(r.scenario));
     one('#capital .resource-context')?.replaceChildren(label(names[sector]),document.createTextNode(' · '),label('可对接天使投资与产业基金，按阶段准备融资规模、资金用途和股权结构。|Discuss angel and industrial funds with a stage-specific funding target, use of proceeds and cap table.'));
   }

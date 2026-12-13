@@ -26,7 +26,8 @@ async function build(){
  iframe.src='guide.html?'+params+'#home';
  const loaded=new Promise(r=>iframe.onload=r);document.body.append(iframe);await loaded;
  const w=iframe.contentWindow,d=iframe.contentDocument,$=(sel,ctx=d)=>ctx.querySelector(sel),many=(sel,ctx=d)=>[...ctx.querySelectorAll(sel)];
- const [docs,inv,h]=await Promise.all(['policies','investments','heritage','enterprises'].map(n=>w.guideData(n)));
+ const [docs,inv,h,companies]=await Promise.all(['policies','investments','heritage','enterprises'].map(n=>w.guideData(n)));
+ await w.atlasReady;
  const valid=Policy.valid(docs,day),parks=w.parkCatalog;
  const sections=many('main>section'),active=sections.findIndex(s=>s.id===query.get('chapter'))+1||1;
  const include=n=>single?active===n:!special||[1,2,3,5,6,7,9,10,13].includes(n);
@@ -36,17 +37,17 @@ async function build(){
  const title=n=>$('h2',sections[n-1])?.textContent.trim();
  const num=n=>String(n).padStart(2,'0');
  const link=(n,id=key)=>base+'?lang='+(en?'en':'zh')+'&sector='+id+(id==='general'?'&policy=general':'')+'#'+sections[n-1].id;
- document.title=(special?names[idx]:single&&active>1?title(active):t('珠海高新区招商画册','Invest in Zhuhai'))+' · 4.3';
+ document.title=(special?names[idx]:single&&active>1?title(active):t('珠海高新区招商画册','Invest in Zhuhai'))+' · 4.4';
  function page(n,heading,content,cls='',id=key){
    const el=document.createElement('section');el.className='page ch'+n+' '+cls;el.dataset.chapter=n;
-   el.innerHTML='<header><b>'+num(n)+' / 13</b><span>'+esc($('.folio',sections[n-1]).textContent.replace(/\d+\s*\/\s*13/,'').trim())+'</span><i></i> ZHUHAI　·　4.3</header><div class="body"><h1>'+esc(heading)+'</h1>'+content+'</div><footer><a href="'+link(n,id)+'">ZHUHAI HIGH-TECH ZONE　↗</a><span>'+t('数据核验','Data review')+' 2026.12.13　 /　'+t('生成','Published')+' '+day+'</span><strong></strong></footer>';
+   el.innerHTML='<header><b>'+num(n)+' / 13</b><span>'+esc($('.folio',sections[n-1]).textContent.replace(/\d+\s*\/\s*13/,'').trim())+'</span><i></i> ZHUHAI　·　4.4</header><div class="body"><h1>'+esc(heading)+'</h1>'+content+'</div><footer><a href="'+link(n,id)+'">ZHUHAI HIGH-TECH ZONE　↗</a><span>'+t('数据核验','Data review')+' 2026.12.13　 /　'+t('生成','Published')+' '+day+'</span><strong></strong></footer>';
    for(const im of many('img',el)){im.removeAttribute('loading');im.removeAttribute('srcset')}
    many('.brand-colour, .contact-actions, .contact-qr span, .ctas, .map-controls, .archive-back',el).forEach(x=>x.remove());
    many('button',el).forEach(b=>{const span=document.createElement('div');span.className=b.className;span.append(...b.childNodes);b.replaceWith(span)});
    many('a[href^="#"]',el).forEach(a=>a.href=base+'?lang='+(en?'en':'zh')+a.hash);
    root.append(el)
  }
- if(include(1))page(1,special?names[idx]:t('珠海高新区','Zhuhai High-Tech Zone'),'<p class="deck">'+t('珠海国家高新区　 /　','Zhuhai National High-Tech Zone　 /　')+(special?t('专项产业指南','Industry guide'):t('投资指南','Investment guide'))+'</p>'+photo('assets/coastline-2048.webp','panorama')+'<p class="edition">CONTENT, EXPERIENCE & PUBLICATION EDITION</p>','cover');
+ if(include(1))page(1,special?names[idx]:t('珠海高新区','Zhuhai High-Tech Zone'),'<p class="deck">'+t('珠海国家高新区　 /　','Zhuhai National High-Tech Zone　 /　')+(special?t('专项产业指南','Industry guide'):t('投资指南','Investment guide'))+'</p>'+photo('assets/coastline-2048.webp','panorama')+'<p class="edition">INDUSTRIAL INTELLIGENCE & COMPANY PROFILES EDITION</p>','cover');
  if(include(2))page(2,title(2),html('#overview .split')+html('#overview .why'));
  if(include(3))page(3,title(3),html('.bay-report'));
  if(include(4))page(4,title(4),'<div class="pair"><div><strong class="big">3+3+1</strong>'+html('#industry .split p')+photo('assets/industry.webp')+'</div><div>'+names.slice(0,7).map((name,i)=>'<a class="entry" href="'+link(5,keys[i])+'">'+num(i+1)+'　'+name+' ↗</a>').join('')+'</div></div>');
@@ -55,6 +56,12 @@ async function build(){
     w.selectSector(i,false);
     const links=[6,7,10,13].map(n=>'<a href="'+link(n,keys[i])+'">'+title(n)+' ↗</a>').join('　');
     page(5,names[i],html('p',s)+html('.metrics',s)+html('.sector-map',s)+html('.record',s)+'<div class="refs">'+links+'</div>','industry',keys[i]);
+    if(!single){
+      const entries=many('.brand-trigger',s).map(b=>companies.find(c=>c.id===b.dataset.enterprise));
+      chunk(entries,6,items=>page(5,names[i]+' · '+t('企业档案','Company profiles'),'<div class="company-pages">'+items.map(c=>
+        '<article>'+(c.logo?photo(c.logo):'')+'<h3>'+esc(en?c.labelEn:c.shortName)+'</h3><small>'+esc(t(c.industryRoles[keys[i]].focus))+'</small><p>'+esc(t(c.profile.products))+'</p><p>'+esc(t(c.profile.local))+'</p></article>'
+      ).join('')+'</div>','company-edition',keys[i]));
+    }
     if(special)page(5,t('招商方向与项目对接','Investment opportunities'),'<div class="pair"><div>'+photo('assets/industry.webp')+html('.record',s)+'</div><div>'+many('.match-strip>div').slice(0,4).map(x=>'<p class="entry">'+[...x.children].map(n=>[...n.children].length>1?[...n.children].map(b=>esc(b.textContent)).join(' · '):esc(n.textContent)).join('<br>')+'</p>').join('')+'</div></div>');
  });
  if(include(6)){

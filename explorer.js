@@ -43,258 +43,154 @@
         }
         cell.append(mark);
       }else cell.className='brand-text';
-      const trigger=el('button',{type:'button',class:'brand-trigger'});
+      const trigger=el('button',{type:'button',class:'brand-trigger','data-enterprise':item.id});
       trigger.append(...cell.childNodes,name);
-      trigger.onclick=()=>document.dispatchEvent(new CustomEvent('guide:opencompany',{detail:item}));
+      if(['signed','project','platform','reference'].includes(item.localStatus)){
+        trigger.append(el('small',{class:'flag '+item.localStatus},t(({signed:'签约|Signed',project:'项目|Project',platform:'共建|Joint',reference:'关联|Related'})[item.localStatus])));
+      }
+      trigger.onclick=()=>{
+        const map=trigger.closest('.network');
+        if(map){one('.chosen',map)?.classList.remove('chosen');trigger.classList.add('chosen')}
+        document.dispatchEvent(new CustomEvent('guide:opencompany',{detail:item}));
+      };
       cell.append(trigger);list.append(cell);
     }
     return list;
   };
-  const paths=[
-  [
-    [
-      "seek",
-      "EDA / IP · 工艺材料|EDA, IP & materials",
-      "",
-      "设计工具与材料|Design & fab inputs"
-    ],
-    [
-      "base",
-      "掩模与制造装备|Masks & tools",
-      "enterprise-04 sitech"
-    ],
-    [
-      "base",
-      "芯片设计|Chip design",
-      "allwinner actions injoinic"
-    ],
-    [
-      "base",
-      "化合物晶圆|Compound wafers",
-      "innoscience enterprise-07"
-    ],
-    [
-      "base",
-      "封装装备与先进封装|Packaging tools & services",
-      "maxwell tiancheng"
-    ],
-    [
-      "use",
-      "音频与电源管理|Audio & power",
-      "",
-      "终端应用|Devices"
-    ]
-  ],
-  [
-    [
-      "base",
-      "化合物衬底|Substrates",
-      "enterprise-11",
-      "InP 磷化铟 · GaSb 锑化镓|InP indium phosphide · GaSb gallium antimonide"
-    ],
-    [
-      "link",
-      "光芯片与晶圆工艺|Wafer processes",
-      "enterprise-07",
-      "砷化镓射频代工协作|GaAs RF foundry expertise"
-    ],
-    [
-      "base",
-      "器件与精密加工|Optical devices",
-      "afrlaser enterprise-10",
-      "TFLN 薄膜铌酸锂|TFLN thin-film lithium niobate"
-    ],
-    [
-      "seek",
-      "高速光模块|Optical modules",
-      "",
-      "高速互联|High-speed links"
-    ],
-    [
-      "seek",
-      "光交换|Optical switching",
-      "",
-      "OCS 光路交换|OCS optical circuit switching"
-    ],
-    [
-      "use",
-      "AI 算力网络|AI networks",
-      "",
-      "数据中心|Data centres"
-    ]
-  ],
-  [
-    [
-      "seek",
-      "创新药 · 靶点研究|Drugs · targets"
-    ],
-    [
-      "base",
-      "抗体与组织修复|Antibodies & repair",
-      "enterprise-12 eswinmed"
-    ],
-    [
-      "link",
-      "临床试验及注册|Trials & approvals"
-    ],
-    [
-      "use",
-      "药品产业化|Drug production"
-    ],
-    [
-      "seek",
-      "器械 · 材料与部件|Devices · materials"
-    ],
-    [
-      "base",
-      "监护与内镜研发|Monitoring & endoscopy",
-      "enterprise-15 pusheng"
-    ],
-    [
-      "link",
-      "检测与临床验证|Testing & validation"
-    ],
-    [
-      "base",
-      "血液净化与临床应用|Blood purification",
-      "jafron"
-    ]
-  ],
-  [
-    [
-      "base",
-      "基础设施|Infrastructure",
-      "unigroup",
-      "芯片、计算与存储|Compute, chips & storage"
-    ],
-    [
-      "base",
-      "平台|Platforms",
-      "enterprise-17",
-      "云计算与数据服务|Cloud and data"
-    ],
-    [
-      "base",
-      "行业应用|Applications",
-      "ygsoft sct",
-      "企业数字化与金融科技|Enterprise IT & fintech"
-    ],
-    [
-      "base",
-      "集成服务|Integration",
-      "enterprise-21",
-      "系统部署与运维|Deployment & operations"
-    ],
-    [
-      "seek",
-      "工业软件 · 企业 AI · OPC|Industrial software, AI & OPC"
-    ]
-  ],
-  [
-    [
-      "seek",
-      "发电与储能材料|Generation & materials"
-    ],
-    [
-      "link",
-      "储能系统|Storage systems"
-    ],
-    [
-      "seek",
-      "功率变换|Power conversion"
-    ],
-    [
-      "base",
-      "输配电装备|Distribution",
-      "cyg"
-    ],
-    [
-      "base",
-      "电网安全与控制|Grid control",
-      "ut"
-    ],
-    [
-      "use",
-      "园区用能与数字管理|Campus energy management"
-    ]
-  ],
-  [
-    [
-      "base",
-      "基础 · 视觉感知|Sensing",
-      "raysharp",
-      "算力、芯片与数据|Compute, chips & data"
-    ],
-    [
-      "seek",
-      "算法 · 智能体与运动控制|Agents & motion control"
-    ],
-    [
-      "base",
-      "硬件 · 驱动系统|Drive systems",
-      "abb"
-    ],
-    [
-      "base",
-      "产品 · 无人船艇|Uncrewed vessels",
-      "yunzhou"
-    ],
-    [
-      "use",
-      "巡检、海洋与康养|Inspection, marine & care"
-    ],
-    [
-      "link",
-      "项目对接 · 主体待核|Identity under review",
-      "enterprise-26"
-    ]
-  ],
-  [
-    [
-      "base",
-      "低空数字基础设施|Digital infrastructure",
-      "crsc",
-      "通信、导航、监视与管控|Communications, navigation, surveillance & management"
-    ],
-    [
-      "link",
-      "感知与计算|Sensing & computing",
-      "enterprise-28 enterprise-29 enterprise-30",
-      "遥感、芯片与卫星技术|Remote sensing, AI chips & satellites"
-    ],
-    [
-      "base",
-      "飞行器及系统|Aircraft & systems",
-      "ziyan"
-    ],
-    [
-      "link",
-      "产业对接 · 主体待核|Identity under review",
-      "enterprise-34"
-    ],
-    [
-      "use",
-      "运营服务与应用|Operations & services",
-      "enterprise-35",
-      "巡检、测绘与测试验证|Inspection, mapping & testing"
-    ]
-  ]
-];
-  const roles={base:'已有基础|Established',seek:'重点招商|Investment priority',link:'潜在协作|Potential partner',use:'应用场景|End use'};
-  function drawChain(article,companies){
-    const list=paths[+article.dataset.sector],graph=el('div',{class:'network chart-'+rosterOrder[+article.dataset.sector]});
-    list.forEach(([kind,title,ids,caption],i)=>{
-      const cell=el('div',{class:'node '+kind},el('small',{},'0'+(i+1)+'   '+t(roles[kind])),el('b',{},t(title)));
-      if(caption)cell.append(el('span',{},t(caption)));
-      if(ids)cell.append(nodeLogos(ids.split(' ').map(id=>companies.find(c=>c.id===id)).filter(Boolean)));
-      graph.append(cell)
+  const roles={base:'已有基础|Established',project:'在建或签约|Project',seek:'重点招商|Priority',link:'潜在协作|Potential',use:'应用场景|End use'};
+  const states={signed:'已签约 · 进度待核|Signed · delivery unconfirmed',project:'项目建设或扩展|Development or expansion',platform:'平台合作|Joint platform',local:'本地企业或基地|Local entity or site',reference:'关联资源 · 范围待核|Related resource · scope to confirm'};
+  const arrow=()=>{
+    const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path');
+    svg.setAttribute('viewBox','0 0 16 16');svg.setAttribute('aria-hidden','true');
+    path.setAttribute('d','M3 13 13 3M3 3h10v10');svg.append(path);return svg;
+  };
+  const action=(name,fn,cls='atlas-link')=>{
+    const b=button(t(name),fn,cls);b.append(arrow());return b;
+  };
+  const ordinal=i=>String(i+1).padStart(2,'0');
+  function mountCharts([rows,{industries,connections},metrics]){
+    const byId=new Map(rows.map(c=>[c.id,c]));
+    const companies=n=>n.companies.map(id=>byId.get(id)).filter(c=>c?.industryRoles);
+    const sectorName=k=>one('.sectors [data-select-sector="'+rosterOrder.indexOf(k)+'"]').textContent.trim();
+    let view,historyStack=[];
+    function show(next,nested=false){
+      if(nested)historyStack.push({view,y:dialog.scrollTop});
+      else historyStack=[];
+      view=next;openSheet('enterprise');
+    }
+    function back(){
+      const last=historyStack.pop();view=last.view;openSheet('enterprise');dialog.scrollTop=last.y;
+    }
+    function switchTo(k){
+      if(dialog.open)closeSheet();
+      selectSector(rosterOrder.indexOf(k));
+      const tab=one('.sectors [aria-pressed=true]');
+      if(tab){
+        const bar=tab.parentElement;
+        const a=tab.getBoundingClientRect(),b=bar.getBoundingClientRect();
+        bar.scrollLeft+=a.left-b.left-(bar.clientWidth-tab.offsetWidth)/2;
+        if(!desktopOn&&(b.bottom<65||b.top>innerHeight))window.scrollBy({top:b.top-76,behavior:reduced.matches?'instant':'smooth'});
+      }
+    }
+    function priorities(k,indices,nested=false){
+      const area=el('div',{class:'atlas-options'});
+      for(const i of indices){
+        const op=industries[k].opportunities[i];
+        area.append(action(op.name,()=>show({k,op},nested)));
+      }
+      return area;
+    }
+    function field(i,title,...content){
+      return el('div',{class:'dossier-part'},el('h3',{},el('small',{},ordinal(i-1)),t(title)),...content);
+    }
+    const copy=s=>el('p',{},t(s));
+    const tags=s=>el('div',{class:'dossier-tags'},...t(s).split(/、|, /).map(item=>el('span',{},item)));
+    function identity(k,c){
+      const role=c.industryRoles[k],node=industries[k].nodes[role.node];
+      const header=el('div',{class:'dossier-name'});
+      if(c.colorLogo)header.append(el('img',{src:c.colorLogo,alt:''}));
+      const names=[c.fullName,c.englishName].filter(n=>n&&n!==t([c.shortName,c.labelEn]));
+      header.append(el('h2',{},isEn()?c.labelEn:c.shortName),
+        el('p',{},[...new Set(names)].join(' · ')),
+        el('small',{},[t(states[c.localStatus]),c.stockCode,c.founded&&t('成立于 |Founded ')+c.founded].filter(Boolean).join('　/　')));
+      const path=el('p',{class:'dossier-role'},sectorName(k)+'　/　'+t(node.title)+'　/　'+t(role.focus));
+      return [header,path];
+    }
+    function profile(box,k,c){
+      const business=el('ol',{class:'dossier-lines'});
+      c.businessSegments.forEach(({title,description},i)=>business.append(el('li',{},el('small',{},ordinal(i)),el('b',{},t(title)),el('span',{},t(description)))));
+      const links=el('div',{class:'atlas-options'});
+      for(const other of c.sectors)if(other!==k)links.append(action([sectorName(other),sectorName(other)],()=>switchTo(other)));
+
+      box.append(...identity(k,c),field(1,'企业简介|Company overview',copy(c.profile.business)),
+        field(2,'主营业务|Core business',business),field(3,'产品与技术路线|Products & technology',tags(c.profile.products)),
+        field(4,'应用领域|Applications',tags(c.applications)),field(5,'珠海高新区实际布局|Local presence',copy(c.profile.local)),
+        field(6,'潜在产业协作|Industrial synergy',copy(c.synergies),links));
+      if(c.website)box.append(el('a',{class:'atlas-link',href:c.website,target:'_blank',rel:'noopener'},t('企业官网|Company website'),arrow()));
+    }
+    function detail(){
+      if(!view)return;
+      const {k,c,n,op}=view,atlas=industries[k];
+      const box=el('div',{class:'atlas-detail'});
+      const lang=button(t('English|简体中文'),()=>one('#lang').click(),'atlas-lang');
+      box.append(lang);
+      if(historyStack.length)box.append(action('返回上一级|Back',back,'atlas-link atlas-return'));
+      if(c)profile(box,k,c);
+      else if(view.resources){
+        const resources=el('div',{class:'atlas-resources'});
+        document.dispatchEvent(new CustomEvent('guide:atlasresources',{detail:resources}));
+        box.append(el('small',{},sectorName(k)),el('h2',{},t('落地资源|Local resources')),resources);
+      }
+      else{
+        const node=n||atlas.nodes[op.node],items=companies(node);
+        box.append(el('small',{},sectorName(k)+'　/　'+(op?t('重点招商|Investment priority'):t(roles[node.status]))),
+          el('h2',{},t(op?op.name:node.title)));
+        if(op)box.append(copy(op.detail));
+        box.append(field(1,'二级环节与技术路线|Products & technology routes',copy(node.routes)));
+        if(items.length)box.append(field(2,'企业与项目|Companies & projects',nodeLogos(items)));
+        else box.append(field(2,'应用与验证|Applications & validation',copy(atlas.nodes.at(-1).routes)));
+        if(!op)box.append(field(3,'重点招商方向|Investment priorities',priorities(k,[node.priority],true),copy(atlas.opportunities[node.priority].detail)));
+        else box.append(field(3,'产业协作|Potential synergies',copy(atlas.relation),copy(atlas.position)));
+        const resources=el('div',{class:'atlas-resources'});
+        document.dispatchEvent(new CustomEvent('guide:atlasresources',{detail:resources}));
+        box.append(field(4,'落地资源|Local resources',resources));
+      }
+      panel.replaceChildren(box);
+    }
+    function draw(article){
+      const k=rosterOrder[+article.dataset.sector],atlas=industries[k];
+      const graph=el('div',{class:'network chart-'+k});
+      atlas.nodes.forEach((n,i)=>{
+        const title=button('',()=>show({k,n}),'atlas-node');
+        title.append(el('small',{},ordinal(i)+'　'+t(roles[n.status])),el('b',{},t(n.title),arrow()),el('span',{},t(n.focus)));
+        const cell=el('div',{class:'node '+n.status},title);
+        cell.style.setProperty('--slot',String.fromCharCode(97+i));
+        if(n.companies.length)cell.append(nodeLogos(companies(n)));
+        graph.append(cell);
+      });
+      const strip=el('div',{class:'metrics'});
+      for(const m of metrics[k])strip.append(el('div',{class:'metric'},el('strong',{},t(m.value)),el('small',{},t(m.scope))));
+      const options=el('div',{class:'record'},el('b',{},t('重点招商|Priorities')),priorities(k,atlas.opportunities.map((_,i)=>i)));
+      const cross=el('div',{class:'atlas-options'});
+      for(const edge of connections.filter(e=>e.sectors.includes(k))){
+        const other=edge.sectors.find(id=>id!==k);
+        const b=action([sectorName(other),sectorName(other)],()=>switchTo(other));
+        b.append(el('small',{},t(edge.focus)));b.title=t(edge.focus);b.setAttribute('aria-label',sectorName(other)+' · '+b.title);cross.append(b);
+      }
+      const note=el('small',{class:'scope-note'},t(atlas.relation)+' '+t('连线不代表供货或投资关系。|Links imply no commercial relationship.'));
+      article.replaceChildren(one('h3',article),el('p',{},t(atlas.position)),strip,
+        el('div',{class:'sector-map'},graph,note),options,el('div',{class:'record atlas-cross'},el('b',{},t('跨产业协作|Connections')),cross));
+    }
+    const redraw=()=>all('#ecosystem .sector').forEach(draw);
+    document.addEventListener('guide:atlasmatch',()=>show({k:rosterOrder[sector],resources:true}));
+    document.addEventListener('guide:opencompany',e=>show({k:rosterOrder[sector],c:e.detail},dialog.open&&dialogType==='enterprise'));
+    document.addEventListener('guide:company',detail);
+    document.addEventListener('guide:language',()=>{
+      redraw();
+      if(dialog.open&&dialogType==='enterprise'){const y=dialog.scrollTop;detail();dialog.scrollTop=y;one('.atlas-lang',panel)?.focus({preventScroll:true})}
     });
-    const note=el('small',{class:'scope-note'},t('实线为产业基础，虚线为潜在协作。连线仅表示产业环节。|Lines connect industry functions and do not imply supply contracts.'));
-    article.querySelector('.chain,.sector-map').replaceWith(el('div',{class:'sector-map'},graph,note));
-  }
-  function mountCharts(companies){
-    const draw=()=>document.querySelectorAll('.sector[data-sector]').forEach(article=>drawChain(article,companies));
-    draw();document.addEventListener('guide:language',draw);
+    dialog.addEventListener('close',()=>{if(!dialog.open){view=null;historyStack=[]}});
+    redraw();
   }
   function mountPolicies(docs){
     const fallback=document.querySelector('#support .policy, #support .policygrid');
@@ -512,5 +408,6 @@
     addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',refresh);
   }
   dataFile('policies').then(mountPolicies).catch(e=>console.warn('Policy explorer:',e.message));
-  dataFile('enterprises').then(mountCharts).catch(e=>console.warn('Enterprise directory:',e.message));
+  window.atlasReady=Promise.all(['enterprises','industry-chains','industry-metrics'].map(dataFile)).then(mountCharts);
+  window.atlasReady.catch(e=>console.warn('Industrial atlas:',e.message));
 })();

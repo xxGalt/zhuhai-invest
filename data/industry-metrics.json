@@ -1,0 +1,401 @@
+{
+  "ic": [
+    {
+      "period": "2026-01/10",
+      "value": [
+        "215.83亿元",
+        "¥21.583bn"
+      ],
+      "scope": [
+        "2026年1–10月 · 产业规模",
+        "Jan–Oct 2026 · sector scale"
+      ],
+      "sources": [
+        "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2026-12",
+      "value": [
+        "125家",
+        "125"
+      ],
+      "scope": [
+        "2026年12月 · 集聚企业",
+        "Dec 2026 · cluster firms"
+      ],
+      "sources": [
+        "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2026-Q1",
+      "value": [
+        "81家",
+        "81"
+      ],
+      "scope": [
+        "2026年一季度 · 规上企业",
+        "Q1 2026 · above threshold"
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3908/post_3908926.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "28亿元",
+        "¥2.8bn"
+      ],
+      "scope": [
+        "2025年 · 8家规上化合物半导体企业，增长72%",
+        "2025 · 8 above-threshold compound firms, +72%"
+      ],
+      "sources": [
+        "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=3a65b6db-17b7-408d-81a9-81adf51dc8ad"
+      ],
+      "lastVerified": "2026-12-13"
+    }
+  ],
+  "optics": [
+    {
+      "period": "4.3.1",
+      "value": [
+        "1平方公里",
+        "1km²"
+      ],
+      "scope": [
+        "化合物半导体核心产业圈",
+        "Compound semiconductor core"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    },
+    {
+      "period": "2026-11",
+      "value": [
+        "InP/GaSb",
+        "InP/GaSb"
+      ],
+      "scope": [
+        "磷化铟与锑化镓衬底",
+        "InP and GaSb substrates"
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/jrgz/content/post_3960063.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2026",
+      "value": [
+        "TFLN",
+        "TFLN"
+      ],
+      "scope": [
+        "薄膜铌酸锂调制",
+        "Thin-film lithium niobate"
+      ],
+      "sources": [
+        "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477531.PDF#page=18"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2026",
+      "value": [
+        "OCS",
+        "OCS"
+      ],
+      "scope": [
+        "全光电路交换",
+        "Optical circuit switching"
+      ],
+      "sources": [
+        "https://www.triple-stone.cn/cn/products.html"
+      ],
+      "lastVerified": "2026-12-13"
+    }
+  ],
+  "med": [
+    {
+      "period": "2025",
+      "value": [
+        "85.66亿元",
+        "¥8.566bn"
+      ],
+      "scope": [
+        "2025年 · 生物医药与医疗器械",
+        "2025 · biomedicine and devices"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    },
+    {
+      "period": "2026",
+      "value": [
+        "37家",
+        "37"
+      ],
+      "scope": [
+        "规上医药器械企业",
+        "Above-threshold firms"
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3785146.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2026-07",
+      "value": [
+        "近200家",
+        "≈200"
+      ],
+      "scope": [
+        "2026年7月 · 生命健康市场主体（含其他业态）",
+        "Jul 2026 · broader life sciences entities"
+      ],
+      "sources": [
+        "https://pub-zhtb.hizh.cn/a/202607/18/AP6a5b11efe4b0d5893135c95f.html"
+      ],
+      "lastVerified": "2026-12-13"
+    }
+  ],
+  "sw": [
+    {
+      "period": "2025",
+      "value": [
+        "212亿元",
+        "¥21.2bn"
+      ],
+      "scope": [
+        "2025年 · 软件信息产业营收",
+        "2025 · software and IT revenue"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "10%+",
+        "10%+"
+      ],
+      "scope": [
+        "2025年 · 营收同比增长",
+        "2025 · revenue growth"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "60%+",
+        "60%+"
+      ],
+      "scope": [
+        "2025年 · 占全市软信业比重",
+        "2025 · share of city sector"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    }
+  ],
+  "energy": [
+    {
+      "period": "2025",
+      "value": [
+        "189.15亿元",
+        "¥18.915bn"
+      ],
+      "scope": [
+        "2025年 · 新能源与智能电网",
+        "2025 · energy and smart grids"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "200+家",
+        "200+"
+      ],
+      "scope": [
+        "2025年 · 上下游企业",
+        "2025 · value chain firms"
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "92家",
+        "92"
+      ],
+      "scope": [
+        "2025年 · 规上企业",
+        "2025 · above threshold"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    }
+  ],
+  "ai": [
+    {
+      "period": "2025",
+      "value": [
+        "202.07亿元",
+        "¥20.207bn"
+      ],
+      "scope": [
+        "2025年 · AI 与机器人规模",
+        "2025 · AI and robotics"
+      ],
+      "sources": [
+        "https://static.nfnews.com/content/202602/09/c12154323.html?enterColumnId=8019"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "27.6%",
+        "27.6%"
+      ],
+      "scope": [
+        "2025年 · 合并口径同比增长",
+        "2025 · combined growth"
+      ],
+      "sources": [
+        "https://static.nfnews.com/content/202602/09/c12154323.html?enterColumnId=8019"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "33家",
+        "33"
+      ],
+      "scope": [
+        "2025年 · 规上企业",
+        "2025 · above threshold"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    },
+    {
+      "period": "2025-12",
+      "value": [
+        "超140家",
+        "140+"
+      ],
+      "scope": [
+        "2025年底 · 仅 AI 产业链相关企业",
+        "End 2025 · AI chain only"
+      ],
+      "sources": [
+        "https://epaper.nfnews.com/nfdaily/html/202603/12/content_10164900.html"
+      ],
+      "lastVerified": "2026-12-13"
+    }
+  ],
+  "air": [
+    {
+      "period": "2025",
+      "value": [
+        "92.9亿元",
+        "¥9.29bn"
+      ],
+      "scope": [
+        "2025年 · 低空经济产业规模",
+        "2025 · low-altitude sector"
+      ],
+      "sources": [
+        "https://epaper.nfnews.com/nfdaily/html/202611/05/content_10185280.html?origin=5"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "53.2%",
+        "53.2%"
+      ],
+      "scope": [
+        "2025年 · 规模同比增长",
+        "2025 · annual growth"
+      ],
+      "sources": [
+        "https://epaper.nfnews.com/nfdaily/html/202611/05/content_10185280.html?origin=5"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "period": "2025",
+      "value": [
+        "68家",
+        "68"
+      ],
+      "scope": [
+        "2025年 · 上下游企业",
+        "2025 · value chain firms"
+      ],
+      "sources": [
+        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+      ],
+      "lastVerified": null,
+      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+    },
+    {
+      "period": "2026-11",
+      "value": [
+        "85家",
+        "85"
+      ],
+      "scope": [
+        "2026年11月 · 上下游企业",
+        "Nov 2026 · value chain firms"
+      ],
+      "sources": [
+        "https://epaper.nfnews.com/nfdaily/html/202611/05/content_10185280.html?origin=5",
+        "https://m.21jingji.com/article/20261104/herald/5a97873179823eb6d83d07e7ef70c55f.html"
+      ],
+      "lastVerified": "2026-12-13"
+    }
+  ]
+}

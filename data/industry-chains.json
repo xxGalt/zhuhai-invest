@@ -1,0 +1,1795 @@
+{
+  "industries": {
+    "ic": {
+      "position": [
+        "芯片设计、化合物晶圆与先进封装",
+        "IC design, compound wafers and advanced packaging"
+      ],
+      "relation": [
+        "材料、工具和装备支撑设计、制造与封测，产品按终端要求验证。",
+        "Tools and materials support design, fabrication and packaging. End uses set the validation criteria."
+      ],
+      "nodes": [
+        {
+          "status": "seek",
+          "title": [
+            "设计支撑",
+            "Design tools"
+          ],
+          "focus": [
+            "EDA · IP · RISC-V",
+            "EDA · IP · RISC-V"
+          ],
+          "routes": [
+            "电子设计自动化、可复用 IP 核、RISC-V 指令集与软硬件适配",
+            "Electronic design automation, reusable IP cores and RISC-V hardware and software compatibility"
+          ],
+          "companies": [],
+          "priority": 0
+        },
+        {
+          "status": "base",
+          "title": [
+            "晶体与材料",
+            "Materials"
+          ],
+          "focus": [
+            "衬底 · 掩模版",
+            "Substrates · masks"
+          ],
+          "routes": [
+            "化合物单晶、外延材料、半导体掩模版、光刻配套与工艺化学品",
+            "Compound crystals, epitaxial layers, photomasks, lithography inputs and process chemicals"
+          ],
+          "companies": [
+            "enterprise-11",
+            "enterprise-04"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "base",
+          "title": [
+            "设备与量测",
+            "Equipment"
+          ],
+          "focus": [
+            "清洗 · 检测 · 封装装备",
+            "Cleaning · inspection · tools"
+          ],
+          "routes": [
+            "高纯输送、湿法清洗、掩模版缺陷检测、晶圆量测、贴装与键合装备",
+            "High-purity delivery, wet cleaning, mask inspection, wafer metrology, placement and bonding"
+          ],
+          "companies": [
+            "cf",
+            "sitech",
+            "maxwell"
+          ],
+          "priority": 2
+        },
+        {
+          "status": "base",
+          "title": [
+            "芯片设计",
+            "IC design"
+          ],
+          "focus": [
+            "算力 · 模拟 · 存储",
+            "Compute · analogue · memory"
+          ],
+          "routes": [
+            "智能终端与音频 SoC、模拟与电源管理、存储、显示驱动、端侧 AI 及射频芯片",
+            "Application and audio SoCs, analogue and power management ICs, memory, display drivers, edge AI and RF"
+          ],
+          "companies": [
+            "allwinner",
+            "actions",
+            "injoinic",
+            "zhir",
+            "boya",
+            "enterprise-29"
+          ],
+          "priority": 3
+        },
+        {
+          "status": "base",
+          "title": [
+            "晶圆制造",
+            "Wafer fabrication"
+          ],
+          "focus": [
+            "GaN · GaAs",
+            "GaN · GaAs"
+          ],
+          "routes": [
+            "硅基与特色工艺、氮化镓功率器件、砷化镓射频代工、碳化硅器件工艺",
+            "Silicon and specialty processes, gallium nitride power devices, gallium arsenide RF foundries and silicon carbide"
+          ],
+          "companies": [
+            "innoscience",
+            "enterprise-07"
+          ],
+          "priority": 4
+        },
+        {
+          "status": "base",
+          "title": [
+            "封装测试",
+            "Packaging & test"
+          ],
+          "focus": [
+            "SiP · TSV · 2.5D/3D",
+            "SiP · TSV · 2.5D/3D"
+          ],
+          "routes": [
+            "传统与晶圆级封装、系统级封装、硅通孔、异构集成、晶圆探针测试、成品测试与可靠性验证",
+            "Conventional and wafer-level packages, systems in package, through-silicon vias, heterogeneous integration, wafer probe, final test and reliability"
+          ],
+          "companies": [
+            "tiancheng",
+            "vergiga"
+          ],
+          "priority": 5
+        },
+        {
+          "status": "use",
+          "title": [
+            "终端验证",
+            "End markets"
+          ],
+          "focus": [
+            "车载 · AIoT · 算力",
+            "Automotive · AIoT · compute"
+          ],
+          "routes": [
+            "消费电子、智能物联网、汽车电子、工业控制、新能源、AI 算力和光通信",
+            "Consumer devices, AIoT, automotive, controls, clean energy, AI computing and optical communications"
+          ],
+          "companies": [],
+          "priority": 6
+        }
+      ],
+      "opportunities": [
+        {
+          "name": [
+            "EDA 与 IP",
+            "EDA & IP"
+          ],
+          "detail": [
+            "对接设计团队的 IP 验证、仿真及 RISC-V 软硬件适配需求，优先评估工具链兼容性。",
+            "Match IP verification, simulation and RISC-V porting tools to local chip design workflows."
+          ],
+          "node": 0
+        },
+        {
+          "name": [
+            "化合物外延",
+            "Epitaxy"
+          ],
+          "detail": [
+            "围绕衬底与外延层的材料匹配，探索射频和光电晶圆的缺陷检测、表征与小批验证。",
+            "Evaluate substrate and epitaxy compatibility with local wafer teams for RF and photonic devices."
+          ],
+          "node": 1
+        },
+        {
+          "name": [
+            "检测与量测",
+            "Metrology"
+          ],
+          "detail": [
+            "将掩模版图形检测延伸到晶圆和封装量测，按缺陷类型与产线节拍组织样品评测。",
+            "Explore wafer and package inspection alongside mask metrology, comparing defect classes and throughput."
+          ],
+          "node": 2
+        },
+        {
+          "name": [
+            "模拟与功率器件",
+            "Analogue & power"
+          ],
+          "detail": [
+            "面向消费电子、工业控制和车载电源，开展电源管理芯片、功率器件与参考板联合评估。",
+            "Pair power ICs with discrete devices and evaluation boards for consumer, industrial and automotive electronics."
+          ],
+          "node": 3
+        },
+        {
+          "name": [
+            "宽禁带材料",
+            "Wide-bandgap R&D"
+          ],
+          "detail": [
+            "以本地氮化镓工艺为参照，对接碳化硅和氧化镓材料研究、器件验证。氧化镓属于前沿方向。",
+            "Build on local GaN expertise to explore SiC device validation and early research on gallium oxide."
+          ],
+          "node": 4
+        },
+        {
+          "name": [
+            "封装材料与装备",
+            "Packaging inputs"
+          ],
+          "detail": [
+            "围绕异构集成的键合、翘曲及散热要求，对接封装基板、临时键合材料和精密装备。",
+            "Qualify substrates, temporary bonding materials and precision tools against warpage and heat dissipation needs."
+          ],
+          "node": 5
+        },
+        {
+          "name": [
+            "晶圆与成品测试",
+            "Wafer & final test"
+          ],
+          "detail": [
+            "围绕本地设计产品的上市前验证，引入探针卡、测试程序开发及失效分析服务。",
+            "Bring probe cards, test program development and failure analysis to local chip qualification projects."
+          ],
+          "node": 6
+        }
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3908/post_3908926.html",
+        "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d",
+        "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=3a65b6db-17b7-408d-81a9-81adf51dc8ad"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    "optics": {
+      "position": [
+        "化合物材料、光子集成、高速互联与全光交换",
+        "Compound materials, photonic integration, high-speed links and optical switching"
+      ],
+      "relation": [
+        "不同材料与工艺平台并行发展，在封装、互联和系统端汇聚。",
+        "Parallel material and process platforms converge in packaging, interconnects and systems."
+      ],
+      "nodes": [
+        {
+          "status": "base",
+          "title": [
+            "化合物衬底",
+            "Substrates"
+          ],
+          "focus": [
+            "InP · GaSb",
+            "InP · GaSb"
+          ],
+          "routes": [
+            "磷化铟、锑化镓晶体与衬底，按器件结构匹配外延和晶圆加工",
+            "Indium phosphide and gallium antimonide substrates, epitaxy and device-specific processing"
+          ],
+          "companies": [
+            "enterprise-11"
+          ],
+          "priority": 0
+        },
+        {
+          "status": "link",
+          "title": [
+            "并行工艺平台",
+            "Process platforms"
+          ],
+          "focus": [
+            "GaAs · SOI · MEMS",
+            "GaAs · SOI · MEMS"
+          ],
+          "routes": [
+            "砷化镓、绝缘体上硅、铌酸锂与薄膜铌酸锂、微机电工艺各有适用器件。射频代工不等同于光芯片代工。",
+            "GaAs, silicon on insulator, lithium niobate, thin films and MEMS serve different devices. RF foundry experience alone does not establish photonic production."
+          ],
+          "companies": [
+            "enterprise-07"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "seek",
+          "title": [
+            "光源与接收",
+            "Optical chips"
+          ],
+          "focus": [
+            "激光器 · 探测器",
+            "Lasers · detectors"
+          ],
+          "routes": [
+            "分布反馈激光器 DFB、电吸收调制激光器 EML、连续波 CW 光源、VCSEL、PIN 与雪崩光电二极管 APD",
+            "Distributed feedback and electro-absorption modulated lasers, continuous-wave sources, vertical-cavity lasers, PIN and avalanche photodiodes"
+          ],
+          "companies": [],
+          "priority": 2
+        },
+        {
+          "status": "base",
+          "title": [
+            "调制与精密器件",
+            "Modulation"
+          ],
+          "focus": [
+            "TFLN · PIC · WDM",
+            "TFLN · PIC · WDM"
+          ],
+          "routes": [
+            "硅光和 InP 光子集成电路、薄膜铌酸锂调制器、隔离器、环形器、波分复用、阵列波导光栅及耦合器",
+            "Silicon and InP photonic integrated circuits, thin-film lithium niobate modulators, isolators, circulators, wavelength multiplexers, arrayed waveguide gratings and couplers"
+          ],
+          "companies": [
+            "afrlaser"
+          ],
+          "priority": 3
+        },
+        {
+          "status": "base",
+          "title": [
+            "高密度封装",
+            "Fibre packaging"
+          ],
+          "focus": [
+            "FAU · MPO · MMC",
+            "FAU · MPO · MMC"
+          ],
+          "routes": [
+            "光纤阵列单元、多芯 MPO/MTP/MMC 连接组件、光电耦合、气密封装与光子集成封装",
+            "Fibre array units, MPO/MTP/MMC multifibre connectors, optoelectronic coupling, hermetic and integrated photonic packaging"
+          ],
+          "companies": [
+            "vlink"
+          ],
+          "priority": 4
+        },
+        {
+          "status": "base",
+          "title": [
+            "全光交换",
+            "Optical switching"
+          ],
+          "focus": [
+            "OCS · MEMS",
+            "OCS · MEMS"
+          ],
+          "routes": [
+            "全光电路交换系统、微机电光开关、端口管理与光路重构。三石园已公开 OCS 产品。",
+            "Optical circuit switching, MEMS switches, port management and path reconfiguration. Triple Stone lists OCS systems in its catalogue."
+          ],
+          "companies": [
+            "enterprise-10"
+          ],
+          "priority": 5
+        },
+        {
+          "status": "seek",
+          "title": [
+            "高速模块与光引擎",
+            "Optical engines"
+          ],
+          "focus": [
+            "800G · 1.6T · CPO",
+            "800G · 1.6T · CPO"
+          ],
+          "routes": [
+            "400G 至 1.6T 模块、共封装光学 CPO、近封装光学 NPO、线性直驱可插拔光模块 LPO",
+            "400G to 1.6T modules, co-packaged optics, near-packaged optics and linear pluggable optics"
+          ],
+          "companies": [],
+          "priority": 6
+        },
+        {
+          "status": "use",
+          "title": [
+            "算力与网络",
+            "Networks"
+          ],
+          "focus": [
+            "AI 集群 · 数据中心互联",
+            "AI clusters · DCI"
+          ],
+          "routes": [
+            "云计算、电信网络、数据中心间互联、工业激光与光纤传感",
+            "Cloud and telecom networks, data centre interconnects, industrial lasers and fibre sensing"
+          ],
+          "companies": [],
+          "priority": 7
+        }
+      ],
+      "opportunities": [
+        {
+          "name": [
+            "InP 外延与光源",
+            "InP epitaxy"
+          ],
+          "detail": [
+            "从本地衬底延伸至激光器和探测器外延，匹配晶体规格、缺陷与器件验证条件。",
+            "Link substrate specifications to epitaxial requirements for lasers and photodetectors."
+          ],
+          "node": 0
+        },
+        {
+          "name": [
+            "硅光异质集成",
+            "Silicon photonics"
+          ],
+          "detail": [
+            "围绕光子集成电路与外置激光器，探索光源耦合和混合集成测试，区分射频与光芯片工艺。",
+            "Explore laser coupling and hybrid PIC testing using platform-specific processes."
+          ],
+          "node": 1
+        },
+        {
+          "name": [
+            "EML 与 CW 光源",
+            "EML & CW lasers"
+          ],
+          "detail": [
+            "面向高速模块与光引擎，对接光源封装、散热和老化测试，按链路预算选择路线。",
+            "Evaluate thermal packaging and ageing tests for module and optical engine laser sources."
+          ],
+          "node": 2
+        },
+        {
+          "name": [
+            "高速电芯片",
+            "High-speed ICs"
+          ],
+          "detail": [
+            "对接调制器驱动、跨阻放大器 TIA、数字信号处理 DSP、时钟恢复 CDR，协同验证电光接口。",
+            "Test drivers, transimpedance amplifiers, digital signal processors and clock recovery ICs at the electrical–optical interface."
+          ],
+          "node": 3
+        },
+        {
+          "name": [
+            "耦合与检测装备",
+            "Coupling tools"
+          ],
+          "detail": [
+            "面向阵列和多芯连接，引入自动对准、端面检测与光损耗测试设备，探索小批验证。",
+            "Explore automated alignment, end-face inspection and loss testing for fibre arrays and connectors."
+          ],
+          "node": 4
+        },
+        {
+          "name": [
+            "特种光纤与材料",
+            "Specialty fibres"
+          ],
+          "detail": [
+            "对接交换机和精密器件的光纤布线、高端光学材料与封装可靠性需求。",
+            "Match specialty fibres and optical materials to switch routing and reliability requirements."
+          ],
+          "node": 5
+        },
+        {
+          "name": [
+            "CPO 光引擎",
+            "CPO engines"
+          ],
+          "detail": [
+            "将调制、隔离与光纤阵列能力引向高密度光引擎，评估封装公差、热设计和可维护性。",
+            "Assess packaging tolerances, heat and serviceability when integrating modulators, isolators and fibre arrays."
+          ],
+          "node": 6
+        },
+        {
+          "name": [
+            "800G 与 1.6T 模块",
+            "800G & 1.6T"
+          ],
+          "detail": [
+            "面向算力网络，对接高速收发模块的光电联合设计、互通性和可靠性验证。",
+            "Connect transceiver developers with local component teams for interoperability and reliability testing."
+          ],
+          "node": 7
+        }
+      ],
+      "sources": [
+        "https://www.triple-stone.cn/cn/products.html",
+        "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477531.PDF#page=13",
+        "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477531.PDF#page=28",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/jrgz/content/post_3960063.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    "med": {
+      "position": [
+        "血液净化、神经介入、精准诊疗与创新生物药",
+        "Blood purification, neurointervention, precision diagnostics and biologics"
+      ],
+      "relation": [
+        "创新药与器械分别推进临床转化，共享检测、注册和中试资源。",
+        "Drug and device pathways share testing, regulatory and pilot resources."
+      ],
+      "nodes": [
+        {
+          "status": "seek",
+          "title": [
+            "药物发现",
+            "Discovery"
+          ],
+          "focus": [
+            "靶点 · 分子设计",
+            "Targets · design"
+          ],
+          "routes": [
+            "靶点发现、AI 辅助分子设计、候选药物筛选与临床前研究",
+            "Target identification, AI-assisted design, lead selection and preclinical research"
+          ],
+          "companies": [],
+          "priority": 0
+        },
+        {
+          "status": "base",
+          "title": [
+            "抗体与蛋白",
+            "Biologics"
+          ],
+          "focus": [
+            "双抗 · 重组蛋白",
+            "Bispecifics · proteins"
+          ],
+          "routes": [
+            "单抗、双特异性抗体、重组蛋白、细胞与基因治疗，分阶段评价安全性和有效性",
+            "Monoclonal and bispecific antibodies, recombinant proteins, cell and gene therapies, staged safety and efficacy assessment"
+          ],
+          "companies": [
+            "enterprise-12",
+            "eswinmed"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "link",
+          "title": [
+            "临床与产业化",
+            "Clinical translation"
+          ],
+          "focus": [
+            "临床 · CMC · GMP",
+            "Clinical · CMC · GMP"
+          ],
+          "routes": [
+            "临床试验与药学研究并行、注册审评、规范生产和商业化；合同研究与开发生产服务",
+            "Clinical trials in parallel with chemistry, manufacturing and controls, regulatory review, GMP production, commercialisation and CRO/CDMO services"
+          ],
+          "companies": [],
+          "priority": 2
+        },
+        {
+          "status": "seek",
+          "title": [
+            "器械材料与部件",
+            "Device inputs"
+          ],
+          "focus": [
+            "导管 · 金属 · 涂层",
+            "Catheters · coatings"
+          ],
+          "routes": [
+            "高分子、医用金属、吸附材料、导管、医疗光学、精密注塑、微型传感器和表面涂层",
+            "Medical polymers, metals, adsorbents, catheters, optics, precision moulding, microsensors and coatings"
+          ],
+          "companies": [],
+          "priority": 3
+        },
+        {
+          "status": "base",
+          "title": [
+            "净化与介入",
+            "Blood & vascular"
+          ],
+          "focus": [
+            "血液灌流 · 取栓",
+            "Perfusion · retrieval"
+          ],
+          "routes": [
+            "血液净化耗材与设备、神经血管和心血管介入器械",
+            "Blood purification equipment and consumables, neurovascular and cardiovascular devices"
+          ],
+          "companies": [
+            "jafron",
+            "tonbridge"
+          ],
+          "priority": 4
+        },
+        {
+          "status": "base",
+          "title": [
+            "监护与诊疗",
+            "Diagnostics"
+          ],
+          "focus": [
+            "监护 · 内镜 · 影像",
+            "Monitoring · imaging"
+          ],
+          "routes": [
+            "生命监护、内窥镜、医学影像、体外诊断、医疗机器人和康复器械",
+            "Patient monitoring, endoscopy, imaging, in vitro diagnostics, medical robots and rehabilitation equipment"
+          ],
+          "companies": [
+            "enterprise-15",
+            "pusheng"
+          ],
+          "priority": 5
+        },
+        {
+          "status": "link",
+          "title": [
+            "公共技术支撑",
+            "Shared services"
+          ],
+          "focus": [
+            "检验 · 注册 · 洁净空间",
+            "Testing · registration"
+          ],
+          "routes": [
+            "器械检测、药监审评指导、临床评价、注册与法规、质量体系及洁净空间，对接珠西科学城生命健康应用场景创新中心",
+            "Device testing, review guidance, clinical evaluation, registration, quality systems and cleanrooms. Explore the Zhuxi Science City Life and Health Application Innovation Centre."
+          ],
+          "companies": [],
+          "priority": 2
+        },
+        {
+          "status": "use",
+          "title": [
+            "临床应用",
+            "Clinical settings"
+          ],
+          "focus": [
+            "医院 · 康复 · 随访",
+            "Hospitals · rehab"
+          ],
+          "routes": [
+            "规模化生产后的医疗机构应用、使用反馈与上市后评价",
+            "Hospital adoption, user feedback and post-market evaluation following scale-up"
+          ],
+          "companies": [],
+          "priority": 5
+        }
+      ],
+      "opportunities": [
+        {
+          "name": [
+            "AI 制药",
+            "AI discovery"
+          ],
+          "detail": [
+            "针对抗体筛选与候选分子评估，匹配计算平台与实验验证资源。",
+            "Pair computational screening with experimental assessment of antibody candidates."
+          ],
+          "node": 0
+        },
+        {
+          "name": [
+            "生物制造",
+            "Biomanufacturing"
+          ],
+          "detail": [
+            "围绕重组蛋白与抗体项目，探索质量分析、工艺放大和合同开发服务。",
+            "Explore analytical services, process scale-up and contract development for biologics."
+          ],
+          "node": 1
+        },
+        {
+          "name": [
+            "中试与质量服务",
+            "Pilot services"
+          ],
+          "detail": [
+            "对接中试空间和质量体系服务，结合注册阶段明确外包研究范围。",
+            "Match pilot space and quality services to the regulatory stage and scope of outsourced studies."
+          ],
+          "node": 2
+        },
+        {
+          "name": [
+            "导管与精密部件",
+            "Precision parts"
+          ],
+          "detail": [
+            "对接介入和内镜企业的材料一致性、精密注塑与洁净制造要求。",
+            "Qualify materials, moulding and clean manufacturing for catheters and endoscopes."
+          ],
+          "node": 3
+        },
+        {
+          "name": [
+            "高值医用耗材",
+            "Specialty consumables"
+          ],
+          "detail": [
+            "以吸附材料、神经和心血管介入器械为重点，讨论材料验证与注册检验。",
+            "Explore material qualification and registration testing for adsorbents and vascular devices."
+          ],
+          "node": 4
+        },
+        {
+          "name": [
+            "医疗光学与 AI",
+            "Medical optics & AI"
+          ],
+          "detail": [
+            "围绕内窥成像和监护数据，评估光学模组、图像处理与合规临床合作。",
+            "Discuss optical modules, image processing and regulated clinical partnerships for scopes and monitors."
+          ],
+          "node": 5
+        }
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/xxgkml/content/post_3888128.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3785146.html",
+        "https://pub-zhtb.hizh.cn/a/202607/18/AP6a5b11efe4b0d5893135c95f.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    "sw": {
+      "position": [
+        "国产软件、数据基础设施、企业数字化与行业 AI",
+        "Domestic software, data infrastructure, business systems and applied AI"
+      ],
+      "relation": [
+        "从底层算力到行业交付，各层通过数据、接口与运维服务连接。",
+        "From computing to delivery, layers connect through data, APIs and managed services."
+      ],
+      "nodes": [
+        {
+          "status": "link",
+          "title": [
+            "L1　IT 基础设施",
+            "L1　Infrastructure"
+          ],
+          "focus": [
+            "计算 · 存储 · 网络",
+            "Compute · storage"
+          ],
+          "routes": [
+            "CPU、GPU、服务器、存储、网络与国产算力环境",
+            "CPUs, GPUs, servers, storage, networking and domestic compute platforms"
+          ],
+          "companies": [
+            "unigroup"
+          ],
+          "priority": 0
+        },
+        {
+          "status": "link",
+          "title": [
+            "L2　基础软件与云",
+            "L2　Cloud platforms"
+          ],
+          "focus": [
+            "操作系统 · 云平台",
+            "OS · cloud"
+          ],
+          "routes": [
+            "数据库、中间件、云计算、容器及开发工具",
+            "Databases, middleware, cloud computing, containers and development tools"
+          ],
+          "companies": [
+            "enterprise-17"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "base",
+          "title": [
+            "L3　数据与 AI",
+            "L3　Data & AI"
+          ],
+          "focus": [
+            "湖仓 · 行业模型",
+            "Lakehouse · models"
+          ],
+          "routes": [
+            "实时计算、数据治理、数据湖仓、大模型、企业智能体、网络与数据安全",
+            "Stream processing, governance, lakehouses, large models, enterprise agents, network and data security"
+          ],
+          "companies": [
+            "dongxin"
+          ],
+          "priority": 2
+        },
+        {
+          "status": "base",
+          "title": [
+            "L4　企业与工业软件",
+            "L4　Enterprise tools"
+          ],
+          "focus": [
+            "工程 · 生产 · 管理",
+            "Engineering · ERP"
+          ],
+          "routes": [
+            "ERP、MES、CAD、CAE、CAM、PLM、SCADA、软件即服务及低代码开发",
+            "ERP, manufacturing execution, computer-aided design, engineering and manufacturing, product lifecycle management, SCADA, SaaS and low code"
+          ],
+          "companies": [
+            "ygsoft",
+            "enterprise-21",
+            "toone"
+          ],
+          "priority": 3
+        },
+        {
+          "status": "base",
+          "title": [
+            "L5　行业应用",
+            "L5　Applications"
+          ],
+          "focus": [
+            "办公 · 金融 · 服务",
+            "Office · finance"
+          ],
+          "routes": [
+            "办公协同、金融科技、能源数字化、数字营销、医疗信息化、工业互联网、集成与运维",
+            "Office collaboration, fintech, digital energy, marketing, health IT, industrial internet, integration and operations"
+          ],
+          "companies": [
+            "wps",
+            "sct"
+          ],
+          "priority": 4
+        },
+        {
+          "status": "use",
+          "title": [
+            "场景交付",
+            "Delivery"
+          ],
+          "focus": [
+            "OPC · SaaS",
+            "OPC · SaaS"
+          ],
+          "routes": [
+            "从独立开发、原型验证到软件订阅、行业实施和持续服务",
+            "Independent development, prototypes, subscriptions, industry deployment and support"
+          ],
+          "companies": [],
+          "priority": 5
+        }
+      ],
+      "opportunities": [
+        {
+          "name": [
+            "算力适配",
+            "Compute compatibility"
+          ],
+          "detail": [
+            "对接国产算力适配中心，按软件依赖评估服务器、推理框架及驱动兼容性。",
+            "Test servers, inference frameworks and drivers against software dependencies."
+          ],
+          "node": 0
+        },
+        {
+          "name": [
+            "数据库与中间件",
+            "Databases"
+          ],
+          "detail": [
+            "围绕业务系统迁移，匹配国产数据库、中间件和云端运维团队。",
+            "Connect enterprise migrations with database, middleware and cloud operations teams."
+          ],
+          "node": 1
+        },
+        {
+          "name": [
+            "实时数据与安全",
+            "Streaming & security"
+          ],
+          "detail": [
+            "针对营销和能源数据，评估实时计算、访问控制与数据质量管理。",
+            "Assess stream processing, permissions and quality for marketing and energy data."
+          ],
+          "node": 2
+        },
+        {
+          "name": [
+            "工业软件",
+            "Industrial software"
+          ],
+          "detail": [
+            "从工厂排产和项目成本切入，对接制造执行、设计仿真与 ERP 接口。",
+            "Connect scheduling and cost control to shop-floor execution, simulation and ERP interfaces."
+          ],
+          "node": 3
+        },
+        {
+          "name": [
+            "行业大模型与智能体",
+            "Industry AI agents"
+          ],
+          "detail": [
+            "结合文档、客服和业务审批，探索可审计的企业智能体和行业模型试点。",
+            "Pilot auditable agents and domain models for documents, customer service and approvals."
+          ],
+          "node": 4
+        },
+        {
+          "name": [
+            "SaaS 与 OPC",
+            "SaaS & OPC"
+          ],
+          "detail": [
+            "依托 AI+ OPC 创客社区，对接小团队开发工具、算力和首个付费应用场景。",
+            "Match small teams with tools, compute and potential first customers through the AI+ OPC community."
+          ],
+          "node": 5
+        }
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3927/post_3927264.html",
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3698/post_3698926.html?jump=true"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    "energy": {
+      "position": [
+        "智能电网、储能、功率电子与新能源电驱动",
+        "Smart grids, storage, power electronics and electric drives"
+      ],
+      "relation": [
+        "电网连接发电与负荷，储能双向调节，功率转换、检测与数字化服务贯穿各环节。",
+        "The grid links generation and demand. Storage balances flows, supported by power conversion, testing and software."
+      ],
+      "nodes": [
+        {
+          "status": "base",
+          "title": [
+            "源 · 发电",
+            "Generation"
+          ],
+          "focus": [
+            "光伏 · 清洁能源",
+            "Solar · clean energy"
+          ],
+          "routes": [
+            "光伏电站、建筑光伏、清洁能源工程开发与运维",
+            "Solar plants, building-integrated photovoltaics, project development and operations"
+          ],
+          "companies": [
+            "sfsy"
+          ],
+          "priority": 0
+        },
+        {
+          "status": "base",
+          "title": [
+            "网 · 输变配电",
+            "Grid"
+          ],
+          "focus": [
+            "保护 · 配电 · 控制",
+            "Protection · control"
+          ],
+          "routes": [
+            "输变电装备、配电终端、智能开关柜、继电保护、电网自动化和安全控制",
+            "Transmission and distribution equipment, smart switchgear, relay protection, automation and safety controls"
+          ],
+          "companies": [
+            "cyg",
+            "ut",
+            "wld",
+            "power"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "base",
+          "title": [
+            "荷 · 电驱动",
+            "Demand & drives"
+          ],
+          "focus": [
+            "汽车 · 园区 · 充电",
+            "EVs · charging"
+          ],
+          "routes": [
+            "新能源汽车、电驱动、工业负荷、数据中心、智慧园区和充电设备",
+            "EVs, traction drives, industrial loads, data centres, smart parks and charging"
+          ],
+          "companies": [
+            "enpower"
+          ],
+          "priority": 2
+        },
+        {
+          "status": "base",
+          "title": [
+            "储 · 储能系统",
+            "Storage"
+          ],
+          "focus": [
+            "BMS · PCS · EMS",
+            "BMS · PCS · EMS"
+          ],
+          "routes": [
+            "电芯、电池系统、电池管理、双向变流、能量管理、液冷温控和系统集成",
+            "Cells, packs, battery management, bidirectional converters, energy management, liquid cooling and integration"
+          ],
+          "companies": [
+            "kortrong"
+          ],
+          "priority": 3
+        },
+        {
+          "status": "base",
+          "title": [
+            "功率转换",
+            "Power conversion"
+          ],
+          "focus": [
+            "SiC · GaN",
+            "SiC · GaN"
+          ],
+          "routes": [
+            "宽禁带功率器件、模块封装、高频电源、电能转换与散热",
+            "Wide-bandgap devices, power modules, high-frequency supplies, conversion and thermal design"
+          ],
+          "companies": [
+            "innoscience"
+          ],
+          "priority": 4
+        },
+        {
+          "status": "base",
+          "title": [
+            "数字化调度",
+            "Energy software"
+          ],
+          "focus": [
+            "监测 · 虚拟电厂",
+            "Metering · VPP"
+          ],
+          "routes": [
+            "能耗计量、能源管理、负荷聚合、虚拟电厂与园区调度",
+            "Metering, energy management, demand aggregation, virtual power plants and campus dispatch"
+          ],
+          "companies": [
+            "pmac",
+            "ygsoft"
+          ],
+          "priority": 5
+        },
+        {
+          "status": "base",
+          "title": [
+            "电力检测",
+            "Testing"
+          ],
+          "focus": [
+            "配网 · 自动化",
+            "Grid automation"
+          ],
+          "routes": [
+            "设备型式试验、配电自动化测试、继电保护与系统验证",
+            "Type tests, distribution automation, protective relays and system validation"
+          ],
+          "companies": [
+            "kap"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "use",
+          "title": [
+            "算力供电",
+            "Data centres"
+          ],
+          "focus": [
+            "UPS · HVDC",
+            "UPS · HVDC"
+          ],
+          "routes": [
+            "不间断电源、高压直流供电、备用电源与机房配电",
+            "Uninterruptible supplies, high-voltage DC, backup power and facility distribution"
+          ],
+          "companies": [],
+          "priority": 6
+        }
+      ],
+      "opportunities": [
+        {
+          "name": [
+            "微电网",
+            "Microgrids"
+          ],
+          "detail": [
+            "对接屋顶光伏、储能和可调负荷，讨论园区微电网的用能边界。",
+            "Explore campus microgrids combining rooftop solar, storage and flexible loads."
+          ],
+          "node": 0
+        },
+        {
+          "name": [
+            "智能配电",
+            "Smart distribution"
+          ],
+          "detail": [
+            "围绕配电终端和一二次融合设备，衔接本地检测资源及系统联调。",
+            "Match integrated switchgear and distribution terminals with testing and commissioning resources."
+          ],
+          "node": 1
+        },
+        {
+          "name": [
+            "电驱与电控",
+            "Traction systems"
+          ],
+          "detail": [
+            "围绕集成电驱和车载电源，对接电机、控制器和热管理配套。",
+            "Source motors, controls and thermal solutions for integrated drives and onboard power."
+          ],
+          "node": 2
+        },
+        {
+          "name": [
+            "储能变流与液冷",
+            "Storage & cooling"
+          ],
+          "detail": [
+            "以工商业储能为场景，评估 PCS、BMS、EMS 接口及液冷系统配套。",
+            "Assess converter, battery and energy management interfaces alongside cooling for commercial storage."
+          ],
+          "node": 3
+        },
+        {
+          "name": [
+            "SiC 与 GaN 模块",
+            "Wide-bandgap modules"
+          ],
+          "detail": [
+            "匹配高效率工业电源与储能变流器的功率密度、封装及热设计需求。",
+            "Evaluate module density and thermal design for efficient industrial supplies and storage converters."
+          ],
+          "node": 4
+        },
+        {
+          "name": [
+            "虚拟电厂",
+            "Virtual power plants"
+          ],
+          "detail": [
+            "从园区用电曲线和分布式资源建模入手，探索负荷响应与能碳管理。",
+            "Use load profiles and distributed resource models to explore demand response and carbon management."
+          ],
+          "node": 5
+        },
+        {
+          "name": [
+            "数据中心电源",
+            "Data centre power"
+          ],
+          "detail": [
+            "面向算力设施，匹配高效率电源、备电、智能配电与检测团队。",
+            "Bring together efficient power supplies, backup systems, distribution and testing for computing sites."
+          ],
+          "node": 7
+        }
+      ],
+      "sources": [
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3725/post_3725911.html",
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html",
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3931/post_3931918.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    "ai": {
+      "position": [
+        "端侧 AI、关键零部件、机器人本体与具身智能场景",
+        "Edge AI, key components, robot platforms and embodied intelligence"
+      ],
+      "relation": [
+        "模型与硬件在本体和训练平台汇合，再由应用现场反馈数据。",
+        "Software and hardware converge on robots and training platforms, with feedback from field trials."
+      ],
+      "nodes": [
+        {
+          "status": "base",
+          "title": [
+            "边缘算力",
+            "Edge compute"
+          ],
+          "focus": [
+            "GPU · NPU · SoC",
+            "GPU · NPU · SoC"
+          ],
+          "routes": [
+            "图形处理器、神经网络加速器、端侧系统芯片和算力服务",
+            "Graphics processors, neural accelerators, edge systems on chip and compute services"
+          ],
+          "companies": [
+            "allwinner",
+            "enterprise-29"
+          ],
+          "priority": 0
+        },
+        {
+          "status": "seek",
+          "title": [
+            "模型与数据",
+            "Models & data"
+          ],
+          "focus": [
+            "多模态 · VLA",
+            "Multimodal · VLA"
+          ],
+          "routes": [
+            "采集、治理、标注、基础模型、多模态模型、视觉语言动作模型与世界模型",
+            "Collection, governance, labelling, foundation models, multimodal and vision-language-action models, world models"
+          ],
+          "companies": [],
+          "priority": 1
+        },
+        {
+          "status": "link",
+          "title": [
+            "推理与控制",
+            "Inference & control"
+          ],
+          "focus": [
+            "规划 · 智能体",
+            "Planning · agents"
+          ],
+          "routes": [
+            "推理部署、企业智能体、视觉算法、运动规划、场景应用和控制软件",
+            "Inference deployment, enterprise agents, vision algorithms, motion planning and control software"
+          ],
+          "companies": [],
+          "priority": 2
+        },
+        {
+          "status": "link",
+          "title": [
+            "感知系统",
+            "Perception"
+          ],
+          "focus": [
+            "图像 · 力觉 · 触觉",
+            "Vision · force · touch"
+          ],
+          "routes": [
+            "工业相机、三维视觉、激光雷达、编码器及力触觉传感。安防视频硬件仅作关联基础。",
+            "Industrial cameras, 3D vision, lidar, encoders and force and tactile sensing. Security video is an adjacent capability."
+          ],
+          "companies": [
+            "raysharp"
+          ],
+          "priority": 3
+        },
+        {
+          "status": "seek",
+          "title": [
+            "驱动与传动",
+            "Drives & gears"
+          ],
+          "focus": [
+            "伺服 · 减速器",
+            "Servo · reducers"
+          ],
+          "routes": [
+            "伺服电机、无框力矩电机、驱动器、谐波和 RV 减速器、行星传动、滚珠丝杠与轴承",
+            "Servo and frameless torque motors, drives, harmonic, RV and planetary reducers, ball screws and bearings"
+          ],
+          "companies": [],
+          "priority": 4
+        },
+        {
+          "status": "base",
+          "title": [
+            "执行与本体",
+            "Robot systems"
+          ],
+          "focus": [
+            "机械臂 · 海洋装备",
+            "Arms · marine robots"
+          ],
+          "routes": [
+            "灵巧手、末端工具、工业与协作机器人、人形和服务机器人、海洋无人装备与自动化产线",
+            "Dexterous hands, end tools, industrial, collaborative, humanoid and service robots, marine vehicles and automated lines"
+          ],
+          "companies": [
+            "abb",
+            "yunzhou"
+          ],
+          "priority": 5
+        },
+        {
+          "status": "base",
+          "title": [
+            "具身智能平台",
+            "Embodied AI hub"
+          ],
+          "focus": [
+            "数据采集 · 实训测试",
+            "Data · training"
+          ],
+          "routes": [
+            "珠海具身智能应用创新中心由高新区、珠海科技产业集团与智元共建。可对接数据采集和实训测试，模型适配按项目核对。",
+            "Zhuhai’s centre is a joint project of the zone, Zhuhai Technology Industry Group and AgiBot. Explore data collection and practical tests, confirming adaptation services per project."
+          ],
+          "companies": [
+            "agibot"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "use",
+          "title": [
+            "场景验证",
+            "Applications"
+          ],
+          "focus": [
+            "制造 · 巡检 · 康养",
+            "Factories · care"
+          ],
+          "routes": [
+            "工业制造、巡检、健康养老、海洋调查和公共服务",
+            "Manufacturing, inspection, elder care, marine surveys and public services"
+          ],
+          "companies": [],
+          "priority": 5
+        }
+      ],
+      "opportunities": [
+        {
+          "name": [
+            "边缘 AI 模组",
+            "Edge modules"
+          ],
+          "detail": [
+            "围绕端侧图像推理，对接算力模组、嵌入式软件和设备厂商的功耗评估。",
+            "Test vision inference and power budgets with module, embedded software and device teams."
+          ],
+          "node": 0
+        },
+        {
+          "name": [
+            "具身模型训练",
+            "Embodied AI training"
+          ],
+          "detail": [
+            "面向抓取与操作任务，对接中心采集资源和训练、适配与测试服务。",
+            "Connect manipulation datasets to training, adaptation and testing at the innovation centre."
+          ],
+          "node": 1
+        },
+        {
+          "name": [
+            "运动控制",
+            "Motion control"
+          ],
+          "detail": [
+            "结合样机测试，评估运动控制卡、控制器与嵌入式计算平台的实时响应。",
+            "Assess real-time controller, motion card and embedded compute performance on prototypes."
+          ],
+          "node": 2
+        },
+        {
+          "name": [
+            "机器视觉与触觉",
+            "Vision & touch"
+          ],
+          "detail": [
+            "匹配产线检测与抓取任务的三维成像、标定及触觉反馈需求。",
+            "Explore 3D imaging, calibration and tactile feedback for inspection and grasping."
+          ],
+          "node": 3
+        },
+        {
+          "name": [
+            "关节与精密传动",
+            "Joints & drives"
+          ],
+          "detail": [
+            "对接一体化关节、直线执行器的电机、减速器、丝杠和寿命测试。",
+            "Explore actuator and joint life testing with motor, reducer and screw specialists."
+          ],
+          "node": 4
+        },
+        {
+          "name": [
+            "灵巧手与专用集成",
+            "Hands & integration"
+          ],
+          "detail": [
+            "以工位操作和柔性装配为场景，探索末端工具、手眼协调与专用系统集成。",
+            "Test end tooling, hand–eye coordination and integration for flexible assembly."
+          ],
+          "node": 5
+        }
+      ],
+      "sources": [
+        "https://static.nfnews.com/content/202602/09/c12154323.html?enterColumnId=8019",
+        "https://epaper.nfnews.com/nfdaily/html/202603/12/content_10164900.html",
+        "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3875835.html"
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    "air": {
+      "position": [
+        "飞行器制造、数字基础设施、测试验证与民用服务",
+        "Aircraft manufacturing, digital infrastructure, testing and civil services"
+      ],
+      "relation": [
+        "运行服务与飞行器制造并行，在公共验证和民用场景交汇。",
+        "Operations and manufacturing meet in shared testing and civil applications."
+      ],
+      "nodes": [
+        {
+          "status": "base",
+          "title": [
+            "低空数字基础设施",
+            "Digital infrastructure"
+          ],
+          "focus": [
+            "通信 · 导航 · 监视",
+            "Communication · navigation"
+          ],
+          "routes": [
+            "通信导航监视、低空交通管理、空域服务、低空与轨道交通协同研究",
+            "Communications, navigation and surveillance, traffic management, airspace services and research on coordination with rail"
+          ],
+          "companies": [
+            "crsc"
+          ],
+          "priority": 0
+        },
+        {
+          "status": "link",
+          "title": [
+            "感知与空天信息",
+            "Sensing & geodata"
+          ],
+          "focus": [
+            "遥感 · 计算 · 气象",
+            "Imagery · weather"
+          ],
+          "routes": [
+            "卫星遥感、边缘计算、气象信息与行业数据服务。卫星企业仅作信息技术资源。",
+            "Satellite imagery, edge computing, weather information and industry data services. Satellite firms are information resources."
+          ],
+          "companies": [
+            "enterprise-28",
+            "enterprise-29",
+            "enterprise-30",
+            "naruida"
+          ],
+          "priority": 1
+        },
+        {
+          "status": "base",
+          "title": [
+            "地面与运营",
+            "Ground services"
+          ],
+          "focus": [
+            "机库 · 行业服务",
+            "Docks · services"
+          ],
+          "routes": [
+            "地面起降设施、自动化机库、充电维护、运行保障及商业飞行服务",
+            "Ground facilities, automated docks, charging and maintenance, operational support and commercial services"
+          ],
+          "companies": [
+            "enterprise-35"
+          ],
+          "priority": 2
+        },
+        {
+          "status": "seek",
+          "title": [
+            "材料与部件",
+            "Materials & parts"
+          ],
+          "focus": [
+            "轻量化 · 连接器",
+            "Structures · connectors"
+          ],
+          "routes": [
+            "碳纤维复合材料、轻合金、航空结构件、连接器、线束、光电设备与传感器",
+            "Carbon composites, light alloys, structures, connectors, harnesses, optics and sensors"
+          ],
+          "companies": [],
+          "priority": 3
+        },
+        {
+          "status": "seek",
+          "title": [
+            "航空能源与电子",
+            "Energy & avionics"
+          ],
+          "focus": [
+            "电推进 · 航电",
+            "Electric drives · avionics"
+          ],
+          "routes": [
+            "航空电池、电池管理、电机与电控、电源、飞控、导航、通信及机载计算",
+            "Aviation batteries, battery management, motors, controls, power, avionics, navigation, communications and onboard computing"
+          ],
+          "companies": [],
+          "priority": 4
+        },
+        {
+          "status": "base",
+          "title": [
+            "民用飞行器",
+            "Civil aircraft"
+          ],
+          "focus": [
+            "电动直升机 · 无人机",
+            "Helicopters · drones"
+          ],
+          "routes": [
+            "消费及工业无人机、无人直升机、电动垂直起降飞行器和通用航空器。各机型按公开产品分别核验。",
+            "Consumer and industrial drones, unmanned helicopters, electric vertical take-off and landing aircraft and general aviation. Local product coverage varies."
+          ],
+          "companies": [
+            "ziyan",
+            "lz"
+          ],
+          "priority": 5
+        },
+        {
+          "status": "project",
+          "title": [
+            "签约项目",
+            "Signed project"
+          ],
+          "focus": [
+            "华南总部基地",
+            "Regional HQ"
+          ],
+          "routes": [
+            "道通智能与高新区签署战略合作框架协议，投产进度待核。",
+            "Autel signed a strategic framework with the zone. Production status is unconfirmed."
+          ],
+          "companies": [
+            "autel"
+          ],
+          "priority": 5
+        },
+        {
+          "status": "base",
+          "title": [
+            "公共测试",
+            "Shared testing"
+          ],
+          "focus": [
+            "银坑 · 港湾5号",
+            "Yinkeng · Tech Bay 5"
+          ],
+          "routes": [
+            "银坑动态测试基地已运营。港湾5号静态测试基地已动工，开放时间待确认。可洽谈产品质量、适航和合规服务。",
+            "Yinkeng is operating. Construction has started at Tech Bay 5, with availability to be confirmed. Enquire about quality and airworthiness services."
+          ],
+          "companies": [],
+          "priority": 6
+        },
+        {
+          "status": "use",
+          "title": [
+            "民用应用",
+            "Civil markets"
+          ],
+          "focus": [
+            "物流 · 测绘 · 文旅",
+            "Logistics · surveys"
+          ],
+          "routes": [
+            "消费航拍、物流、工业巡检、地理测绘、应急救援、城市治理、文旅和海洋作业",
+            "Aerial photography, logistics, inspections, mapping, rescue, city services, tourism and marine work"
+          ],
+          "companies": [],
+          "priority": 0
+        }
+      ],
+      "opportunities": [
+        {
+          "name": [
+            "低空运行服务",
+            "Civil operations"
+          ],
+          "detail": [
+            "依托湾区低空研究院的研究方向，对接民用飞行服务、运行管理与行业软件。",
+            "Explore flight services, traffic management and industry software alongside the Bay Area institute’s research."
+          ],
+          "node": 0
+        },
+        {
+          "name": [
+            "机载感知与计算",
+            "Airborne computing"
+          ],
+          "detail": [
+            "结合测绘与巡检数据处理，评估边缘计算、影像处理与民用信息服务接口。",
+            "Explore edge image processing and civil data interfaces for mapping and inspections."
+          ],
+          "node": 1
+        },
+        {
+          "name": [
+            "自动化机库",
+            "Automated docks"
+          ],
+          "detail": [
+            "从园区巡检任务出发，探索机库运维、影像归档和工单系统对接。",
+            "Connect dock servicing, image archives and work orders for industrial park inspections."
+          ],
+          "node": 2
+        },
+        {
+          "name": [
+            "轻量化与高可靠部件",
+            "Lightweight parts"
+          ],
+          "detail": [
+            "对接民用机型的材料追溯、精密加工与质量验证要求。",
+            "Explore materials traceability, precision processing and quality validation for civil aircraft."
+          ],
+          "node": 3
+        },
+        {
+          "name": [
+            "电推进与航空电子",
+            "Electric propulsion"
+          ],
+          "detail": [
+            "从本地电驱与功率电子能力出发，核对民用航空电源和航电项目的认证要求。",
+            "Assess civil aviation qualification needs with local drive and power electronics teams."
+          ],
+          "node": 4
+        },
+        {
+          "name": [
+            "工业级无人机",
+            "Industrial drones"
+          ],
+          "detail": [
+            "围绕巡检、测绘和应急服务，对接民用整机研发、制造空间及质量检测。",
+            "Match industrial aircraft teams with production space and quality services for surveys, inspection and emergencies."
+          ],
+          "node": 5
+        },
+        {
+          "name": [
+            "测试与合规",
+            "Testing services"
+          ],
+          "detail": [
+            "按研发阶段对接动态测试、质量检验及民用适航咨询，核对可预约项目。",
+            "Match development stages to available flight trials, quality testing and civil airworthiness advice."
+          ],
+          "node": 7
+        }
+      ],
+      "sources": [
+        "https://www.zhuhai.gov.cn/xw/xwzx/zhyw/content/post_3965606.html",
+        "https://epaper.nfnews.com/nfdaily/html/202611/05/content_10185280.html?origin=5",
+        "https://www.zhuhai-hitech.gov.cn/zcyz/tzgx/cgal/content/post_3951547.html"
+      ],
+      "lastVerified": "2026-12-13"
+    }
+  },
+  "connections": [
+    {
+      "sectors": [
+        "ic",
+        "optics"
+      ],
+      "focus": [
+        "化合物衬底、光芯片与光电封装",
+        "Compound substrates, photonic chips and packaging"
+      ]
+    },
+    {
+      "sectors": [
+        "ic",
+        "energy"
+      ],
+      "focus": [
+        "GaN、SiC 与功率模块",
+        "GaN, SiC and power modules"
+      ]
+    },
+    {
+      "sectors": [
+        "ic",
+        "ai"
+      ],
+      "focus": [
+        "AI 芯片、控制芯片与传感器",
+        "AI chips, controllers and sensors"
+      ]
+    },
+    {
+      "sectors": [
+        "ic",
+        "air"
+      ],
+      "focus": [
+        "航空电子与机载计算",
+        "Avionics and onboard computing"
+      ]
+    },
+    {
+      "sectors": [
+        "optics",
+        "ai"
+      ],
+      "focus": [
+        "高速模块、OCS 与 CPO",
+        "High-speed modules, OCS and CPO"
+      ]
+    },
+    {
+      "sectors": [
+        "optics",
+        "med"
+      ],
+      "focus": [
+        "医疗光学、内镜与成像",
+        "Medical optics, endoscopy and imaging"
+      ]
+    },
+    {
+      "sectors": [
+        "energy",
+        "ai"
+      ],
+      "focus": [
+        "电机、伺服与功率电子",
+        "Motors, servos and power electronics"
+      ]
+    },
+    {
+      "sectors": [
+        "energy",
+        "air"
+      ],
+      "focus": [
+        "电推进与航空能源",
+        "Electric propulsion and aviation energy"
+      ]
+    },
+    {
+      "sectors": [
+        "sw",
+        "med"
+      ],
+      "focus": [
+        "AI 制药与医疗信息化",
+        "AI discovery and health IT"
+      ]
+    },
+    {
+      "sectors": [
+        "sw",
+        "energy"
+      ],
+      "focus": [
+        "能源管理与电网数字化",
+        "Energy management and grid software"
+      ]
+    },
+    {
+      "sectors": [
+        "ai",
+        "med"
+      ],
+      "focus": [
+        "医疗机器人与辅助诊疗",
+        "Medical robots and decision support"
+      ]
+    },
+    {
+      "sectors": [
+        "ai",
+        "air"
+      ],
+      "focus": [
+        "智能感知与民用无人装备",
+        "Smart sensing and civil drones"
+      ]
+    }
+  ]
+}

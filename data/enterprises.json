@@ -4,7 +4,8 @@
     "shortName": "全志科技",
     "fullName": "珠海全志科技股份有限公司",
     "sectors": [
-      "ic"
+      "ic",
+      "ai"
     ],
     "website": "https://www.allwinnertech.com",
     "logo": "assets/logos/allwinner-white.svg",
@@ -17,25 +18,92 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "智能硬件芯片设计",
-        "Smart-device chip design"
+        "全志采用无晶圆厂模式，围绕智能终端的计算、多媒体与连接需求设计系统级芯片。应用处理器集成计算、图形和视频处理单元，部分型号加入神经网络加速，面向设备厂商提供软硬件开发平台。",
+        "Allwinner is a fabless designer of processors and companion ICs for connected devices. Its platforms combine graphics and video with general computing, adding neural acceleration on selected chips."
       ],
       "products": [
-        "应用处理器、无线连接与电源模拟器件",
-        "Application processors, wireless connectivity and analogue power ICs"
+        "智能终端 SoC、高清视频编解码、神经网络加速、电源管理、无线互联",
+        "Application SoCs, HD codecs, neural accelerators, power management and wireless ICs"
       ],
       "chain": [
-        "芯片设计",
-        "IC design"
+        "应用处理器 · 视觉计算 · 模拟与连接",
+        "Application processors · Vision computing · Analogue and wireless"
+      ],
+      "local": [
+        "注册及办公地址位于唐家湾科技二路9号，珠海团队可作为处理器产品及开发平台的对接入口。",
+        "The registered office and operating address are at 9 Keji 2nd Road, Tangjiawan. Enquiries can focus on processor platforms."
       ]
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-08-26/1225504259.PDF#page=9",
-      "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF#page=11"
+      "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF#page=11",
+      "https://static.cninfo.com.cn/finalpage/enpage/300458_1.pdf#page=1",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/jrgz/content/mpost_3858025.html",
+      "https://www.allwinnertech.com"
     ],
     "logoSource": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035756.PDF",
     "logoChecked": "2026-12-10",
-    "labelEn": "Allwinner"
+    "labelEn": "Allwinner",
+    "stockCode": "300458.SZ",
+    "englishName": "Allwinner Technology Co., Ltd.",
+    "localStatus": "local",
+    "industryRoles": {
+      "ic": {
+        "node": 3,
+        "focus": [
+          "应用处理器 · 视觉计算 · 模拟与连接",
+          "Application processors · Vision computing · Analogue and wireless"
+        ]
+      },
+      "ai": {
+        "node": 0,
+        "focus": [
+          "机器人视觉与端侧应用处理器",
+          "Edge processors for robot vision"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "应用处理器",
+          "Application processors"
+        ],
+        "description": [
+          "整合 CPU、GPU 和多媒体引擎，支持智能显示与终端交互。",
+          "Combine CPU, graphics and media processing for smart displays."
+        ]
+      },
+      {
+        "title": [
+          "视觉计算",
+          "Vision computing"
+        ],
+        "description": [
+          "利用硬件编解码和部分型号的 NPU 承担视频与端侧推理。",
+          "Video codecs and selected NPUs handle media and local inference."
+        ]
+      },
+      {
+        "title": [
+          "模拟与连接",
+          "Analogue and wireless"
+        ],
+        "description": [
+          "电源管理及无线连接芯片配合主控构建设备平台。",
+          "Power management and wireless ICs complement the host processor."
+        ]
+      }
+    ],
+    "applications": [
+      "机器人、智能汽车、工业控制、家电与物联网",
+      "Robotics, vehicles, industrial controls, appliances and IoT"
+    ],
+    "synergies": [
+      "可从机器人感知板、摄像模组和本地推理框架入手，验证接口、功耗和模型兼容性。",
+      "Explore camera modules and robot perception boards, assessing interfaces, power and model compatibility."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "actions",
@@ -56,16 +124,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "低功耗AIoT芯片设计",
-        "Low-power AIoT chip design"
+        "炬芯科技以低功耗无线音频和端侧智能计算为核心，芯片覆盖音频采集、处理、传输与播放。通过专用计算架构和软硬件协同，在电池供电的终端中兼顾音质、连接稳定性和本地交互。",
+        "Actions designs low-power audio and edge AI chips covering capture, processing, transmission and playback. Hardware and software are designed together for battery-powered products."
       ],
       "products": [
-        "智能音频SoC",
-        "Smart audio SoCs"
+        "音频 SoC、无线麦克风芯片、音频 DSP、存内计算、端侧 AI 处理器",
+        "Audio SoCs, wireless microphone ICs, audio DSP, in-memory computing and edge processors"
       ],
       "chain": [
-        "芯片设计",
-        "IC design"
+        "无线音频 · 音频信号链 · 端侧智能",
+        "Wireless audio · Audio signal chain · Edge intelligence"
       ],
       "local": [
         "公开年报列址唐家湾科技四路1号。",
@@ -74,11 +142,65 @@
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-03-30/1225049383.PDF#page=3",
-      "https://static.cninfo.com.cn/finalpage/2025-03-31/1222962256.PDF#page=3"
+      "https://static.cninfo.com.cn/finalpage/2025-03-31/1222962256.PDF#page=3",
+      "https://www.actionstech.com"
     ],
     "logoSource": "https://www.actionstech.com/res/202112/21/2540921d36889d1a.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "Actions"
+    "labelEn": "Actions",
+    "stockCode": "688049.SH",
+    "englishName": "Actions",
+    "localStatus": "local",
+    "industryRoles": {
+      "ic": {
+        "node": 3,
+        "focus": [
+          "无线音频 · 音频信号链 · 端侧智能",
+          "Wireless audio · Audio signal chain · Edge intelligence"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "无线音频",
+          "Wireless audio"
+        ],
+        "description": [
+          "蓝牙音频 SoC 结合无线传输与信号处理，用于音箱和耳机。",
+          "Bluetooth SoCs integrate audio DSP and radio connectivity for speakers and headsets."
+        ]
+      },
+      {
+        "title": [
+          "音频信号链",
+          "Audio signal chain"
+        ],
+        "description": [
+          "围绕采集、编解码和播放优化延时及能耗，服务无线麦克风等终端。",
+          "Capture, codecs and playback address latency and energy in wireless microphones."
+        ]
+      },
+      {
+        "title": [
+          "端侧智能",
+          "Edge intelligence"
+        ],
+        "description": [
+          "探索存内计算加速低功耗推理，支持语音及智能交互。",
+          "In-memory computing is a development path for voice inference and interaction."
+        ]
+      }
+    ],
+    "applications": [
+      "无线音频、智能穿戴、智能家居",
+      "Wireless audio, wearables and smart homes"
+    ],
+    "synergies": [
+      "可与声学器件、微型电池和端侧算法团队围绕整机续航、抗干扰与交互延迟开展联合验证。",
+      "Evaluate battery life, interference and latency with acoustic, battery and edge algorithm teams."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "injoinic",
@@ -99,16 +221,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "电源类数模混合芯片设计",
-        "Mixed-signal power IC design"
+        "英集芯专注数模混合芯片，将电源转换、电池管理和充电协议集成到芯片或配套方案中。产品面向需要在较小板级空间内处理多种供电模式的消费电子、移动电源和智能配件。",
+        "Injoinic integrates power conversion, battery management and charging protocols into mixed-signal chips and companion solutions for compact electronics."
       ],
       "products": [
-        "电源管理芯片、快充协议芯片",
-        "Power-management and fast-charge protocol ICs"
+        "电源管理 IC、电池充电管理、电量检测、快充协议、数模混合 SoC",
+        "Power ICs, battery chargers, gauges, fast-charge protocols and mixed-signal SoCs"
       ],
       "chain": [
-        "芯片设计",
-        "IC design"
+        "电源管理 · 电池管理 · 协议芯片",
+        "Power management · Battery management · Protocol ICs"
       ],
       "local": [
         "集团总部在深圳，在珠海设有研发团队。",
@@ -117,7 +239,63 @@
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5A001239F234EF72E0653A68DD0E9B18",
     "logoChecked": "2026-12-10",
-    "labelEn": "Injoinic"
+    "labelEn": "Injoinic",
+    "stockCode": "688209.SH",
+    "englishName": "Injoinic",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.injoinic.com"
+    ],
+    "industryRoles": {
+      "ic": {
+        "node": 3,
+        "focus": [
+          "电源管理 · 电池管理 · 协议芯片",
+          "Power management · Battery management · Protocol ICs"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "电源管理",
+          "Power management"
+        ],
+        "description": [
+          "升降压与电源路径管理芯片处理移动终端的电压转换。",
+          "Buck and boost converters manage supply paths in portable devices."
+        ]
+      },
+      {
+        "title": [
+          "电池管理",
+          "Battery management"
+        ],
+        "description": [
+          "充电管理与电量检测支持可充电配件的状态监测。",
+          "Charging and gauging ICs track rechargeable accessories."
+        ]
+      },
+      {
+        "title": [
+          "协议芯片",
+          "Protocol ICs"
+        ],
+        "description": [
+          "快充协议识别与数模混合 SoC 支持不同接口的充电设备。",
+          "Fast-charge negotiation and mixed-signal SoCs support charging accessories."
+        ]
+      }
+    ],
+    "applications": [
+      "移动电源、智能配件、便携电子",
+      "Power banks, smart accessories and portable electronics"
+    ],
+    "synergies": [
+      "适合对接快充模组、功率器件和板级测试服务，按产品规格核对协议兼容与热表现。",
+      "Explore protocol compatibility and thermal testing with charging module and power device teams."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-04",
@@ -141,16 +319,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "半导体掩模版研发与制造",
-        "Semiconductor photomask development and manufacturing"
+        "龙图光罩为第三方掩模版厂商。掩模版将设计版图转换为光刻所需的图形载体，产品要求随器件结构与制程而变化。珠海子公司承担制造基地和研发中心项目，集团产品范围与当地项目进度分别披露。",
+        "Longtu makes photomasks that transfer circuit layouts into lithography patterns. Its Zhuhai subsidiary is responsible for a local manufacturing and research project."
       ],
       "products": [
-        "芯片掩模版",
-        "Chip photomasks"
+        "光刻掩模版、版图数据处理、图形制作、缺陷检验、封装掩模版",
+        "Photomasks, layout data preparation, patterning, inspection and packaging masks"
       ],
       "chain": [
-        "晶圆制造上游材料",
-        "Wafer fabrication materials"
+        "半导体掩模版 · 特色工艺 · 封装应用",
+        "Semiconductor masks · Specialty processes · Packaging"
       ],
       "local": [
         "深圳集团的珠海子公司注册于唐家湾，承担掩模版制造基地和研发中心项目。",
@@ -159,7 +337,62 @@
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.starmask.cn/about/subsidiary.html",
     "logoChecked": "2026-12-10",
-    "labelEn": "Longtu"
+    "labelEn": "Longtu",
+    "englishName": "Longtu",
+    "localStatus": "project",
+    "profileSources": [
+      "https://www.starmask.cn"
+    ],
+    "industryRoles": {
+      "ic": {
+        "node": 1,
+        "focus": [
+          "半导体掩模版 · 特色工艺 · 封装应用",
+          "Semiconductor masks · Specialty processes · Packaging"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "半导体掩模版",
+          "Semiconductor masks"
+        ],
+        "description": [
+          "根据版图和工艺条件制作图形母版，服务功率器件和集成电路。",
+          "Pattern masters serve power devices and IC fabrication."
+        ]
+      },
+      {
+        "title": [
+          "特色工艺",
+          "Specialty processes"
+        ],
+        "description": [
+          "为微机电等应用适配不同图形、尺寸和缺陷控制要求。",
+          "MEMS processes require application-specific patterns and defect control."
+        ]
+      },
+      {
+        "title": [
+          "封装应用",
+          "Packaging"
+        ],
+        "description": [
+          "围绕封装光刻所需图形开展掩模版开发及工艺匹配。",
+          "Package lithography requires masks tailored to its process flow."
+        ]
+      }
+    ],
+    "applications": [
+      "功率半导体、MEMS、集成电路、先进封装",
+      "Power semiconductors, MEMS, ICs and advanced packaging"
+    ],
+    "synergies": [
+      "可探索掩模版基材、清洗和图形检测配套。具体精度、交付周期与产能以项目核验为准。",
+      "Explore blanks, cleaning and pattern inspection, confirming tolerances and lead times for each project."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "sitech",
@@ -180,32 +413,94 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "高纯工艺系统与半导体设备",
-        "High-purity process systems and semiconductor equipment"
+        "至纯科技为晶圆制造等洁净生产环境提供高纯工艺系统及湿法设备。前者将气体、化学品等工艺介质输送至用点，后者服务晶圆表面处理。珠海项目聚焦半导体清洗，需与集团其他基地的设备业务区分。",
+        "SITech supplies high-purity process systems and wet equipment for clean manufacturing. Its Zhuhai announcement covers semiconductor cleaning, distinct from group equipment operations elsewhere."
       ],
       "products": [
-        "湿法工艺设备与高纯工艺系统",
-        "Wet-process equipment and high-purity systems"
+        "高纯气体系统、化学品输送、湿法设备、晶圆清洗、专业清洗服务",
+        "Gas systems, chemical delivery, wet tools, wafer cleaning and specialist services"
       ],
       "chain": [
-        "制造设备",
-        "Process equipment"
+        "高纯系统 · 湿法设备 · 工艺服务",
+        "High-purity systems · Wet tools · Process services"
+      ],
+      "local": [
+        "集团总部在上海。高新区与横琴联动引进半导体清洗项目，公开签约资料列明拟在高新区建厂，投产进度待核。",
+        "Headquartered in Shanghai. A joint Hengqin–zone announcement covers a planned cleaning plant in the zone. Commissioning remains unconfirmed."
       ]
     },
     "profileSources": [
       "https://www.pncs.cn/",
-      "https://basic.10jqka.com.cn/603690/operate.html"
+      "https://basic.10jqka.com.cn/603690/operate.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxztzcjzx/gkmlpt/content/3/3713/post_3713930.html",
+      "https://www.pncs.cn/brand/about.html",
+      "https://www.pncs.cn"
     ],
     "logoSource": "https://www.pncs.cn/skin/images/logoon.svg",
     "logoChecked": "2026-12-10",
-    "labelEn": "SITech"
+    "labelEn": "SITech",
+    "stockCode": "603690.SH",
+    "founded": 2000,
+    "englishName": "SITech",
+    "localStatus": "signed",
+    "industryRoles": {
+      "ic": {
+        "node": 2,
+        "focus": [
+          "高纯系统 · 湿法设备 · 工艺服务",
+          "High-purity systems · Wet tools · Process services"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "高纯系统",
+          "High-purity systems"
+        ],
+        "description": [
+          "通过介质输送和分配系统满足洁净厂房的气体、化学品使用需求。",
+          "Distribution systems supply gases and chemicals to clean facilities."
+        ]
+      },
+      {
+        "title": [
+          "湿法设备",
+          "Wet tools"
+        ],
+        "description": [
+          "晶圆清洗等设备面向制造环节的表面处理与污染控制。",
+          "Wafer cleaning tools address surface treatment and contamination control."
+        ]
+      },
+      {
+        "title": [
+          "工艺服务",
+          "Process services"
+        ],
+        "description": [
+          "设备配套和专业清洗服务衔接厂务系统与生产工艺。",
+          "Equipment support and specialist cleaning connect facilities with production."
+        ]
+      }
+    ],
+    "applications": [
+      "晶圆制造、先进封装、洁净工厂",
+      "Wafer fabs, advanced packaging and clean factories"
+    ],
+    "synergies": [
+      "可对接洁净管路、工艺耗材、污染监测与环保工程，先核实场地条件和项目阶段。",
+      "Discuss clean piping, consumables, monitoring and environmental services against site readiness."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "innoscience",
     "shortName": "英诺赛科",
     "fullName": "英诺赛科（苏州）科技股份有限公司",
     "sectors": [
-      "ic"
+      "ic",
+      "energy"
     ],
     "website": "https://www.innoscience.com",
     "logo": "assets/logos/innoscience-white.svg",
@@ -218,16 +513,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "氮化镓功率半导体",
-        "Gallium nitride power semiconductors"
+        "英诺赛科采用垂直整合模式，业务覆盖氮化镓功率器件设计、晶圆制造与器件应用。围绕高频电能转换，开发分立器件和集成化电源产品，服务从便携快充到高功率服务器电源的不同应用。",
+        "Innoscience is a vertically integrated GaN power semiconductor company spanning device design, wafer fabrication and applications, from portable chargers to server power systems."
       ],
       "products": [
-        "氮化镓功率器件",
-        "GaN power devices"
+        "硅基 GaN、功率晶体管、晶圆制造、集成驱动、高频电源",
+        "GaN-on-silicon, transistors, wafer fabrication, integrated drivers and high-frequency power"
       ],
       "chain": [
-        "功率器件与制造",
-        "Power devices and manufacturing"
+        "氮化镓器件设计与晶圆制造",
+        "GaN devices and wafer fabrication"
       ],
       "local": [
         "集团官网列有珠海高新区金园二路39号基地。",
@@ -236,11 +531,73 @@
     },
     "profileSources": [
       "https://www.innoscience.com/cn/about-us/global-presence",
-      "https://www.innoscience.com/cn/about-us"
+      "https://www.innoscience.com/cn/about-us",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3928/post_3928712.html",
+      "https://www.innoscience.com"
     ],
     "logoSource": "https://www.innoscience.com/img/common/logo.svg · 珠海高新区营商环境推介（2026年11月版），第30页",
     "logoChecked": "2026-12-10",
-    "labelEn": "Innoscience"
+    "labelEn": "Innoscience",
+    "stockCode": "02577.HK",
+    "englishName": "Innoscience",
+    "localStatus": "local",
+    "industryRoles": {
+      "ic": {
+        "node": 4,
+        "focus": [
+          "氮化镓器件设计与晶圆制造",
+          "GaN devices and wafer fabrication"
+        ]
+      },
+      "energy": {
+        "node": 4,
+        "focus": [
+          "功率电子与高频电源转换",
+          "Power electronics and high-frequency conversion"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "功率器件",
+          "Power devices"
+        ],
+        "description": [
+          "氮化镓晶体管用于高频开关电源的功率转换。",
+          "GaN transistors switch power in high-frequency converters."
+        ]
+      },
+      {
+        "title": [
+          "晶圆制造",
+          "Wafer fabrication"
+        ],
+        "description": [
+          "硅基氮化镓工艺与器件设计协同，兼顾制造一致性和器件性能。",
+          "GaN-on-silicon processing is developed alongside device design."
+        ]
+      },
+      {
+        "title": [
+          "集成电源",
+          "Integrated power"
+        ],
+        "description": [
+          "将功率开关与驱动等功能组合，降低终端电源设计的集成难度。",
+          "Integrated switches and drivers simplify converter design."
+        ]
+      }
+    ],
+    "applications": [
+      "快充、数据中心、新能源汽车、工业电源",
+      "Chargers, data centres, EVs and industrial power"
+    ],
+    "synergies": [
+      "可与本地电源和储能团队探索模块封装、散热与可靠性评估，按产品系列区分适用场景。",
+      "Evaluate packaging, cooling and reliability with power and storage teams for specific device families."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-07",
@@ -265,16 +622,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "射频化合物半导体晶圆代工",
-        "RF compound semiconductor foundry"
+        "华芯微电子面向射频芯片设计企业提供化合物半导体晶圆代工，主要工艺平台为砷化镓。业务连接射频器件设计与晶圆制造，侧重移动通信和无线连接需要的射频前端。与光电子产业的联系主要在材料加工经验。",
+        "Huaxin provides compound semiconductor foundry services for radio-frequency chip designers. Its GaAs processes target front ends for mobile and wireless connectivity."
       ],
       "products": [
-        "砷化镓射频晶圆工艺",
-        "GaAs RF wafer processes"
+        "砷化镓晶圆、射频器件工艺、射频前端、流片验证",
+        "GaAs wafers, RF processes, radio front ends and tape-out validation"
       ],
       "chain": [
-        "砷化镓射频晶圆代工。光通信方向仅列为工艺协作机会，未确认光芯片供货。",
-        "GaAs RF foundry services. Process collaboration in photonics is a possibility. Supply of optical chips has not been established."
+        "砷化镓射频晶圆代工",
+        "GaAs RF wafer foundry"
       ],
       "local": [
         "位于唐家湾科新二路88号，高新区集成电路产业园。",
@@ -284,9 +641,70 @@
     "logoSource": "用户提供的4.0企业标识附件 · https://www.hxfoundry.com/about/",
     "logoChecked": "2026-12-10",
     "profileSources": [
-      "https://www.hxfoundry.com/about/"
+      "https://www.hxfoundry.com/about/",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3928/post_3928712.html",
+      "https://www.hxfoundry.com"
     ],
-    "labelEn": "Huaxin Micro"
+    "labelEn": "Huaxin Micro",
+    "englishName": "Huaxin Micro",
+    "localStatus": "local",
+    "industryRoles": {
+      "ic": {
+        "node": 4,
+        "focus": [
+          "砷化镓射频晶圆代工",
+          "GaAs RF wafer foundry"
+        ]
+      },
+      "optics": {
+        "node": 1,
+        "focus": [
+          "化合物工艺协作，未确认光芯片代工",
+          "Potential process collaboration only, no confirmed photonics foundry"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "晶圆代工",
+          "Wafer foundry"
+        ],
+        "description": [
+          "围绕砷化镓射频器件提供晶圆加工服务。",
+          "Processes GaAs wafers for RF devices."
+        ]
+      },
+      {
+        "title": [
+          "工艺平台",
+          "Process platforms"
+        ],
+        "description": [
+          "按器件设计与工艺规则衔接射频芯片开发和流片验证。",
+          "Connects RF layouts and process rules for tape-out validation."
+        ]
+      },
+      {
+        "title": [
+          "射频应用",
+          "RF applications"
+        ],
+        "description": [
+          "晶圆工艺面向功率放大等射频前端器件的制造需求。",
+          "Foundry processes support RF front-end components such as power amplifiers."
+        ]
+      }
+    ],
+    "applications": [
+      "移动通信、无线连接、射频前端",
+      "Mobile networks, wireless devices and RF front ends"
+    ],
+    "synergies": [
+      "可讨论化合物材料表征、晶圆量测与人才协作。尚无依据将其列为磷化铟光芯片代工或供货企业。",
+      "Explore materials characterisation and wafer metrology. InP photonic foundry services or supply have not been established."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "maxwell",
@@ -307,29 +725,82 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "显示与半导体制造装备",
-        "Display and semiconductor manufacturing equipment"
+        "迈为集团开发光伏、显示和半导体领域的智能制造装备。珠海主体重点面向显示与半导体封装环节，以装备设计、精密加工和自动化集成为业务切入点，在产业链中承担设备供应角色。",
+        "Maxwell develops production tools for photovoltaics, displays and semiconductors. Its Zhuhai entity focuses on display and semiconductor packaging equipment."
       ],
       "products": [
-        "半导体封装装备",
-        "Semiconductor packaging equipment"
+        "显示加工装备、封装设备、精密定位、自动化集成",
+        "Display tools, packaging equipment, precision positioning and automation"
       ],
       "chain": [
-        "封装设备",
-        "Packaging equipment"
+        "显示装备 · 封装装备 · 装备集成",
+        "Display tools · Packaging tools · Tool integration"
       ],
       "local": [
-        "珠海主体聚焦显示和半导体封装装备。",
-        "The Zhuhai entity focuses on display and semiconductor packaging equipment."
+        "迈为技术（珠海）有限公司聚焦显示和半导体封装装备。集团光伏产线及客户封装产能均不计作珠海代工能力。",
+        "Maxwell’s Zhuhai entity supplies equipment. Group photovoltaic lines and customers’ packaging output are outside the local scope."
       ]
     },
     "profileSources": [
       "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-25/697885bd-023f-4a37-a903-b69d4d267438.PDF#page=27",
-      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/52da9817-c743-4a53-b653-ab57af2f031e.PDF#page=46"
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-28/52da9817-c743-4a53-b653-ab57af2f031e.PDF#page=46",
+      "https://www.maxwell-gp.com"
     ],
     "logoSource": "https://www.maxwell-gp.com/maxwell/wp-content/themes/myCustomTheme/images/head_logo_hid.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "Maxwell"
+    "labelEn": "Maxwell",
+    "englishName": "Maxwell",
+    "localStatus": "local",
+    "industryRoles": {
+      "ic": {
+        "node": 2,
+        "focus": [
+          "显示装备 · 封装装备 · 装备集成",
+          "Display tools · Packaging tools · Tool integration"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "显示装备",
+          "Display tools"
+        ],
+        "description": [
+          "针对显示制造工序开发精密加工与自动化设备。",
+          "Precision processing and automation serve display manufacturing."
+        ]
+      },
+      {
+        "title": [
+          "封装装备",
+          "Packaging tools"
+        ],
+        "description": [
+          "为芯片封装工序提供装备，重点关注精度、稳定性及工序适配。",
+          "Packaging tools address precision, repeatability and process compatibility."
+        ]
+      },
+      {
+        "title": [
+          "装备集成",
+          "Tool integration"
+        ],
+        "description": [
+          "结合运动控制、定位和自动上下料需求实施产线衔接。",
+          "Motion, positioning and handling link tools into production lines."
+        ]
+      }
+    ],
+    "applications": [
+      "显示面板、半导体封装、智能制造",
+      "Displays, semiconductor packaging and manufacturing"
+    ],
+    "synergies": [
+      "适合对接精密运动部件、机器视觉和封装工艺验证团队，围绕设备验收指标开展配套。",
+      "Match precision motion, vision and packaging validation partners to equipment acceptance criteria."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "afrlaser",
@@ -350,25 +821,96 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "光电子器件研发与制造",
-        "Optoelectronic component design and manufacturing"
+        "光库科技以精密光学器件和光子集成为核心，业务横跨光纤激光、光通信与高速调制。面向 AI 数据中心的互联升级，公司将微光学集成、光纤阵列和铌酸锂调制技术用于不同光电接口。",
+        "AFR combines precision optics and photonic integration across fibre lasers, optical communications and high-speed modulation for evolving AI data centre architectures."
       ],
       "products": [
-        "光通信及光纤激光器件",
-        "Optical communications and fibre-laser components"
+        "光纤激光器件、TFLN 调制器、FAU、环形器、光子集成",
+        "Fibre laser components, TFLN modulators, FAUs, circulators and photonic integration"
       ],
       "chain": [
-        "光器件",
-        "Optical components"
+        "光纤激光 · 精密通信器件 · 电光调制 · 高密度互联",
+        "Fibre lasers · Telecom components · Modulation · Interconnects"
+      ],
+      "local": [
+        "珠海上市主体开展光器件研发制造。集团调制器业务跨基地布局，各型号研发、制造与交付地点应分别确认。",
+        "The Zhuhai listed company develops and makes optical components. Modulator activities span sites, with locations varying by product."
       ]
     },
     "profileSources": [
       "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-18/e9a7ec98-7799-4f3c-a082-59b1f17fc2bb.PDF#page=12",
-      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-24/e150dcd2-6ab1-49f2-be50-c1525a3230ae.PDF#page=2"
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-24/e150dcd2-6ab1-49f2-be50-c1525a3230ae.PDF#page=2",
+      "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477531.PDF#page=28",
+      "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477531.PDF#page=18",
+      "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477531.PDF#page=13",
+      "https://www.afrlaser.com"
     ],
     "logoSource": "https://www.afrlaser.com/uploads/upload/20260224/20260224/d477eceab4eec387bf83b99d92657636.png · https://www.afrlaser.com/uploads/upload/20260224/20260224/d198712531b7ee2bc50d6748aaf6aa6f.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "AFR"
+    "labelEn": "AFR",
+    "stockCode": "300620.SZ",
+    "englishName": "Advanced Fiber Resources (Zhuhai), Ltd.",
+    "localStatus": "local",
+    "industryRoles": {
+      "optics": {
+        "node": 3,
+        "focus": [
+          "光纤激光 · 精密通信器件 · 电光调制 · 高密度互联",
+          "Fibre lasers · Telecom components · Modulation · Interconnects"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "光纤激光",
+          "Fibre lasers"
+        ],
+        "description": [
+          "隔离、合束等器件用于工业激光光路。",
+          "Isolators and combiners serve industrial lasers."
+        ]
+      },
+      {
+        "title": [
+          "精密通信器件",
+          "Telecom components"
+        ],
+        "description": [
+          "环形器和隔离器用于信号路由与反射控制。",
+          "Circulators and isolators route signals and control reflections."
+        ]
+      },
+      {
+        "title": [
+          "电光调制",
+          "Modulation"
+        ],
+        "description": [
+          "铌酸锂及薄膜铌酸锂技术支持高速调制器件开发。",
+          "Lithium niobate and thin-film platforms support fast modulators."
+        ]
+      },
+      {
+        "title": [
+          "高密度互联",
+          "Interconnects"
+        ],
+        "description": [
+          "面向 CPO、NPO 开发微光学器件和新型光纤阵列。",
+          "Micro-optics and fibre arrays target CPO and NPO architectures."
+        ]
+      }
+    ],
+    "applications": [
+      "AI 数据中心、高速通信、工业激光",
+      "AI data centres, high-speed communications and lasers"
+    ],
+    "synergies": [
+      "可对接光引擎、光模块与 OCS 系统团队，验证耦合、插损和封装可靠性。",
+      "Explore coupling, loss and packaging reliability with optical engine, module and OCS teams."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-10",
@@ -392,31 +934,99 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "光器件精密设计与加工",
-        "Precision design and processing of optical components"
+        "三石园围绕光路交换和高密度光互联开发器件与系统。企业目录已列出大端口 OCS 及 MEMS 光开关，产品还覆盖环形器、光纤阵列和有源光组件，可从交换架构、精密器件和封装接口三个层面考察。",
+        "Triple Stone develops optical switching and dense interconnects. Its catalogue spans large-port circuit switches, MEMS devices, fibre arrays and active components."
       ],
       "products": [
-        "光通信器件",
-        "Optical communications components"
+        "大端口 OCS、MEMS 光开关、光环形器、混合 FAU、MPO、MMC",
+        "Large-port OCS, MEMS switches, circulators, hybrid FAUs, MPO and MMC"
       ],
       "chain": [
-        "光器件与精密加工",
-        "Optical components"
+        "全光交换 · 精密器件 · 高密度连接 · 光电集成",
+        "Optical switching · Precision optics · Dense connectivity · Integration"
       ],
       "local": [
-        "企业官网将珠海列为总部、核心工程及制造基地。",
-        "The company lists Zhuhai as its headquarters, core engineering and manufacturing base."
+        "官网列珠海为总部、核心工程和制造基地。OCS 已列入产品目录，具体型号的珠海试制、量产及交付情况需分项确认。",
+        "Zhuhai hosts headquarters, engineering and manufacturing. Local prototyping, volume production and delivery of each OCS model need separate confirmation."
       ]
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.triple-stone.cn/about.html",
     "logoChecked": "2026-12-10",
-    "labelEn": "Sanshiyuan"
+    "labelEn": "Triple Stone",
+    "englishName": "Triple Stone",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.triple-stone.cn/cn/products.html",
+      "https://www.triple-stone.cn/cn/index.html?c=show&id=176",
+      "https://www.triple-stone.cn"
+    ],
+    "industryRoles": {
+      "optics": {
+        "node": 5,
+        "focus": [
+          "全光交换 · 精密器件 · 高密度连接 · 光电集成",
+          "Optical switching · Precision optics · Dense connectivity · Integration"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "全光交换",
+          "Optical switching"
+        ],
+        "description": [
+          "基于微机电与自由空间光学的 OCS 用于可重构光路。",
+          "MEMS and free-space optics enable reconfigurable optical paths."
+        ]
+      },
+      {
+        "title": [
+          "精密器件",
+          "Precision optics"
+        ],
+        "description": [
+          "光环形器与阵列器件用于光信号定向传输。",
+          "Circulators and arrays route optical signals."
+        ]
+      },
+      {
+        "title": [
+          "高密度连接",
+          "Dense connectivity"
+        ],
+        "description": [
+          "FAU、MPO 和 MMC 组件连接光纤与光子芯片或系统。",
+          "FAUs, MPO and MMC components connect fibres to chips and systems."
+        ]
+      },
+      {
+        "title": [
+          "光电集成",
+          "Integration"
+        ],
+        "description": [
+          "有源组件和精密封装支持高速光互联。",
+          "Active assemblies and precision packaging support fast links."
+        ]
+      }
+    ],
+    "applications": [
+      "AI 集群、数据中心互联、全光网络",
+      "AI clusters, data centre interconnects and optical networks"
+    ],
+    "synergies": [
+      "可与高速模块、光引擎及自动化检测企业围绕光接口、耦合和系统验证对接。",
+      "Explore interface qualification with module, optical engine and automated inspection teams."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-11",
     "shortName": "鼎泰芯源",
     "fullName": "珠海鼎泰芯源晶体有限公司",
     "sectors": [
+      "ic",
       "optics"
     ],
     "website": null,
@@ -434,29 +1044,92 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "化合物半导体衬底研发与生产",
-        "Compound semiconductor substrate development and production"
+        "鼎泰芯源研制化合物半导体单晶与衬底，处于光芯片制造的材料端。磷化铟可用于通信光源和探测器外延，锑化镓面向特定波段的光电器件。晶体尺寸、缺陷水平与表面质量影响后续外延工艺选择。",
+        "Dingtai develops compound semiconductor crystals and substrates. InP supports telecom light sources and detectors, while GaSb serves wavelength-specific optoelectronics."
       ],
       "products": [
-        "磷化铟、锑化镓衬底",
-        "Indium phosphide and gallium antimonide substrates"
+        "InP 单晶、GaSb 衬底、晶体生长、晶片加工",
+        "InP crystals, GaSb substrates, crystal growth and wafer processing"
       ],
       "chain": [
-        "上游晶体材料",
-        "Upstream crystal materials"
+        "化合物半导体晶体生长与衬底加工",
+        "Crystal growth and substrate processing"
       ],
       "local": [
-        "金鼎工业片区设有生产基地，2026年11月新厂落成扩产。",
-        "Production is based in Jinding. Its new factory opened in November 2026."
+        "2026年11月10日，高新区金鼎片区新厂落成扩产。实际产能利用率与各规格交期须另行确认。",
+        "A new facility opened in Jinding on 10 November 2026. Utilisation and lead times vary by specification."
       ]
     },
     "logoSource": "用户提供的4.0企业标识附件 · https://www.zhuhai.gov.cn/xw/xwzx/gqdt/content/post_3958575.html",
     "logoChecked": "2026-12-10",
-    "labelEn": "Dingtaixinyuan"
+    "labelEn": "Dingtaixinyuan",
+    "englishName": "Dingtaixinyuan",
+    "localStatus": "local",
+    "profileSources": [
+      "https://static.cninfo.com.cn/finalpage/2026-11-10/1225666271.PDF#page=2",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/jrgz/content/post_3960063.html"
+    ],
+    "industryRoles": {
+      "ic": {
+        "node": 1,
+        "focus": [
+          "化合物半导体晶体生长与衬底加工",
+          "Crystal growth and substrate processing"
+        ]
+      },
+      "optics": {
+        "node": 0,
+        "focus": [
+          "光源和探测器的 InP、GaSb 衬底",
+          "InP and GaSb substrates for emitters and detectors"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "磷化铟衬底",
+          "InP substrates"
+        ],
+        "description": [
+          "公开资料披露4英寸小批供货及6英寸制备能力，订单规模另核。",
+          "Disclosures cover small-batch four-inch supply and six-inch capability."
+        ]
+      },
+      {
+        "title": [
+          "锑化镓材料",
+          "GaSb materials"
+        ],
+        "description": [
+          "提供特色光电器件研发所需的晶体和衬底。",
+          "Crystals and substrates support specialist optoelectronics."
+        ]
+      },
+      {
+        "title": [
+          "晶体研发",
+          "Crystal R&D"
+        ],
+        "description": [
+          "更大尺寸单晶生长处于研发阶段，需区分样品与稳定出货。",
+          "Larger crystals remain in development, distinct from regular supply."
+        ]
+      }
+    ],
+    "applications": [
+      "光通信、光电探测、化合物器件",
+      "Telecom optics, detectors and compound devices"
+    ],
+    "synergies": [
+      "可对接外延、光源芯片与探测器项目，围绕晶格匹配、表面表征和样片验证建立协作。",
+      "Explore epitaxy, lasers and detectors through surface characterisation and wafer trials."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-12",
-    "shortName": "普米斯",
+    "shortName": "普米斯生物",
     "fullName": "普米斯生物技术（珠海）有限公司",
     "sectors": [
       "med"
@@ -473,33 +1146,88 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "创新生物药研发",
-        "Innovative biologics development"
+        "普米斯生物是一家以抗体发现和创新生物药开发为核心的企业，主要研究肿瘤免疫及其他存在未满足需求的疾病。BioNTech 于2025年完成收购，获得包括 BNT327 在内的相关项目全球权益。",
+        "Biotheus develops therapeutic antibodies for oncology and other unmet needs. BioNTech completed its acquisition in 2025 and obtained global rights to programmes including BNT327."
       ],
       "products": [
-        "抗体药物",
-        "Antibody medicines"
+        "单克隆抗体、双特异性抗体、BNT327、肿瘤免疫研发",
+        "Monoclonal and bispecific antibodies, BNT327 and immuno-oncology research"
       ],
       "chain": [
-        "药物研发",
-        "Drug development"
+        "抗体发现 · 双特异性抗体 · 临床开发",
+        "Discovery · Bispecifics · Development"
       ],
       "local": [
-        "珠海主体为普米斯生物技术（珠海）有限公司。",
-        "The local entity is Biotheus in Zhuhai."
+        "普米斯生物技术（珠海）有限公司是本地研发主体。收购后的全球试验、生产和商业化活动按各实施主体区分。",
+        "Biotheus’ Zhuhai entity conducts local research. Global trials, manufacturing and commercialisation span separate entities."
       ]
     },
     "profileSources": [
       "https://www.legendcapitalco.com/uploads/files/20260106/de7e1f7b4f4f75ab2bb11d5ed80f6290.pdf#page=18",
-      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3735/post_3735145.html"
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3735/post_3735145.html",
+      "https://investors.biontech.de/static-files/95c119a1-cfc2-444c-9609-0c3049f4d5b7#page=118",
+      "https://investors.biontech.de/system/files-encrypted/nasdaq_kms/assets/2025/03/10/13-34-25/20-F%20FY%202024%2010Mar2025-2025-03-10-11-31%20%281%29.pdf#page=117",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3785146.html"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第30页",
     "logoChecked": "2026-12-10",
-    "labelEn": "Biotheus"
+    "labelEn": "Biotheus",
+    "englishName": "Biotheus",
+    "localStatus": "local",
+    "industryRoles": {
+      "med": {
+        "node": 1,
+        "focus": [
+          "抗体发现 · 双特异性抗体 · 临床开发",
+          "Discovery · Bispecifics · Development"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "抗体发现",
+          "Discovery"
+        ],
+        "description": [
+          "围绕疾病相关靶点开展候选抗体筛选。",
+          "Screens candidate antibodies against disease targets."
+        ]
+      },
+      {
+        "title": [
+          "双特异性抗体",
+          "Bispecifics"
+        ],
+        "description": [
+          "BNT327 作为双靶点抗体研发项目推进临床评价。",
+          "BNT327 is a bispecific antibody programme in clinical evaluation."
+        ]
+      },
+      {
+        "title": [
+          "临床开发",
+          "Development"
+        ],
+        "description": [
+          "按适应症推进研究和临床证据积累，研发项目与上市产品分列。",
+          "Indication-specific studies build clinical evidence for investigational assets."
+        ]
+      }
+    ],
+    "applications": [
+      "肿瘤药物研究、临床开发",
+      "Oncology research and clinical development"
+    ],
+    "synergies": [
+      "可关注抗体分析、质量研究、临床合作与合同开发服务，按研发阶段核对项目需求。",
+      "Explore antibody analytics, quality studies, clinical collaboration and development services."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "eswinmed",
-    "shortName": "亿胜",
+    "shortName": "亿胜生物",
     "fullName": "珠海亿胜生物制药有限公司",
     "sectors": [
       "med"
@@ -513,33 +1241,87 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "生物制药",
-        "Biopharmaceuticals"
+        "亿胜生物以基因重组蛋白药物为特色，将生长因子相关技术用于眼科与组织修复产品开发。珠海制药企业连接蛋白药物研发、制剂生产与质量管理，是区内生物药产业的重要组成。",
+        "Essex develops recombinant protein medicines, including growth factor formulations for ophthalmology and tissue repair. The Zhuhai business links drug development, formulation and quality management."
       ],
       "products": [
-        "眼科及皮肤科创伤修复药物",
-        "Ophthalmic and dermatological repair medicines"
+        "重组生长因子、蛋白制剂、眼用制剂、外用制剂",
+        "Recombinant growth factors, protein formulations, eye preparations and topical medicines"
       ],
       "chain": [
-        "药物生产",
-        "Pharmaceutical production"
+        "重组蛋白 · 眼科制剂 · 组织修复",
+        "Recombinant proteins · Ophthalmics · Tissue repair"
       ],
       "local": [
-        "珠海亿胜生物制药为集团本地制药企业。",
-        "Zhuhai Essex Bio-Pharmaceutical is the group’s local pharmaceutical entity."
+        "珠海亿胜生物制药有限公司承担集团本地制药业务，具体品种的生产地址以注册资料为准。",
+        "Zhuhai Essex Bio-Pharmaceutical handles local pharmaceutical activities. Registered production sites vary by product."
       ]
     },
     "profileSources": [
       "https://www.essex.com.cn/about/?lang=cn",
-      "https://www.essexbio.com/?lang=cn"
+      "https://www.essexbio.com/?lang=cn",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3785146.html",
+      "https://www.essex.com.cn"
     ],
     "logoSource": "用户提供的亿胜标识、2024高新区营商环境推介（生物医药）第16页",
     "logoChecked": "2026-12-12",
-    "labelEn": "Essex"
+    "labelEn": "Essex",
+    "englishName": "Essex",
+    "localStatus": "local",
+    "industryRoles": {
+      "med": {
+        "node": 1,
+        "focus": [
+          "重组蛋白 · 眼科制剂 · 组织修复",
+          "Recombinant proteins · Ophthalmics · Tissue repair"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "重组蛋白",
+          "Recombinant proteins"
+        ],
+        "description": [
+          "以生长因子为核心开展生物药制剂研发。",
+          "Develops formulations based on growth factors."
+        ]
+      },
+      {
+        "title": [
+          "眼科制剂",
+          "Ophthalmics"
+        ],
+        "description": [
+          "眼用制剂面向眼表损伤相关用药场景。",
+          "Ophthalmic formulations address ocular surface indications."
+        ]
+      },
+      {
+        "title": [
+          "组织修复",
+          "Tissue repair"
+        ],
+        "description": [
+          "外用制剂服务皮肤创伤及组织修复领域。",
+          "Topical formulations serve wound care and tissue repair."
+        ]
+      }
+    ],
+    "applications": [
+      "眼科、皮肤科、创伤修复",
+      "Ophthalmology, dermatology and wound care"
+    ],
+    "synergies": [
+      "可围绕蛋白质量分析、制剂包装和稳定性研究对接检验与中试服务。",
+      "Explore protein analytics, packaging and stability studies with pilot and testing providers."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "jafron",
-    "shortName": "健帆",
+    "shortName": "健帆生物",
     "fullName": "健帆生物科技集团股份有限公司",
     "sectors": [
       "med"
@@ -553,24 +1335,84 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "血液净化产品研发与制造",
-        "Blood purification product development and manufacturing"
+        "健帆生物专注血液净化医疗器械，以吸附材料和血液灌流产品为主线，业务从功能材料延伸到一次性耗材、设备和配套体系。产品用于医疗机构开展的体外血液净化，适用范围以各产品注册信息为准。",
+        "Jafron develops blood purification devices spanning adsorbent materials, disposable haemoperfusion cartridges, equipment and accessories for clinical settings."
       ],
       "products": [
-        "一次性血液灌流器及血液净化设备",
-        "Single-use haemoperfusion cartridges and blood purification equipment"
+        "吸附树脂、一次性血液灌流器、净化设备、配套管路",
+        "Adsorbent resins, disposable cartridges, purification equipment and tubing"
       ],
       "chain": [
-        "医疗器械制造",
-        "Device manufacturing"
+        "吸附材料 · 灌流耗材 · 净化设备",
+        "Adsorbents · Cartridges · Equipment"
+      ],
+      "local": [
+        "高新区将健帆列为本地医疗器械代表企业。唐家湾设备产业化基地的投资公告与实际交付进度分别核验。",
+        "The zone identifies Jafron as a local device company. Delivery of the announced equipment project is tracked separately."
       ]
     },
     "profileSources": [
-      "https://static.cninfo.com.cn/finalpage/enpage/300529_1.pdf"
+      "https://static.cninfo.com.cn/finalpage/enpage/300529_1.pdf",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3785146.html",
+      "https://static.cninfo.com.cn/finalpage/2022-08-19/1214343150.PDF#page=2",
+      "https://www.jafron.com"
     ],
     "logoSource": "https://static.cninfo.com.cn/finalpage/2025-04-16/1223100821.PDF",
     "logoChecked": "2026-12-10",
-    "labelEn": "Jafron"
+    "labelEn": "Jafron",
+    "stockCode": "300529.SZ",
+    "englishName": "Jafron",
+    "localStatus": "local",
+    "industryRoles": {
+      "med": {
+        "node": 4,
+        "focus": [
+          "吸附材料 · 灌流耗材 · 净化设备",
+          "Adsorbents · Cartridges · Equipment"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "吸附材料",
+          "Adsorbents"
+        ],
+        "description": [
+          "围绕血液接触材料的性能与一致性开展研发。",
+          "Develops blood-contact materials with controlled properties."
+        ]
+      },
+      {
+        "title": [
+          "灌流耗材",
+          "Cartridges"
+        ],
+        "description": [
+          "一次性血液灌流器将吸附材料集成到医用耗材中。",
+          "Single-use cartridges integrate adsorbents for haemoperfusion."
+        ]
+      },
+      {
+        "title": [
+          "净化设备",
+          "Equipment"
+        ],
+        "description": [
+          "血液净化设备与管路等配套耗材构成使用系统。",
+          "Equipment, tubing and consumables form a clinical system."
+        ]
+      }
+    ],
+    "applications": [
+      "肾科、血液净化、医院临床",
+      "Nephrology, blood purification and hospital care"
+    ],
+    "synergies": [
+      "适合对接吸附材料、精密注塑、医用连接件及洁净生产过程验证。",
+      "Explore adsorbents, precision moulding, medical connectors and clean manufacturing validation."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-15",
@@ -579,7 +1421,7 @@
     "sectors": [
       "med"
     ],
-    "website": null,
+    "website": "https://www.blt.com.cn",
     "logo": "assets/logos/enterprise-15-white.svg",
     "colorLogo": "assets/logos/enterprise-15-color.svg",
     "darkLogo": "assets/logos/enterprise-15-white.svg",
@@ -589,16 +1431,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "重症监护与肾科医疗设备",
-        "Critical-care and renal equipment"
+        "宝莱特是以生命体征监护和血液净化为两条产品主线的医疗设备企业。监护设备负责采集、处理和呈现生理信号，血液净化板块覆盖设备及耗材，面向医院不同科室的设备集成与使用需求。",
+        "Biolight combines patient monitoring and blood purification. It develops equipment for acquiring and displaying physiological signals alongside dialysis systems and consumables."
       ],
       "products": [
-        "生命监护与血液净化产品",
-        "Patient monitoring and blood purification products"
+        "多参数监护仪、生理信号处理、血液透析设备、净化耗材",
+        "Multiparameter monitors, signal processing, dialysis equipment and consumables"
       ],
       "chain": [
-        "医疗器械制造",
-        "Device manufacturing"
+        "生命监护 · 血液净化 · 配套耗材",
+        "Monitoring · Dialysis · Consumables"
       ],
       "local": [
         "公司年报列示金鼎永和路9号宝莱特科技园。",
@@ -607,15 +1449,70 @@
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-04-25/1225189061.PDF#page=1",
-      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-25/ba1fff73-6435-4b1b-960e-10ce23ff1301.PDF#page=1"
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-25/ba1fff73-6435-4b1b-960e-10ce23ff1301.PDF#page=1",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3785146.html",
+      "https://www.blt.com.cn/aboutUs.html"
     ],
     "logoSource": "https://www.blt.com.cn/baolaite/upload//B34E09BE-07CC-4056-9328-B265B1E72B43.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "Biolight"
+    "labelEn": "Biolight",
+    "stockCode": "300246.SZ",
+    "englishName": "Biolight",
+    "localStatus": "local",
+    "industryRoles": {
+      "med": {
+        "node": 5,
+        "focus": [
+          "生命监护 · 血液净化 · 配套耗材",
+          "Monitoring · Dialysis · Consumables"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "生命监护",
+          "Monitoring"
+        ],
+        "description": [
+          "多参数监护设备集成生理信号采集与显示。",
+          "Multiparameter monitors capture and display physiological signals."
+        ]
+      },
+      {
+        "title": [
+          "血液净化",
+          "Dialysis"
+        ],
+        "description": [
+          "透析相关设备面向医疗机构肾科及净化中心。",
+          "Dialysis equipment serves nephrology and treatment centres."
+        ]
+      },
+      {
+        "title": [
+          "配套耗材",
+          "Consumables"
+        ],
+        "description": [
+          "配套耗材与净化设备形成临床使用组合。",
+          "Consumables complement blood purification equipment."
+        ]
+      }
+    ],
+    "applications": [
+      "重症医学、麻醉监护、肾科",
+      "Critical care, anaesthesia and nephrology"
+    ],
+    "synergies": [
+      "可探索医用传感器、嵌入式硬件、显示模组和净化设备部件的本地配套与可靠性测试。",
+      "Explore medical sensors, embedded electronics, displays and reliability testing."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "pusheng",
-    "shortName": "普生",
+    "shortName": "普生医疗",
     "fullName": "珠海普生医疗科技股份有限公司",
     "sectors": [
       "med"
@@ -632,16 +1529,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "医疗内窥镜研发与制造",
-        "Medical endoscope development and manufacturing"
+        "普生医疗研发电子内窥镜及微创诊疗器械，主要产品包括一次性使用电子内窥镜、图像处理系统和配套器械。产品把微型光学、成像电子与精密结构结合起来，重点服务泌尿外科等内镜应用。",
+        "Pusen develops single-use electronic endoscopes, image processing systems and accessories, combining miniature optics, imaging electronics and precision mechanics for urology and related fields."
       ],
       "products": [
-        "一次性内窥镜",
-        "Single-use endoscopes"
+        "电子内窥镜、微型成像模组、图像处理系统、微创附件",
+        "Electronic endoscopes, miniature imaging, image processors and accessories"
       ],
       "chain": [
-        "诊疗器械",
-        "Medical devices"
+        "内窥镜 · 图像处理 · 精密器械",
+        "Endoscopes · Image processing · Precision devices"
       ],
       "local": [
         "官网列址高新区金瑞一路1118号。",
@@ -650,16 +1547,69 @@
     },
     "profileSources": [
       "https://www.pusenmedical.com/",
-      "https://www.pusenmedical.com/about.html"
+      "https://www.pusenmedical.com/about.html",
+      "https://www.pusenmedical.com"
     ],
     "logoSource": "https://www.pusenmedical.com/images/logo.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "Pusheng"
+    "labelEn": "Pusen",
+    "englishName": "Pusen",
+    "localStatus": "local",
+    "industryRoles": {
+      "med": {
+        "node": 5,
+        "focus": [
+          "内窥镜 · 图像处理 · 精密器械",
+          "Endoscopes · Image processing · Precision devices"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "内窥镜",
+          "Endoscopes"
+        ],
+        "description": [
+          "一次性使用电子内窥镜集成照明、成像和操作结构。",
+          "Disposable scopes integrate illumination, imaging and controls."
+        ]
+      },
+      {
+        "title": [
+          "图像处理",
+          "Image processing"
+        ],
+        "description": [
+          "配套系统负责内镜视频信号处理与显示。",
+          "Companion systems process and display endoscopic video."
+        ]
+      },
+      {
+        "title": [
+          "精密器械",
+          "Precision devices"
+        ],
+        "description": [
+          "配套微创器械与镜体设计适配不同临床使用条件。",
+          "Accessories complement scope designs for different clinical settings."
+        ]
+      }
+    ],
+    "applications": [
+      "泌尿外科、微创诊疗、医疗成像",
+      "Urology, minimally invasive care and medical imaging"
+    ],
+    "synergies": [
+      "可对接微型镜头、图像传感、医用高分子与精密装配，优先讨论洁净制造和注册验证要求。",
+      "Explore miniature lenses, sensors, medical polymers and precision assembly under regulated manufacturing requirements."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-17",
     "shortName": "金山云",
-    "fullName": null,
+    "fullName": "Kingsoft Cloud Holdings Limited",
     "sectors": [
       "sw"
     ],
@@ -672,26 +1622,85 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "云计算与企业云服务",
-        "Cloud computing and enterprise services"
+        "金山云提供公有云和行业云服务，围绕计算、存储、网络和云原生平台构建数字基础设施。面向互联网应用和企业业务系统，其交付重点是云资源管理、应用部署和算力服务，与办公软件产品分属不同业务。",
+        "Kingsoft Cloud offers public and enterprise cloud services. It manages infrastructure and application deployment for internet and enterprise workloads separately from the WPS office suite."
       ],
       "products": [
-        "云计算基础设施",
-        "Cloud infrastructure"
+        "云服务器、对象存储、云网络、容器平台、AI 算力",
+        "Cloud servers, object storage, networks, containers and AI compute"
       ],
       "chain": [
-        "云平台",
-        "Cloud platforms"
+        "计算与网络 · 存储服务 · 云原生与 AI",
+        "Compute and networking · Storage · Cloud-native AI"
+      ],
+      "local": [
+        "区内金山软件介绍将云服务归于金山云。此处展示上市集团，珠海运营主体和具体资源池规模待核。",
+        "The zone identifies Kingsoft Cloud as the group’s cloud business. The precise local operator and installed capacity remain unconfirmed."
       ]
     },
     "profileSources": [
       "https://www.ksyun.com/ns/about.html",
-      "https://www.ksyun.com/"
+      "https://www.ksyun.com/",
+      "https://ir.ksyun.com/investor-relations/",
+      "https://www.zhuhai-hitech.gov.cn/zcyz/mqfc/content/post_3841280.html",
+      "https://www.ksyun.com"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第16页",
     "logoChecked": "2026-12-10",
-    "review": "identity-unconfirmed",
-    "labelEn": "Kingsoft Cloud"
+    "labelEn": "Kingsoft Cloud",
+    "stockCode": "KC · 03896.HK",
+    "englishName": "Kingsoft Cloud Holdings Limited",
+    "localStatus": "reference",
+    "industryRoles": {
+      "sw": {
+        "node": 1,
+        "focus": [
+          "计算与网络 · 存储服务 · 云原生与 AI",
+          "Compute and networking · Storage · Cloud-native AI"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "计算与网络",
+          "Compute and networking"
+        ],
+        "description": [
+          "云服务器和虚拟网络承载弹性应用负载。",
+          "Cloud servers and networks support elastic workloads."
+        ]
+      },
+      {
+        "title": [
+          "存储服务",
+          "Storage"
+        ],
+        "description": [
+          "云存储为应用数据与内容分发提供基础。",
+          "Storage services support application data and content delivery."
+        ]
+      },
+      {
+        "title": [
+          "云原生与 AI",
+          "Cloud-native AI"
+        ],
+        "description": [
+          "容器平台及算力资源支撑模型应用部署。",
+          "Container platforms and compute support model deployment."
+        ]
+      }
+    ],
+    "applications": [
+      "互联网、企业 IT、行业云",
+      "Internet services, enterprise IT and vertical clouds"
+    ],
+    "synergies": [
+      "可与本地行业软件商探索云迁移、国产算力适配和模型试用，按项目核对资源可用性。",
+      "Discuss cloud migration, domestic compute compatibility and model trials with software teams."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "unigroup",
@@ -711,32 +1720,92 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "集团数字基础设施业务",
-        "Group digital infrastructure businesses"
+        "新紫光集团的业务覆盖集成电路和数字基础设施，从计算、存储、网络设备延伸到云平台。集团旗下不同经营主体分别承担产品研发和项目交付，在图谱中作为软硬件适配和算力协作资源。",
+        "Unigroup spans integrated circuits and digital infrastructure, from compute, storage and networking to cloud platforms. Different operating companies handle specific products and projects."
       ],
       "products": [
-        "计算、存储与云基础设施",
-        "Computing, storage and cloud infrastructure"
+        "芯片设计、服务器、存储系统、网络设备、云平台",
+        "IC design, servers, storage, networks and cloud platforms"
       ],
       "chain": [
-        "信息基础设施",
-        "IT infrastructure"
+        "集成电路 · 计算与存储 · 网络与云",
+        "ICs · Computing · Network and cloud"
+      ],
+      "local": [
+        "集团登记地为北京。高新区 RISC-V 活动资料提到紫光云技术有限公司，集团本地制造基地及交付范围尚待确认。",
+        "The group is registered in Beijing. Zone RISC-V coverage mentions Unicloud Technology. Local manufacturing and delivery scope are unconfirmed."
       ]
     },
     "profileSources": [
       "https://www.unigroup.com.cn/",
-      "https://gwnew.unigroup.com.cn/"
+      "https://gwnew.unigroup.com.cn/",
+      "https://static.cninfo.com.cn/finalpage/2026-12-05/1225708498.PDF#page=5",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3918018.html",
+      "https://www.unigroup.com.cn"
     ],
     "logoSource": "https://www.unigroup.com.cn/assets/images/logo.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "Unigroup"
+    "labelEn": "Unigroup",
+    "englishName": "Unigroup",
+    "localStatus": "reference",
+    "industryRoles": {
+      "sw": {
+        "node": 0,
+        "focus": [
+          "集成电路 · 计算与存储 · 网络与云",
+          "ICs · Computing · Network and cloud"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "集成电路",
+          "ICs"
+        ],
+        "description": [
+          "集团布局芯片设计及相关技术。",
+          "Group activities include chip design."
+        ]
+      },
+      {
+        "title": [
+          "计算与存储",
+          "Computing"
+        ],
+        "description": [
+          "服务器与存储产品支撑数据中心基础设施。",
+          "Servers and storage support data centres."
+        ]
+      },
+      {
+        "title": [
+          "网络与云",
+          "Network and cloud"
+        ],
+        "description": [
+          "网络设备与云平台为行业应用提供运行环境。",
+          "Networks and cloud platforms host enterprise applications."
+        ]
+      }
+    ],
+    "applications": [
+      "数据中心、政企数字化、行业 IT",
+      "Data centres, enterprise and public-sector IT"
+    ],
+    "synergies": [
+      "可对接处理器、操作系统和中间件的兼容测试，进一步确认参与项目的具体法人。",
+      "Explore processor, OS and middleware compatibility with the relevant operating entity."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "ygsoft",
     "shortName": "远光软件",
     "fullName": "远光软件股份有限公司",
     "sectors": [
-      "sw"
+      "sw",
+      "energy"
     ],
     "website": "https://www.ygsoft.com",
     "logo": "assets/logos/ygsoft-white.svg",
@@ -747,25 +1816,90 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "企业数字化管理软件",
-        "Enterprise management software"
+        "远光软件面向集团型企业提供管理软件和数字化服务，在能源电力行业积累了业务经验。产品连接财务、资产、供应链与经营数据，并向能源管理和智能分析延伸，服务多组织业务协同。",
+        "YGSoft develops management software for large enterprise groups, especially energy companies. Its systems connect finance, assets and supply chains with operational analytics."
       ],
       "products": [
-        "能源电力企业管理软件",
-        "Management software for energy and utilities"
+        "集团资源管理、财务共享、智慧能源、数据治理、AI 应用",
+        "Enterprise management, shared finance, digital energy, governance and AI"
       ],
       "chain": [
-        "行业应用软件",
-        "Enterprise applications"
+        "集团资源管理与财务共享",
+        "ERP and shared financial services"
+      ],
+      "local": [
+        "远光软件股份有限公司在珠海开展管理软件业务，本地对接可聚焦能源行业软件研发与系统适配。",
+        "The Zhuhai company develops enterprise software. Local discussions can focus on utility applications and system integration."
       ]
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945905.PDF#page=11",
-      "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945909.PDF#page=1"
+      "https://static.cninfo.com.cn/finalpage/2025-03-29/1222945909.PDF#page=1",
+      "https://www.ygsoft.com"
     ],
     "logoSource": "https://www.ygsoft.com/images/logo.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "YGSoft"
+    "labelEn": "YGSoft",
+    "stockCode": "002063.SZ",
+    "englishName": "YGSoft",
+    "localStatus": "local",
+    "industryRoles": {
+      "sw": {
+        "node": 3,
+        "focus": [
+          "集团资源管理与财务共享",
+          "ERP and shared financial services"
+        ]
+      },
+      "energy": {
+        "node": 5,
+        "focus": [
+          "智慧能源与电网数字化",
+          "Energy management and digital utilities"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "集团管理",
+          "Enterprise management"
+        ],
+        "description": [
+          "集团资源管理系统连接财务与业务流程。",
+          "Enterprise systems link finance and operations."
+        ]
+      },
+      {
+        "title": [
+          "财务共享",
+          "Shared finance"
+        ],
+        "description": [
+          "以统一流程和数据治理支持跨组织核算。",
+          "Common workflows support accounting across business units."
+        ]
+      },
+      {
+        "title": [
+          "智慧能源",
+          "Digital energy"
+        ],
+        "description": [
+          "将能源业务数据用于运营管理和 AI 辅助分析。",
+          "Energy data supports operations and AI-assisted analysis."
+        ]
+      }
+    ],
+    "applications": [
+      "电力企业、能源集团、大型制造业",
+      "Utilities, energy groups and large manufacturers"
+    ],
+    "synergies": [
+      "可与智能电表、园区能源管理和数据平台团队探索数据标准、接口治理及业务闭环。",
+      "Explore common data models and interfaces with metering, campus energy and data platform teams."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "sct",
@@ -783,16 +1917,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "金融机构数字化服务",
-        "Digital services for financial institutions"
+        "汇金科技为银行等金融机构提供运营数字化产品，业务覆盖现金及实物管理、业务流程和智能物联。通过软硬件协同，将物品交接、状态记录和后台管理联结起来，服务网点与集中运营场景。",
+        "SCT provides banks with connected hardware and operations software for cash and physical asset management across branches and central operations."
       ],
       "products": [
-        "银行运营管理系统",
-        "Bank operations management systems"
+        "银行实物管理系统、现金管理、物联终端、运营软件",
+        "Asset and cash management, connected terminals and operations software"
       ],
       "chain": [
-        "金融行业应用",
-        "Financial software"
+        "实物管理 · 业务运营 · 智能物联",
+        "Asset management · Operations · Connected devices"
       ],
       "local": [
         "年报列示办公地址为高新区鼎兴路199号。",
@@ -801,11 +1935,65 @@
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091277.PDF#page=1",
-      "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091278.PDF#page=93"
+      "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091278.PDF#page=93",
+      "https://www.sgsg.cc"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第16页",
     "logoChecked": "2026-12-10",
-    "labelEn": "SCT"
+    "labelEn": "SCT",
+    "stockCode": "300561.SZ",
+    "englishName": "SCT",
+    "localStatus": "local",
+    "industryRoles": {
+      "sw": {
+        "node": 4,
+        "focus": [
+          "实物管理 · 业务运营 · 智能物联",
+          "Asset management · Operations · Connected devices"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "实物管理",
+          "Asset management"
+        ],
+        "description": [
+          "围绕现金及重要物品交接建立业务记录。",
+          "Tracks cash and controlled items across handovers."
+        ]
+      },
+      {
+        "title": [
+          "业务运营",
+          "Operations"
+        ],
+        "description": [
+          "管理系统承接网点流程与后台核对。",
+          "Connects branch workflows with back-office reconciliation."
+        ]
+      },
+      {
+        "title": [
+          "智能物联",
+          "Connected devices"
+        ],
+        "description": [
+          "终端与管理平台共同采集设备状态和业务信息。",
+          "Devices report status and transaction information to management software."
+        ]
+      }
+    ],
+    "applications": [
+      "银行网点、金融运营中心、金融科技",
+      "Bank branches, operations centres and fintech"
+    ],
+    "synergies": [
+      "可与本地嵌入式设备、系统集成及数据合规团队探索金融场景的软件适配与设备协作。",
+      "Explore hardware compatibility, integration and data governance for banking applications."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-21",
@@ -826,25 +2014,83 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "企业数字化转型服务",
-        "Enterprise digital transformation"
+        "海通安恒面向制造等行业提供企业数字化咨询、管理系统实施和应用开发服务。公司围绕企业资源计划与业务流程梳理连接采购、制造、财务等环节，并探索在业务系统中接入智能体。",
+        "Haitong Anheng advises manufacturers on digital operations, implements enterprise systems and develops applications linking procurement, manufacturing and finance."
       ],
       "products": [
-        "企业管理与业务系统解决方案",
-        "Enterprise management and business systems"
+        "SAP ERP、系统集成、业务应用、智能体、运维服务",
+        "SAP ERP, integration, business apps, agents and managed services"
       ],
       "chain": [
-        "系统集成",
-        "Systems integration"
+        "数字化咨询 · ERP 实施 · 应用开发",
+        "Consulting · ERP implementation · Applications"
+      ],
+      "local": [
+        "公开报道显示公司总部迁至珠海高新区清华科技园，可对接企业管理软件咨询及实施团队。",
+        "Public reporting places the headquarters in Tsinghua Science Park in the zone, with consulting and implementation contacts."
       ]
     },
     "profileSources": [
       "https://www.itl.com.cn/",
-      "https://www.itl.com.cn/about_itl"
+      "https://www.itl.com.cn/about_itl",
+      "https://pub-zhtb.hizh.cn/a/202307/28/AP64c38f18e4b0b2b83ea3def5.html",
+      "https://www.itl.com.cn"
     ],
     "logoSource": "https://www.itl.com.cn/Public/Uploads/uploadfile/images/20231011/2023guanwanglogoyuanseRGB_huaban1.svg",
     "logoChecked": "2026-12-10",
-    "labelEn": "Haitong Anheng"
+    "labelEn": "Haitong Anheng",
+    "englishName": "Haitong Anheng",
+    "localStatus": "local",
+    "industryRoles": {
+      "sw": {
+        "node": 3,
+        "focus": [
+          "数字化咨询 · ERP 实施 · 应用开发",
+          "Consulting · ERP implementation · Applications"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "数字化咨询",
+          "Consulting"
+        ],
+        "description": [
+          "结合业务流程和管理口径制定系统实施方案。",
+          "Maps business processes to system requirements."
+        ]
+      },
+      {
+        "title": [
+          "ERP 实施",
+          "ERP implementation"
+        ],
+        "description": [
+          "提供 SAP 等管理软件实施、集成与运维支持。",
+          "Implements and supports SAP and other enterprise applications."
+        ]
+      },
+      {
+        "title": [
+          "应用开发",
+          "Applications"
+        ],
+        "description": [
+          "自研软件与 AI 智能体探索面向具体业务的辅助处理。",
+          "In-house software and AI agents assist selected business workflows."
+        ]
+      }
+    ],
+    "applications": [
+      "制造、供应链、企业数字化",
+      "Manufacturing, supply chains and enterprise IT"
+    ],
+    "synergies": [
+      "可围绕研发、制造执行与财务系统之间的接口开展数据治理及流程自动化试点。",
+      "Explore data governance and automation between engineering, factory and finance systems."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "cyg",
@@ -862,25 +2108,86 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "工业与电力技术",
-        "Industrial and power technologies"
+        "长园科技集团面向电力和工业自动化市场提供装备与技术服务，业务涵盖智能电网和智能制造。珠海以长园电力技术有限公司为重要对接主体，适合围绕输变配电设备、自动化及电网安全开展产业配套。",
+        "CYG supplies grid and industrial automation equipment. Changyuan Power Technology is a local point of contact for distribution, automation and grid equipment."
       ],
       "products": [
-        "智能电网相关装备",
-        "Smart grid equipment"
+        "配电装备、智能开关、监测控制、电网自动化",
+        "Distribution equipment, smart switches, monitoring and grid automation"
       ],
       "chain": [
-        "电力装备",
-        "Power equipment"
+        "电力装备 · 电网自动化 · 智能制造",
+        "Grid equipment · Grid automation · Manufacturing"
+      ],
+      "local": [
+        "长园电力技术有限公司列入高新区绿色工厂公开名单，集团其他地区业务不计作本地产能。",
+        "Changyuan Power Technology appears on the zone’s green factory list. Group operations elsewhere are outside this scope."
       ]
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597315.PDF#page=10",
-      "https://static.cninfo.com.cn/finalpage/2025-09-13/1224657195.PDF#page=12"
+      "https://static.cninfo.com.cn/finalpage/2025-09-13/1224657195.PDF#page=12",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3725/post_3725911.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3928/post_3928712.html",
+      "https://www.cyg.com"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第17页",
     "logoChecked": "2026-12-10",
-    "labelEn": "CYG"
+    "labelEn": "CYG",
+    "stockCode": "600525.SH",
+    "englishName": "CYG",
+    "localStatus": "local",
+    "industryRoles": {
+      "energy": {
+        "node": 1,
+        "focus": [
+          "电力装备 · 电网自动化 · 智能制造",
+          "Grid equipment · Grid automation · Manufacturing"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "电力装备",
+          "Grid equipment"
+        ],
+        "description": [
+          "开关及配电装备面向输配电和用电环节。",
+          "Switchgear and distribution products serve networks and users."
+        ]
+      },
+      {
+        "title": [
+          "电网自动化",
+          "Grid automation"
+        ],
+        "description": [
+          "控制、监测和配套系统支持电力设备管理。",
+          "Monitoring and control systems support asset management."
+        ]
+      },
+      {
+        "title": [
+          "智能制造",
+          "Manufacturing"
+        ],
+        "description": [
+          "集团自动化装备与技术服务面向工业生产场景。",
+          "Group automation services address factory requirements."
+        ]
+      }
+    ],
+    "applications": [
+      "电网、变电站、工业供配电",
+      "Utilities, substations and industrial distribution"
+    ],
+    "synergies": [
+      "可优先对接电力电子、传感模组、控制器和设备检测服务，按电压等级和具体设备核对适配。",
+      "Explore electronics, sensing modules, controllers and product testing by equipment class."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "ut",
@@ -900,25 +2207,84 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "工业安全与综合自动化",
-        "Industrial safety and automation"
+        "优特科技长期面向电网、发电和工业用电客户提供电力安全管理与自动化产品。企业将设备状态、作业流程与智能终端连接起来，使站端设备、管理系统和人员作业之间的信息保持一致。",
+        "UT develops electrical safety management and automation products for utilities, generators and industry, connecting asset data with operational workflows."
       ],
       "products": [
-        "电力安全运行解决方案",
-        "Power system safety solutions"
+        "电力防误系统、作业终端、变电站自动化、配电自动化",
+        "Safety management, field terminals, substation and distribution automation"
       ],
       "chain": [
-        "电网控制与自动化",
-        "Grid control and automation"
+        "电力防误 · 智能管控 · 综合自动化",
+        "Operational safety · Digital management · Automation"
+      ],
+      "local": [
+        "高新区公开资料将优特电力列为本地智能工厂企业，可对接电气智能化产品与工程应用。",
+        "Zone disclosures identify UT as a local smart factory operator for electrical products and engineering."
       ]
     },
     "profileSources": [
       "https://www.ut.com.cn/",
-      "https://portal-oss.zhiye.com/605866/resource/1df55970-37d6-44c0-b6a0-de04748d3524.html"
+      "https://portal-oss.zhiye.com/605866/resource/1df55970-37d6-44c0-b6a0-de04748d3524.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3928/post_3928712.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3931/post_3931918.html",
+      "https://www.ut.com.cn"
     ],
     "logoSource": "https://www.ut.com.cn/public/static/modules/cms/images/logo.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "UT"
+    "labelEn": "UT",
+    "englishName": "UT",
+    "localStatus": "local",
+    "industryRoles": {
+      "energy": {
+        "node": 1,
+        "focus": [
+          "电力防误 · 智能管控 · 综合自动化",
+          "Operational safety · Digital management · Automation"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "电力防误",
+          "Operational safety"
+        ],
+        "description": [
+          "防误操作系统服务电力作业管理。",
+          "Safety systems support power operations."
+        ]
+      },
+      {
+        "title": [
+          "智能管控",
+          "Digital management"
+        ],
+        "description": [
+          "作业终端和管理软件记录现场作业与设备状态。",
+          "Terminals and management software record field activities."
+        ]
+      },
+      {
+        "title": [
+          "综合自动化",
+          "Automation"
+        ],
+        "description": [
+          "变电站和配电自动化产品支持站端信息整合。",
+          "Substation and distribution automation consolidates operational information."
+        ]
+      }
+    ],
+    "applications": [
+      "电网、发电、工业园区",
+      "Grids, generation and industrial sites"
+    ],
+    "synergies": [
+      "可与工业通信、智能终端和电力检测机构讨论设备兼容、现场验证与系统集成。",
+      "Explore interoperability and qualification with industrial communications and electrical test providers."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "abb",
@@ -936,25 +2302,85 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "集团电气、传动与自动化业务",
-        "Group electrification, motion and automation"
+        "ABB 是电气与自动化技术集团，业务涉及电气产品、电机、传动和工业自动化。机器人业务单独说明。2026年11月5日，ABB 公告披露，软银拟收购其在华机器人业务已被禁止。",
+        "ABB operates in electrification, motion and automation. On 5 November 2026 ABB reported that SoftBank’s proposed acquisition of the robotics business in China had been prohibited."
       ],
       "products": [
-        "电机、传动及自动化系统",
-        "Motors, drives and automation systems"
+        "配电设备、电机、变频传动、工业机器人、系统集成",
+        "Distribution equipment, motors, drives, industrial robots and integration"
       ],
       "chain": [
-        "工业自动化",
-        "Industrial automation"
+        "电气业务 · 运动控制 · 机器人应用",
+        "Electrification · Motion · Robotics"
+      ],
+      "local": [
+        "ABB 于2015年宣布成立 ABB机器人（珠海）有限公司，定位华南应用开发、系统集成与服务。现阶段业务范围需向当地团队核实。",
+        "ABB announced a Zhuhai robotics entity in 2015 for South China applications, integration and service. Current scope requires local confirmation."
       ]
     },
     "profileSources": [
       "https://new.abb.com/cn/about/businesses",
-      "https://new.abb.com/cn"
+      "https://new.abb.com/cn",
+      "https://new.abb.com/news/zh-chs/detail/42633/abbai-hu-ai-heng-i-i-i-en-ong-i-hi-hi-ua-an-hi-ao-e-huan-ing-heng-i",
+      "https://www.abb.com/global/en/news/140154/update-on-divestment-of-abb-robotics",
+      "https://group.softbank/en/news/press/20261106?trk=article-ssr-frontend-pulse_little-text-block",
+      "https://www.abb.com/global/en"
     ],
     "logoSource": "https://commons.wikimedia.org/wiki/File:ABB_logo.svg · Original ABB corporate vector: https://www07.abb.com/cdn/img/abb-logo-33px.svg",
     "logoChecked": "2026-12-10",
-    "labelEn": "ABB"
+    "labelEn": "ABB",
+    "englishName": "ABB Ltd",
+    "localStatus": "reference",
+    "industryRoles": {
+      "ai": {
+        "node": 5,
+        "focus": [
+          "电气业务 · 运动控制 · 机器人应用",
+          "Electrification · Motion · Robotics"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "电气业务",
+          "Electrification"
+        ],
+        "description": [
+          "集团电气产品服务配电与楼宇系统。",
+          "Group products serve power distribution and buildings."
+        ]
+      },
+      {
+        "title": [
+          "运动控制",
+          "Motion"
+        ],
+        "description": [
+          "电机和变频传动产品面向工业设备。",
+          "Motors and variable-speed drives serve industry."
+        ]
+      },
+      {
+        "title": [
+          "机器人应用",
+          "Robotics"
+        ],
+        "description": [
+          "机器人应用开发与产线集成为制造企业提供自动化方案。",
+          "Application engineering and line integration support factory automation."
+        ]
+      }
+    ],
+    "applications": [
+      "工业制造、家电、电子装配",
+      "Manufacturing, appliances and electronics"
+    ],
+    "synergies": [
+      "可就本地装配需求探索末端工具、视觉适配与集成服务，不推定集团本体制造设在珠海。",
+      "Explore tooling and vision integration locally without assuming local robot production."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "yunzhou",
@@ -974,16 +2400,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "智能无人船艇研发制造",
-        "Autonomous vessel design and manufacturing"
+        "云洲智能研发和制造无人船艇及海洋智能装备，把自主航行、船艇控制、环境感知和作业设备整合到水面平台。产业角色是海洋机器人本体与系统集成，面向水环境管理和专业调查服务。",
+        "OceanAlpha builds unmanned surface vessels that integrate navigation, vessel control, sensing and survey instruments for water management and marine research."
       ],
       "products": [
-        "水上测量与作业无人艇",
-        "Uncrewed survey and work vessels"
+        "无人测量船、水质监测船、自主航行、船艇控制、系统集成",
+        "Survey vessels, monitoring craft, autonomous navigation, vessel control and integration"
       ],
       "chain": [
-        "智能装备整机",
-        "Intelligent equipment"
+        "无人船平台 · 智能航行 · 测量应用",
+        "Vessel platforms · Navigation · Survey systems"
       ],
       "local": [
         "申报稿列示集团研究院位于唐家湾情侣北路。",
@@ -992,11 +2418,64 @@
     },
     "profileSources": [
       "https://www.yunzhou-tech.com/",
-      "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/002208_20260624_PEZK.pdf#page=125"
+      "https://static.sse.com.cn/stock/disclosure/announcement/c/202606/002208_20260624_PEZK.pdf#page=125",
+      "https://www.yunzhou-tech.com"
     ],
     "logoSource": "https://www.yunzhou-tech.com/uploads/image/20220303/20220303093959_2123.png",
     "logoChecked": "2026-12-10",
-    "labelEn": "OceanAlpha"
+    "labelEn": "OceanAlpha",
+    "englishName": "OceanAlpha",
+    "localStatus": "local",
+    "industryRoles": {
+      "ai": {
+        "node": 5,
+        "focus": [
+          "无人船平台 · 智能航行 · 测量应用",
+          "Vessel platforms · Navigation · Survey systems"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "无人船平台",
+          "Vessel platforms"
+        ],
+        "description": [
+          "将船体与自主作业系统集成为水面装备。",
+          "Integrates hulls and autonomous operating systems."
+        ]
+      },
+      {
+        "title": [
+          "智能航行",
+          "Navigation"
+        ],
+        "description": [
+          "感知与控制软件支持民用水域作业。",
+          "Sensing and control software support civil operations."
+        ]
+      },
+      {
+        "title": [
+          "测量应用",
+          "Survey systems"
+        ],
+        "description": [
+          "搭载水质、测量等仪器形成行业解决方案。",
+          "Combines survey and water quality instruments in task-specific systems."
+        ]
+      }
+    ],
+    "applications": [
+      "水文测绘、水环境监测、海洋调查",
+      "Hydrography, water monitoring and ocean surveys"
+    ],
+    "synergies": [
+      "可连接海洋传感器、精密仪器及数据处理团队，围绕民用水面作业开展环境适应性和数据验证。",
+      "Explore environmental trials and data validation with marine sensors and survey instrument teams."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-26",
@@ -1013,7 +2492,8 @@
     "rights": "沿用既有企业名录；未确认适合深色背景的高清官方标识，展示企业简称。",
     "lastChecked": "2026-12-06",
     "review": "identity-unconfirmed",
-    "labelEn": "速必得"
+    "labelEn": "速必得",
+    "localStatus": "unverified"
   },
   {
     "id": "raysharp",
@@ -1031,16 +2511,16 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "视频监控设备",
-        "Video monitoring equipment"
+        "安联锐视为视频应用提供图像采集、视频记录与管理设备。业务从前端摄像机延伸到后端录像和系统管理，具备图像处理与嵌入式终端基础，在机器人图谱中作为视频感知的关联技术资源。",
+        "RaySharp develops capture, recording and management products for video applications. Its embedded imaging expertise is an adjacent resource for robot perception."
       ],
       "products": [
-        "网络摄像机及视频记录设备",
-        "Network cameras and recorders"
+        "网络摄像机、数字录像机、网络录像设备、视频管理",
+        "IP cameras, digital recorders, network video recorders and video management"
       ],
       "chain": [
-        "智能终端",
-        "Intelligent terminals"
+        "前端采集 · 视频记录 · 系统管理",
+        "Capture · Recording · Management"
       ],
       "local": [
         "年报列示办公地址为高新区科技六路100号。",
@@ -1049,11 +2529,65 @@
     },
     "profileSources": [
       "https://static.cninfo.com.cn/finalpage/2026-04-29/1225251338.PDF#page=1",
-      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/c481b6af-91a0-4686-b397-d5e340babf35.PDF#page=1"
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/c481b6af-91a0-4686-b397-d5e340babf35.PDF#page=1",
+      "https://www.raysharp.cn"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第18页",
     "logoChecked": "2026-12-10",
-    "labelEn": "RaySharp"
+    "labelEn": "RaySharp",
+    "stockCode": "301042.SZ",
+    "englishName": "RaySharp",
+    "localStatus": "local",
+    "industryRoles": {
+      "ai": {
+        "node": 3,
+        "focus": [
+          "前端采集 · 视频记录 · 系统管理",
+          "Capture · Recording · Management"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "前端采集",
+          "Capture"
+        ],
+        "description": [
+          "网络摄像机采集并传输数字图像。",
+          "Network cameras capture and transmit digital images."
+        ]
+      },
+      {
+        "title": [
+          "视频记录",
+          "Recording"
+        ],
+        "description": [
+          "录像设备完成视频编码、存储与回放。",
+          "Recorders encode, store and replay video."
+        ]
+      },
+      {
+        "title": [
+          "系统管理",
+          "Management"
+        ],
+        "description": [
+          "智能视频系统组织多设备接入和应用管理。",
+          "Video systems manage connected devices."
+        ]
+      }
+    ],
+    "applications": [
+      "视频管理、安防、行业数字化",
+      "Video management, security and industry digitalisation"
+    ],
+    "synergies": [
+      "可围绕边缘图像处理与视觉模组探索协作。工业机器视觉仍需单独验证精度、标定与工况适配。",
+      "Industrial vision applications require separate calibration, accuracy and environmental testing."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "crsc",
@@ -1075,16 +2609,16 @@
     "profile": {
       "localEnglishName": "China Railway Signal & Communication Group",
       "business": [
-        "集团在低空数字基础设施领域布局空域管理、低空智能管控与综合运营服务。",
-        "The group develops digital infrastructure for airspace management, low-altitude traffic coordination and flight services."
+        "中国通号以轨道交通通信信号和智能控制为基础，向民用低空数字基础设施、运行管理与综合服务延伸。集团技术方向与珠海研究院的科研任务分开列示，研究平台的成立不代表相关系统已经部署。",
+        "CRSC builds on rail signalling and control to explore civil low-altitude infrastructure and operations. Group capabilities and the local institute’s research remit are distinct."
       ],
       "products": [
-        "通信、导航、监视与低空交通管理服务系统。",
-        "Communications, navigation, surveillance and low-altitude traffic management systems."
+        "通信导航监视、交通管理、智能管控、综合服务、空轨协同",
+        "Communications, navigation, surveillance, traffic management and rail coordination"
       ],
       "chain": [
-        "低空基础设施与运营管理",
-        "Digital infrastructure and operations"
+        "数字基础设施 · 运行管理 · 综合服务",
+        "Infrastructure · Operations · Integrated services"
       ],
       "local": [
         "2026年3月25日，湾区低空研究院（广东）有限公司在珠海高新区揭牌。中国通号与北京理工大学、珠海市合作，研究低空复杂环境感知及低空与轨道交通协同。",
@@ -1094,7 +2628,63 @@
     "logoSource": "用户提供的中国通号标识、2612珠海高新区营商环境推介第19页，视觉识别 https://thjs.crsc.cn/2824.html",
     "logoChecked": "2026-12-12",
     "rights": "依照所提供标识进行轮廓描摹，非品牌方原生 SVG，商标归原权利人。",
-    "labelEn": "CRSC"
+    "labelEn": "CRSC",
+    "englishName": "China Railway Signal & Communication Group",
+    "localStatus": "platform",
+    "profileSources": [
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3891895.html",
+      "https://www.crsc.cn/"
+    ],
+    "industryRoles": {
+      "air": {
+        "node": 0,
+        "focus": [
+          "数字基础设施 · 运行管理 · 综合服务",
+          "Infrastructure · Operations · Integrated services"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "数字基础设施",
+          "Infrastructure"
+        ],
+        "description": [
+          "面向民用飞行服务开展通信、导航与监视相关研究。",
+          "Explores communications, navigation and surveillance for civil flights."
+        ]
+      },
+      {
+        "title": [
+          "运行管理",
+          "Operations"
+        ],
+        "description": [
+          "研究空域服务、低空交通组织和智能管控平台。",
+          "Studies airspace services and traffic management platforms."
+        ]
+      },
+      {
+        "title": [
+          "综合服务",
+          "Integrated services"
+        ],
+        "description": [
+          "探索低空应用与轨道交通场景协同。",
+          "Explores civil aviation applications alongside rail transport."
+        ]
+      }
+    ],
+    "applications": [
+      "民用飞行服务、交通管理、科研验证",
+      "Civil flight services, transport management and research"
+    ],
+    "synergies": [
+      "适合与高校、测试平台及行业应用单位围绕运行需求和公共服务场景组织研究课题。",
+      "Explore public-service research with universities, test centres and civil operators."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-28",
@@ -1116,32 +2706,95 @@
     "lastChecked": "2026-12-13",
     "profile": {
       "business": [
-        "航空航天电子及遥感数据业务",
-        "Aerospace electronics and remote sensing data"
+        "航宇微原简称欧比特，以宇航电子和芯片设计为基础，业务覆盖处理器、微系统集成、人工智能芯片、微纳卫星和卫星大数据。在低空领域主要提供空间信息与数据应用方面的潜在技术联系。",
+        "Aero-Chips, formerly Orbita, develops aerospace electronics, integrated microsystems, AI chips and satellite data products. Its relevance to civil aviation is through computing and geospatial data."
       ],
       "products": [
-        "卫星遥感数据产品",
-        "Satellite remote sensing data products"
+        "宇航处理器、SiP、AI 芯片、微纳卫星、卫星遥感数据",
+        "Space processors, SiP, AI chips, small satellites and earth observation"
       ],
       "chain": [
-        "遥感技术协作 · 原欧比特 · 300053.SZ",
-        "Remote sensing · formerly Orbita · 300053.SZ"
+        "宇航电子 · 智能计算 · 卫星数据",
+        "Space electronics · AI computing · Satellite data"
       ],
-      "localEnglishName": "Zhuhai Aerospace Microchips Science & Technology Co., Ltd."
+      "localEnglishName": "Zhuhai Aerospace Microchips Science & Technology Co., Ltd.",
+      "local": [
+        "珠海上市公司，证券简称航宇微。高新区集成电路产业资料收录其芯片创新产品，低空图谱按关联技术列示。",
+        "The Zhuhai listed company appears in zone IC innovation coverage. Its aviation role is an adjacent technology resource."
+      ]
     },
     "profileSources": [
-      "https://static.cninfo.com.cn/finalpage/2026-08-24/1225491126.PDF"
+      "https://static.cninfo.com.cn/finalpage/2026-08-24/1225491126.PDF",
+      "https://static.cninfo.com.cn/finalpage/2026-08-24/1225491125.PDF#page=1",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-10/01f4daf4-fe54-430a-8725-21ffba988587.PDF#page=11",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-10/20c43a71-a6ad-42ed-9854-45649ac06a27.PDF#page=2",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/jrgz/content/mpost_3858025.html",
+      "https://www.myorbita.net/index.aspx"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
     "logoChecked": "2026-12-10",
     "stockCode": "300053.SZ",
-    "labelEn": "Aero-Chips"
+    "labelEn": "Aero-Chips",
+    "englishName": "Zhuhai Aerospace Microchips Science & Technology Co., Ltd.",
+    "localStatus": "local",
+    "industryRoles": {
+      "air": {
+        "node": 1,
+        "focus": [
+          "宇航电子 · 智能计算 · 卫星数据",
+          "Space electronics · AI computing · Satellite data"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "宇航电子",
+          "Space electronics"
+        ],
+        "description": [
+          "处理器与 SiP 微系统集成支持高可靠电子应用。",
+          "Processors and system-in-package integration serve high-reliability electronics."
+        ]
+      },
+      {
+        "title": [
+          "智能计算",
+          "AI computing"
+        ],
+        "description": [
+          "SoC 与 AI 芯片面向图像和数据处理。",
+          "SoCs and AI chips support imagery and data processing."
+        ]
+      },
+      {
+        "title": [
+          "卫星数据",
+          "Satellite data"
+        ],
+        "description": [
+          "微纳卫星和遥感数据产品支持地理信息应用。",
+          "Small satellites and imagery serve geospatial applications."
+        ]
+      }
+    ],
+    "applications": [
+      "空间信息、自然资源、地理测绘",
+      "Geospatial services, natural resources and mapping"
+    ],
+    "synergies": [
+      "可探索卫星影像与民用航测数据融合、地理信息处理与行业软件协作，不涉及整机制造认定。",
+      "Explore satellite and aerial imagery integration for civil mapping software."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-29",
-    "shortName": "亿智",
+    "shortName": "亿智电子",
     "fullName": "珠海亿智电子科技有限公司",
     "sectors": [
+      "ic",
+      "ai",
       "air"
     ],
     "website": "https://www.eeasytech.com",
@@ -1156,25 +2809,97 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "端侧视觉AI芯片设计",
-        "Edge visual AI chip design"
+        "亿智电子是一家端侧视觉 AI 芯片设计公司。将图像处理、神经网络推理与嵌入式计算集成到系统级芯片，面向智能车载、视觉终端和智能硬件，为设备本地处理图像与运行算法提供平台。",
+        "Eeasy Tech integrates image processing, neural inference and embedded computing in edge vision SoCs for vehicles and smart devices."
       ],
       "products": [
-        "智能车载与智能硬件SoC",
-        "Automotive and smart-device SoCs"
+        "视觉 SoC、图像处理、神经网络计算、嵌入式平台",
+        "Vision SoCs, image processing, neural computing and embedded platforms"
       ],
       "chain": [
-        "芯片与计算模组",
-        "Chips and edge computing"
+        "视觉 SoC 设计与芯片集成",
+        "Vision SoC design"
+      ],
+      "local": [
+        "珠海亿智电子科技有限公司在高新区集成电路产业资料中列为技术创新产品获评企业，实际机型应用另核。",
+        "The zone recognises the Zhuhai company’s IC innovation. End-product deployments require separate verification."
       ]
     },
     "profileSources": [
       "https://www.eeasytech.com/about.html",
-      "https://www.eeasytech.com/"
+      "https://www.eeasytech.com/",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/jrgz/content/mpost_3858025.html",
+      "https://www.eeasytech.com"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
     "logoChecked": "2026-12-10",
-    "labelEn": "Eeasy Tech"
+    "labelEn": "Eeasy Tech",
+    "englishName": "Eeasy Tech",
+    "localStatus": "local",
+    "industryRoles": {
+      "ic": {
+        "node": 3,
+        "focus": [
+          "视觉 SoC 设计与芯片集成",
+          "Vision SoC design"
+        ]
+      },
+      "ai": {
+        "node": 0,
+        "focus": [
+          "端侧视觉推理与嵌入式计算",
+          "Embedded inference for edge vision"
+        ]
+      },
+      "air": {
+        "node": 1,
+        "focus": [
+          "民用机器视觉与边缘计算协作",
+          "Potential civil imaging applications"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "车载芯片",
+          "Automotive chips"
+        ],
+        "description": [
+          "视觉 SoC 处理车载摄像设备采集的图像。",
+          "Vision processors handle vehicle camera data."
+        ]
+      },
+      {
+        "title": [
+          "端侧推理",
+          "Edge inference"
+        ],
+        "description": [
+          "专用计算单元支持终端侧神经网络运算。",
+          "Dedicated accelerators run models locally."
+        ]
+      },
+      {
+        "title": [
+          "智能硬件",
+          "Smart hardware"
+        ],
+        "description": [
+          "嵌入式平台连接图像输入、处理和应用软件。",
+          "Embedded platforms connect imaging and application software."
+        ]
+      }
+    ],
+    "applications": [
+      "智能车载、视觉感知、物联网",
+      "Automotive, visual sensing and IoT"
+    ],
+    "synergies": [
+      "可与低功耗模组、机器人和民用航拍团队讨论本地推理需求，不推定已经获得低空订单。",
+      "Explore low-power vision modules for robots and civil imaging without assuming supply agreements."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-30",
@@ -1195,25 +2920,83 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "商业航天产品与服务",
-        "Commercial space products and services"
+        "赛德雷特以微小卫星产品及系统服务为主要业务，是商业航天领域的技术企业。在低空经济图谱中，企业对应空间信息与行业数据的潜在协作方向，卫星业务和无人飞行器制造分属不同产业环节。",
+        "SatelliteTech develops small satellites and related systems. Its relevance to the low-altitude sector is the potential use of space-derived information alongside civil aerial data."
       ],
       "products": [
-        "微小卫星",
-        "Small satellites"
+        "微小卫星、卫星平台、系统集成、空间应用服务",
+        "Small satellites, space platforms, systems integration and applications"
       ],
       "chain": [
-        "航天系统",
-        "Space systems"
+        "卫星平台 · 系统集成 · 空间应用",
+        "Platforms · Integration · Space applications"
+      ],
+      "local": [
+        "公开企业资料列址唐家湾港湾1号科创园，记录珠海企业主体，具体星座和数据服务项目另核。",
+        "Public profiles list Tech Bay 1 in Tangjiawan. Constellation and data service projects require individual checks."
       ]
     },
     "profileSources": [
       "https://www.innohere.com/ir/128549/business.html",
-      "https://www.innohere.com/ir/128549/general.html"
+      "https://www.innohere.com/ir/128549/general.html",
+      "https://yjs.job1001.com/company/cm1553850090664/",
+      "https://www.zhsme.org.cn/eWebEditor/downFile?actionType=downFile&fileName=%E9%99%84%E4%BB%B63%EF%BC%9A%E5%B9%BF%E4%B8%9C%E7%9C%81%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E5%8E%85%E5%85%B3%E4%BA%8E%E5%85%AC%E5%B8%832023%E5%B9%B4%E7%AC%AC%E4%B8%80%E6%89%B9%E5%B9%BF%E4%B8%9C%E7%9C%81%E5%88%9B%E6%96%B0%E5%9E%8B%E4%B8%AD%E5%B0%8F%E4%BC%81%E4%B8%9A%E5%90%8D%E5%8D%95%E7%9A%84%E9%80%9A%E7%9F%A5.pdf&filePath=%2Fzhzqy%2Fueditor%2Fupload%2Ffile%2F20240119%2F1705658262509090703.pdf#page=81"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
     "logoChecked": "2026-12-10",
-    "labelEn": "SatelliteTech"
+    "labelEn": "SatelliteTech",
+    "englishName": "SatelliteTech",
+    "localStatus": "reference",
+    "industryRoles": {
+      "air": {
+        "node": 1,
+        "focus": [
+          "卫星平台 · 系统集成 · 空间应用",
+          "Platforms · Integration · Space applications"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "卫星平台",
+          "Platforms"
+        ],
+        "description": [
+          "面向科研及行业需求开展微小卫星产品研发。",
+          "Develops small satellite platforms for research and industry."
+        ]
+      },
+      {
+        "title": [
+          "系统集成",
+          "Integration"
+        ],
+        "description": [
+          "围绕平台与应用需求提供系统级集成服务。",
+          "Integrates platforms with application requirements."
+        ]
+      },
+      {
+        "title": [
+          "空间应用",
+          "Space applications"
+        ],
+        "description": [
+          "将卫星平台能力与用户的空间应用需求衔接。",
+          "Matches satellite services to user requirements."
+        ]
+      }
+    ],
+    "applications": [
+      "商业航天、科研教育、空间信息",
+      "Commercial space, education and geospatial information"
+    ],
+    "synergies": [
+      "可讨论民用测绘数据融合、科研教育与行业应用服务，不将卫星产品计作低空飞行器。",
+      "Explore civil mapping, education and geospatial services separately from aircraft manufacturing."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "ziyan",
@@ -1233,25 +3016,83 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "民用无人飞行器及应用服务",
-        "Civil uncrewed aircraft and services"
+        "紫燕以民用电动无人直升机为特色，研发无人飞行器及配套应用系统。公司将航空器平台、飞行管理和行业任务需求结合，服务巡检、应急及水域等应用，产品角色侧重民用整机与行业解决方案。",
+        "Ziyan develops electric unmanned helicopters and civil application systems for inspection, emergency services and maritime work."
       ],
       "products": [
-        "电动无人直升机",
-        "Electric uncrewed helicopters"
+        "电动无人直升机、无人机平台、飞行管理、应用系统",
+        "Electric helicopters, unmanned platforms, flight management and applications"
       ],
       "chain": [
-        "航空器制造",
-        "Aircraft manufacturing"
+        "民用整机 · 应用系统 · 行业方案",
+        "Aircraft · Applications · Services"
+      ],
+      "local": [
+        "企业公开资料列示珠海高新区唐家湾中电科技产业园，具体项目交付与现有生产场地按企业最新资料确认。",
+        "Public profiles list CEC Science Park in Tangjiawan. Current production and deliveries require project confirmation."
       ]
     },
     "profileSources": [
       "https://www.ziyanuas.cn/abouta/about",
-      "https://www.ziyanuas.cn/map"
+      "https://www.ziyanuas.cn/map",
+      "https://www.zhtfw.net/company/c_show-id_3097.html",
+      "https://www.ziyanuas.cn"
     ],
     "logoSource": "https://www.ziyanuas.cn/static/modules/cms/images/logo.svg · 珠海高新区营商环境推介（2026年11月版），第19页",
     "logoChecked": "2026-12-10",
-    "labelEn": "Ziyan"
+    "labelEn": "Ziyan",
+    "englishName": "Ziyan",
+    "localStatus": "local",
+    "industryRoles": {
+      "air": {
+        "node": 5,
+        "focus": [
+          "民用整机 · 应用系统 · 行业方案",
+          "Aircraft · Applications · Services"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "民用整机",
+          "Aircraft"
+        ],
+        "description": [
+          "电动无人直升机为行业任务提供飞行平台。",
+          "Electric helicopters provide a civil aerial platform."
+        ]
+      },
+      {
+        "title": [
+          "应用系统",
+          "Applications"
+        ],
+        "description": [
+          "配套软件支持任务记录与行业数据管理。",
+          "Software records operations and manages data."
+        ]
+      },
+      {
+        "title": [
+          "行业方案",
+          "Services"
+        ],
+        "description": [
+          "结合巡检和水域需求组织装备与服务。",
+          "Coordinates equipment and services for inspections and maritime sites."
+        ]
+      }
+    ],
+    "applications": [
+      "工业巡检、应急服务、海事作业",
+      "Industrial inspection, emergencies and maritime services"
+    ],
+    "synergies": [
+      "可围绕民用整机质量检验、应用验证及合规测试对接地方服务资源。",
+      "Explore local quality assessment and compliant civil trials."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "enterprise-34",
@@ -1270,7 +3111,8 @@
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
     "logoChecked": "2026-12-10",
     "review": "identity-unconfirmed",
-    "labelEn": "旋玑科技"
+    "labelEn": "旋玑科技",
+    "localStatus": "unverified"
   },
   {
     "id": "enterprise-35",
@@ -1291,25 +3133,83 @@
     "lastChecked": "2026-12-09",
     "profile": {
       "business": [
-        "民用低空数字化应用",
-        "Civil low-altitude digital applications"
+        "飞拍科技从民用无人机自动化应用切入，通过自动机库和任务管理平台衔接飞行服务与行业数据。业务重点是把重复性的巡查和测绘任务纳入日常管理流程，支持用户查看任务进展和影像成果。",
+        "Feipai links civil drone docks with task management and imagery services, helping organisations incorporate repeated surveys into routine operations."
       ],
       "products": [
-        "无人机应用系统",
-        "Civil drone application systems"
+        "无人机自动机库、任务平台、遥感数据、行业应用",
+        "Drone docks, task platforms, imagery and sector software"
       ],
       "chain": [
-        "应用服务",
-        "Application services"
+        "自动机库 · 任务管理 · 影像服务",
+        "Docks · Task management · Imagery"
+      ],
+      "local": [
+        "高新区公开报道确认珠海市飞拍科技有限公司研发无人机全自动机库，具体点位运营范围按服务项目确认。",
+        "Zone reporting identifies the Zhuhai developer of automated docks. Coverage depends on each deployment."
       ]
     },
     "profileSources": [
       "https://fp10000.com/",
-      "https://fp10000.com/product/"
+      "https://fp10000.com/product/",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3645494.html",
+      "https://fp10000.com"
     ],
     "logoSource": "珠海高新区营商环境推介（2026年11月版），第19页",
     "logoChecked": "2026-12-10",
-    "labelEn": "Feipai"
+    "labelEn": "Feipai",
+    "englishName": "Feipai",
+    "localStatus": "local",
+    "industryRoles": {
+      "air": {
+        "node": 2,
+        "focus": [
+          "自动机库 · 任务管理 · 影像服务",
+          "Docks · Task management · Imagery"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "自动机库",
+          "Docks"
+        ],
+        "description": [
+          "机库为无人机常态化作业提供地面配套。",
+          "Automated docks support recurring missions."
+        ]
+      },
+      {
+        "title": [
+          "任务管理",
+          "Task management"
+        ],
+        "description": [
+          "软件记录作业计划、状态和结果。",
+          "Software records schedules, status and results."
+        ]
+      },
+      {
+        "title": [
+          "影像服务",
+          "Imagery"
+        ],
+        "description": [
+          "行业应用平台整理巡检和测绘资料。",
+          "Application platforms organise survey imagery."
+        ]
+      }
+    ],
+    "applications": [
+      "巡检测绘、园区管理、城市服务",
+      "Surveys, industrial park management and municipal services"
+    ],
+    "synergies": [
+      "可与园区管理和地理信息团队对接影像管理、工单归档和民用场景试点。",
+      "Discuss image management, work order archives and civil pilots."
+    ],
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "tiancheng",
@@ -1323,20 +3223,20 @@
     "darkLogo": null,
     "profile": {
       "business": [
-        "先进封装与异构集成",
-        "Advanced packaging and heterogeneous integration"
+        "天成先进以晶圆级立体集成与微系统封装为主线，面向多芯片互连需求发展九重异构平台。通过封装设计、工艺开发与集成验证，在不同功能芯片之间建立高密度互连，服务算力及复杂电子系统。",
+        "Tiancheng develops wafer-level integration and microsystem packaging. Its Jiuchong platform targets dense interconnects between chips with different functions in computing and electronic systems."
       ],
       "products": [
-        "九重异构平台",
-        "Jiuchong heterogeneous integration platform"
+        "九重异构平台、TSV、晶圆级封装、2.5D 与 3D 集成、异构互连",
+        "Jiuchong, TSVs, wafer-level packaging, 2.5D and 3D integration, heterogeneous interconnects"
       ],
       "chain": [
-        "先进封装",
-        "Advanced packaging"
+        "封装设计 · 晶圆级集成 · 测试验证",
+        "Package design · Wafer-level integration · Validation"
       ],
       "local": [
-        "2026年12月在高新区发布平台2.0路线图与二期规划。",
-        "The company presented its 2.0 roadmap and Phase II plans in the zone in December 2026."
+        "2026年12月在珠海高新区发布九重异构平台 2.0 技术路线图和二期规划。规划内容与现阶段可交付服务分别核对。",
+        "In December 2026 the company presented the Jiuchong 2.0 roadmap and Phase II plans in the zone. Delivery scope requires separate confirmation."
       ]
     },
     "sources": [
@@ -1344,6 +3244,1889 @@
       "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d"
     ],
     "lastChecked": "2026-12-13",
-    "labelEn": "Tiancheng"
+    "labelEn": "Tiancheng",
+    "englishName": "Tiancheng",
+    "localStatus": "project",
+    "profileSources": [
+      "https://www.zhuhai.gov.cn/sjb/xw/yw/content/post_3966185.html",
+      "https://exhibitors.semi-e.com/jtycn/zs2311.html",
+      "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d"
+    ],
+    "industryRoles": {
+      "ic": {
+        "node": 5,
+        "focus": [
+          "封装设计 · 晶圆级集成 · 测试验证",
+          "Package design · Wafer-level integration · Validation"
+        ]
+      }
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "封装设计",
+          "Package design"
+        ],
+        "description": [
+          "围绕芯片布局、互连密度和系统散热开展异构封装设计。",
+          "Plans placement, interconnect density and thermal paths for heterogeneous packages."
+        ]
+      },
+      {
+        "title": [
+          "晶圆级集成",
+          "Wafer-level integration"
+        ],
+        "description": [
+          "以硅通孔等工艺支撑 2.5D 和 3D 互连技术路线。",
+          "Through-silicon vias support 2.5D and 3D integration paths."
+        ]
+      },
+      {
+        "title": [
+          "测试验证",
+          "Validation"
+        ],
+        "description": [
+          "将工艺开发、集成和封装后测试纳入微系统验证。",
+          "Links process development and assembly with post-package testing."
+        ]
+      }
+    ],
+    "applications": [
+      "高性能计算、AI 芯片、微系统",
+      "HPC, AI chips and microsystems"
+    ],
+    "synergies": [
+      "重点可对接键合材料、基板、量测设备与先进封装测试，按样品和验证阶段讨论导入。",
+      "Explore bonding materials, substrates, metrology and advanced package testing by sample stage."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "zhir",
+    "shortName": "智融科技",
+    "fullName": "珠海智融科技股份有限公司",
+    "labelEn": "iSmartWare",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.ismartware.com",
+    "sources": [
+      "https://taf.net.cn/BizPub/TafAuthCertDetail.aspx?CertNumber=0302647160690R0M-UFCS00273",
+      "https://www.eefocus.com/article/1908336.html",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/jrgz/content/mpost_3858025.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "iSmartWare",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.ismartware.com"
+    ],
+    "industryRoles": {
+      "ic": {
+        "node": 3,
+        "focus": [
+          "快充协议 · 电源转换 · 系统集成",
+          "Fast charging · Conversion · Integration"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "智融科技从移动终端电源管理切入，设计集成快充协议、功率转换和电池管理功能的数模混合芯片。面向充电器、移动电源和车载充电等不同产品，为设备厂商提供接口供电与电源控制方案。",
+        "iSmartWare designs mixed-signal ICs combining fast charging, conversion and battery management for chargers, power banks and in-vehicle accessories."
+      ],
+      "products": [
+        "快充协议芯片、电源管理 IC、升降压转换、电池管理",
+        "Protocol ICs, PMICs, buck–boost conversion and battery management"
+      ],
+      "local": [
+        "公开认证资料列示唐家湾大学路研发办公点与金星路生产测试点，两处功能分别记录。",
+        "Certification records identify R&D offices on Daxue Road and production testing on Jinxing Road, Tangjiawan."
+      ],
+      "chain": [
+        "快充协议 · 电源转换 · 系统集成",
+        "Fast charging · Conversion · Integration"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "快充协议",
+          "Fast charging"
+        ],
+        "description": [
+          "协议控制芯片处理接口识别与充电协商。",
+          "Protocol ICs handle port detection and negotiation."
+        ]
+      },
+      {
+        "title": [
+          "电源转换",
+          "Conversion"
+        ],
+        "description": [
+          "升降压方案匹配电池与输出端不同电压需求。",
+          "Buck–boost solutions match battery and output voltages."
+        ]
+      },
+      {
+        "title": [
+          "系统集成",
+          "Integration"
+        ],
+        "description": [
+          "多功能 SoC 面向紧凑型充电终端，减少外围复杂度。",
+          "Integrated SoCs simplify compact chargers."
+        ]
+      }
+    ],
+    "applications": [
+      "消费电子、储能配件、车载充电",
+      "Consumer electronics, storage accessories and vehicle chargers"
+    ],
+    "synergies": [
+      "可与连接器、电源模组和测试团队围绕多口兼容性、发热和电能转换效率评估开展合作。",
+      "Explore multiport interoperability and thermal testing with connector and power module teams."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "boya",
+    "shortName": "博雅科技",
+    "fullName": "珠海博雅科技股份有限公司",
+    "labelEn": "Boya",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://www.boyamicro.com/",
+    "sources": [
+      "https://www.boyamicro.com/",
+      "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/ec2c2cb99b85b2114a3615806b285a08.pdf#page=4",
+      "https://www.gdsme.org/xwzx/hyxw/content/post_307109.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "founded": 2014,
+    "englishName": "Boya",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.boyamicro.com/"
+    ],
+    "industryRoles": {
+      "ic": {
+        "node": 3,
+        "focus": [
+          "串行存储 · 并行存储 · 应用选型",
+          "Serial memory · Parallel memory · Device selection"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "博雅科技专注非易失性存储芯片，以 NOR Flash 为核心产品。芯片在掉电时保留固件和配置数据，适用于需要快速读取代码的嵌入式系统。产品按接口、容量和工作条件匹配不同主控平台。",
+        "Boya designs non-volatile memory, particularly NOR flash for firmware and configuration in embedded systems, with different interfaces and operating ranges."
+      ],
+      "products": [
+        "SPI NOR Flash、并行 NOR、非易失存储、嵌入式固件存储",
+        "SPI NOR, parallel NOR, non-volatile memory and firmware storage"
+      ],
+      "local": [
+        "公司成立于珠海高新区，总部位于珠海。历史上市申报材料列址唐家湾清华科技园。",
+        "Founded in the zone and headquartered in Zhuhai. Earlier filings identify Tsinghua Science Park in Tangjiawan."
+      ],
+      "chain": [
+        "串行存储 · 并行存储 · 应用选型",
+        "Serial memory · Parallel memory · Device selection"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "串行存储",
+          "Serial memory"
+        ],
+        "description": [
+          "SPI NOR 用少量接口连接主控，适合设备启动代码。",
+          "SPI NOR stores boot code using few interface pins."
+        ]
+      },
+      {
+        "title": [
+          "并行存储",
+          "Parallel memory"
+        ],
+        "description": [
+          "并行 NOR 面向需要直接访问存储内容的系统。",
+          "Parallel NOR supports direct memory access."
+        ]
+      },
+      {
+        "title": [
+          "应用选型",
+          "Device selection"
+        ],
+        "description": [
+          "按读取速度、工作电压和擦写要求匹配存储产品。",
+          "Selects memory by read speed, voltage and endurance."
+        ]
+      }
+    ],
+    "applications": [
+      "智能终端、工业电子、物联网",
+      "Smart devices, industrial electronics and IoT"
+    ],
+    "synergies": [
+      "可围绕主控与存储兼容测试、封装和可靠性验证组织协作，按实际器件规格核对应用等级。",
+      "Explore host compatibility, packaging and reliability testing for specific parts."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "cf",
+    "shortName": "诚锋科技",
+    "fullName": "珠海诚锋电子科技有限公司",
+    "labelEn": "Chengfeng",
+    "sectors": [
+      "ic"
+    ],
+    "website": null,
+    "sources": [
+      "https://www.zhuhai.gov.cn/sjb/xw/yw/content/post_3964449.html",
+      "https://exhibitors.semi-e.com/jtycn/zs1186.html",
+      "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "founded": 2015,
+    "englishName": "Chengfeng",
+    "localStatus": "local",
+    "profileSources": [],
+    "industryRoles": {
+      "ic": {
+        "node": 2,
+        "focus": [
+          "光学成像 · 缺陷检测 · 检测设备",
+          "Imaging · Inspection · Equipment"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "诚锋科技的工商主体为珠海诚锋电子科技有限公司，聚焦半导体光学检测。核心场景是光刻前的掩模版质量控制，以高分辨率成像和图形检测算法识别版图缺陷，连接掩模版制造与晶圆厂质量管理。",
+        "Chengfeng develops semiconductor optical inspection equipment, combining imaging with pattern analysis to identify mask defects before lithography."
+      ],
+      "products": [
+        "CFY501、DUV 掩模版检测、显微成像、图形分析",
+        "CFY501, DUV mask inspection, microscopy and pattern analysis"
+      ],
+      "local": [
+        "珠海企业在高新区产业活动中公开发布深紫外掩模版图形缺陷检测设备，发布信息不代表具体客户采购。",
+        "The Zhuhai company publicly introduced its DUV mask inspection tools. Customer orders are outside the announcement’s scope."
+      ],
+      "chain": [
+        "光学成像 · 缺陷检测 · 检测设备",
+        "Imaging · Inspection · Equipment"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "光学成像",
+          "Imaging"
+        ],
+        "description": [
+          "显微光学系统采集掩模版图形信息。",
+          "Microscopy captures photomask patterns."
+        ]
+      },
+      {
+        "title": [
+          "缺陷检测",
+          "Inspection"
+        ],
+        "description": [
+          "图形分析算法识别异常并辅助定位缺陷。",
+          "Pattern analysis identifies and locates anomalies."
+        ]
+      },
+      {
+        "title": [
+          "检测设备",
+          "Equipment"
+        ],
+        "description": [
+          "DUV 5系列将深紫外成像与检测功能集成到设备平台。",
+          "The Series 5 platform integrates deep-UV imaging and inspection."
+        ]
+      }
+    ],
+    "applications": [
+      "掩模版制造、晶圆厂质量管理",
+      "Mask production and fab quality assurance"
+    ],
+    "synergies": [
+      "可协调本地掩模版团队开展样片测试，并评估精密光学、运动平台与数据分析配套。",
+      "Explore mask sample tests, precision optics, stages and analysis software."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "vergiga",
+    "shortName": "威兆半导体",
+    "fullName": "珠海市威兆半导体有限公司",
+    "labelEn": "Vergiga",
+    "sectors": [
+      "ic"
+    ],
+    "website": "https://vergiga.com/",
+    "sources": [
+      "https://ssthjj.zhuhai.gov.cn/attachment/0/444/444619/3946989.pdf#page=1",
+      "https://zhsme.org.cn/notices/getNoticesByNoticesId?noticesId=62b662fe-4c78-459f-85f1-af9b8b75fefd",
+      "https://vergiga.com/"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "Vergiga",
+    "localStatus": "project",
+    "profileSources": [
+      "https://vergiga.com/"
+    ],
+    "industryRoles": {
+      "ic": {
+        "node": 5,
+        "focus": [
+          "功率开关 · 功率控制 · 封装工艺",
+          "Power switches · Power control · Packaging"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "威兆品牌产品以功率半导体器件为主。珠海市威兆半导体有限公司的公开项目资料进一步确认了晶圆级封装测试环节，可从功率器件和本地封装工艺两个角度评估产业配套需求。",
+        "Vergiga’s portfolio centres on power semiconductors. Local project disclosures separately identify a wafer-level packaging and testing operation in Tangjiawan."
+      ],
+      "products": [
+        "MOSFET、IGBT、WLCSP、晶圆级测试",
+        "MOSFETs, IGBTs, WLCSP and wafer-level testing"
+      ],
+      "local": [
+        "珠海主体位于唐家湾金园二路333号。2026年改扩建环评批复涉及8英寸 WLCSP 工艺调整，改造进度另核。",
+        "The 2026 environmental approval for 333 Jinyuan 2nd Road covers changes to 8-inch WLCSP processing. Completion is unconfirmed."
+      ],
+      "chain": [
+        "功率开关 · 功率控制 · 封装工艺",
+        "Power switches · Power control · Packaging"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "功率开关",
+          "Power switches"
+        ],
+        "description": [
+          "品牌 MOSFET 产品服务电源开关和电能转换。",
+          "MOSFETs support switching and power conversion."
+        ]
+      },
+      {
+        "title": [
+          "功率控制",
+          "Power control"
+        ],
+        "description": [
+          "品牌 IGBT 产品面向电机与电力电子应用。",
+          "IGBTs address motor and power electronics applications."
+        ]
+      },
+      {
+        "title": [
+          "封装工艺",
+          "Packaging"
+        ],
+        "description": [
+          "珠海改扩建文件涉及晶圆级芯片尺寸封装及测试。",
+          "Zhuhai expansion records cover wafer-level chip-scale packaging and test."
+        ]
+      }
+    ],
+    "applications": [
+      "电源转换、工业驱动、电子制造",
+      "Power conversion, industrial drives and electronics"
+    ],
+    "synergies": [
+      "可对接封装耗材、电气测试及可靠性评价，核对具体产品与珠海产线的工艺匹配。",
+      "Explore packaging consumables and electrical qualification against the local process scope."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "vlink",
+    "shortName": "加华微捷",
+    "fullName": "珠海加华微捷科技有限公司",
+    "labelEn": "Vlink",
+    "sectors": [
+      "optics"
+    ],
+    "website": "https://www.vlinkoptics.com/",
+    "sources": [
+      "https://www.zhuhai-hitech.gov.cn/cycx/kjdt/content/post_3775275.html",
+      "https://www.ncss.cn/student/jobs/CjRSNfkWJ5r7LWP86osBrV/corp.html",
+      "https://www.vlinkoptics.com/about/?id=name_16",
+      "https://www.vlinkoptics.com/static/upload/images/20230227/20230227295213.svg"
+    ],
+    "logo": "assets/logos/vlink-white.svg",
+    "colorLogo": "assets/logos/vlink-color.svg",
+    "darkLogo": "assets/logos/vlink-white.svg",
+    "logoSource": "https://www.vlinkoptics.com/static/upload/images/20230227/20230227968522.svg",
+    "logoChecked": "2026-12-13",
+    "englishName": "Vlink",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.vlinkoptics.com/"
+    ],
+    "industryRoles": {
+      "optics": {
+        "node": 4,
+        "focus": [
+          "阵列连接 · 微光学耦合 · 集成封装",
+          "Fibre arrays · Micro-optics · Integration"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "加华微捷专注高速光模块中的光纤与微光学连接。光纤阵列把多路光纤按确定的间距和位置排列，是连接外部光路和光子芯片的重要封装部件，应用延伸到相干通信与硅光模块。",
+        "Vlink makes fibre and micro-optic connections for high-speed modules. Precision arrays align multiple fibres to photonic chips in coherent and silicon photonics assemblies."
+      ],
+      "products": [
+        "FAU、透镜阵列、光纤突出型阵列、耐高温阵列",
+        "FAUs, lens arrays, protruding-fibre and high-temperature arrays"
+      ],
+      "local": [
+        "高新区供需对接资料列明珠海加华微捷科技有限公司的光学组件制造业务，公司官网披露其为光库科技子公司。",
+        "Zone materials identify the Zhuhai optical component business. Vlink reports its affiliation with AFR."
+      ],
+      "chain": [
+        "阵列连接 · 微光学耦合 · 集成封装",
+        "Fibre arrays · Micro-optics · Integration"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "阵列连接",
+          "Fibre arrays"
+        ],
+        "description": [
+          "光纤阵列按多通道接口需求定制。",
+          "Custom arrays match multichannel interfaces."
+        ]
+      },
+      {
+        "title": [
+          "微光学耦合",
+          "Micro-optics"
+        ],
+        "description": [
+          "透镜阵列 FAU 面向光路耦合与封装。",
+          "Lensed arrays support optical coupling and packaging."
+        ]
+      },
+      {
+        "title": [
+          "集成封装",
+          "Integration"
+        ],
+        "description": [
+          "耐高温、自定位等系列匹配光子集成和共封装需求。",
+          "Temperature-resistant and self-aligning arrays target PIC and CPO integration."
+        ]
+      }
+    ],
+    "applications": [
+      "光模块、相干通信、硅光、数据中心",
+      "Transceivers, coherent links, silicon photonics and data centres"
+    ],
+    "synergies": [
+      "可结合本地器件与封装团队评估自动耦合、精密夹具、端面检测和批量一致性。",
+      "Explore alignment automation, fixtures, end-face inspection and production repeatability."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "tonbridge",
+    "shortName": "通桥医疗",
+    "fullName": "珠海通桥医疗科技有限公司",
+    "labelEn": "Tonbridge",
+    "sectors": [
+      "med"
+    ],
+    "website": "https://www.zyloxtb.com",
+    "sources": [
+      "https://forten-sp.oss-cn-shanghai.aliyuncs.com/userfiles/S010443/7198aeaa4cef4cf29efb612179a09ba8.pdf#page=1",
+      "https://www.cncsdr.org/rdxw/202101/t20210116_143128.html",
+      "https://patentimages.storage.googleapis.com/90/c6/af/e298d6f6ae58a5/CN114287989A.pdf#page=1",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3785146.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "Tonbridge",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.zyloxtb.com/uploads/file/20260516/zylox-tonbridge-annual-report-2025.pdf#page=1"
+    ],
+    "industryRoles": {
+      "med": {
+        "node": 4,
+        "focus": [
+          "取栓器械 · 血流导向 · 器械集成",
+          "Clot retrieval · Flow diversion · Device integration"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "通桥医疗专注神经血管介入器械，将精密金属结构、导管输送与植介入器械设计结合。产品和研发方向涉及脑血管取栓及血流导向，适合从高值耗材、精密制造和临床转化角度了解其产业位置。",
+        "Tonbridge develops neurovascular devices combining precision metal structures with catheter delivery. Its portfolio and research span clot retrieval and flow diversion."
+      ],
+      "products": [
+        "取栓支架、血流导向研发、微型支架结构、导管输送",
+        "Stent retrievers, flow diversion research, microstructures and catheter delivery"
+      ],
+      "local": [
+        "医疗器械注册资料列示唐家湾科技七路的企业住所，高新区公开资料亦将通桥列为本地介入器械企业。",
+        "Device registration records list Keji 7th Road in Tangjiawan. The zone identifies Tonbridge as a local interventional device developer."
+      ],
+      "chain": [
+        "取栓器械 · 血流导向 · 器械集成",
+        "Clot retrieval · Flow diversion · Device integration"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "取栓器械",
+          "Clot retrieval"
+        ],
+        "description": [
+          "已公开注册的取栓支架用于神经介入领域。",
+          "Registered stent retrievers serve neurointervention."
+        ]
+      },
+      {
+        "title": [
+          "血流导向",
+          "Flow diversion"
+        ],
+        "description": [
+          "公开专利涉及血流导向支架结构，上市范围需另核注册证。",
+          "Patents describe flow diverter structures. Marketing status depends on registration."
+        ]
+      },
+      {
+        "title": [
+          "器械集成",
+          "Device integration"
+        ],
+        "description": [
+          "支架与输送系统配合，对材料、柔顺性及尺寸一致性提出要求。",
+          "Stents and delivery systems require consistent materials, flexibility and dimensions."
+        ]
+      }
+    ],
+    "applications": [
+      "神经介入、脑血管器械、临床转化",
+      "Neurointervention, cerebrovascular devices and translation"
+    ],
+    "synergies": [
+      "可探索医用金属、精密编织、表面涂层及第三方检验服务合作。",
+      "Explore medical alloys, precision braiding, coatings and independent testing."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "wps",
+    "shortName": "金山办公",
+    "fullName": "北京金山办公软件股份有限公司",
+    "labelEn": "WPS",
+    "sectors": [
+      "sw"
+    ],
+    "website": "https://www.wps.cn/",
+    "sources": [
+      "https://static.sse.com.cn/stock/disclosure/announcement/c/201910/000148_20191023_MIUB.pdf#page=81",
+      "https://www.zhuhai-hitech.gov.cn/zcyz/mqfc/content/post_3841280.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3927/post_3927264.html"
+    ],
+    "logo": "assets/logos/wps-white.svg",
+    "colorLogo": "assets/logos/wps-color.svg",
+    "darkLogo": "assets/logos/wps-white.svg",
+    "logoSource": "https://qn.cache.wpscdn.cn/kdocs/wpsOfficial/logo/logo-wps-office.svg",
+    "logoChecked": "2026-12-13",
+    "stockCode": "688111.SH",
+    "englishName": "Beijing Kingsoft Office Software, Inc.",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.wps.cn/"
+    ],
+    "industryRoles": {
+      "sw": {
+        "node": 4,
+        "focus": [
+          "办公套件 · 组织协同 · AI 办公",
+          "Office suite · Collaboration · AI productivity"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "金山办公围绕文档生产、协作和知识管理开发办公软件，产品包括 WPS Office、企业协同办公服务及 AI 办公应用。其核心是处理文档和业务信息，与提供基础设施服务的金山云分别列示。",
+        "Kingsoft Office develops WPS Office, collaboration services and AI productivity applications. Document workflows are distinct from Kingsoft Cloud’s infrastructure services."
+      ],
+      "products": [
+        "WPS Office、WPS AI、在线文档、协同办公",
+        "WPS Office, WPS AI, online documents and collaboration"
+      ],
+      "local": [
+        "上市公司总部在北京。上市申报材料列明珠海金山办公软件有限公司及唐家湾金山软件园地址。",
+        "The Beijing listed company identifies Zhuhai Kingsoft Office Software and Kingsoft Software Park in Tangjiawan in its filing."
+      ],
+      "chain": [
+        "办公套件 · 组织协同 · AI 办公",
+        "Office suite · Collaboration · AI productivity"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "办公套件",
+          "Office suite"
+        ],
+        "description": [
+          "文字、表格、演示和 PDF 工具覆盖多端编辑。",
+          "Documents, spreadsheets, presentations and PDFs work across devices."
+        ]
+      },
+      {
+        "title": [
+          "组织协同",
+          "Collaboration"
+        ],
+        "description": [
+          "企业文档共享和协作服务连接组织成员。",
+          "Shared workspaces connect teams."
+        ]
+      },
+      {
+        "title": [
+          "AI 办公",
+          "AI productivity"
+        ],
+        "description": [
+          "WPS AI 与智能体辅助内容整理、检索和文档处理。",
+          "WPS AI and agents assist search, organisation and document processing."
+        ]
+      }
+    ],
+    "applications": [
+      "政企办公、教育、知识管理",
+      "Public administration, education and knowledge work"
+    ],
+    "synergies": [
+      "可对接本地行业软件和国产硬件团队，验证文档格式兼容、知识库及办公流程集成。",
+      "Explore document compatibility, knowledge bases and workflow integration with local software vendors."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "toone",
+    "shortName": "同望科技",
+    "fullName": "同望科技股份有限公司",
+    "labelEn": "Toone",
+    "sectors": [
+      "sw"
+    ],
+    "website": "https://www.toone.com",
+    "sources": [
+      "https://pdf.dfcfw.com/pdf/H2_AN202404291631599184_1.pdf#page=54",
+      "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/SBGG/2023/2023-4/2023-04-27/9149192.PDF#page=63"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "founded": 1997,
+    "englishName": "Toone",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.toone.com/"
+    ],
+    "industryRoles": {
+      "sw": {
+        "node": 3,
+        "focus": [
+          "工程造价 · 项目管理 · 行业实施",
+          "Estimating · Project control · Implementation"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "同望科技面向工程建设领域开发项目管理软件，以工程造价和项目过程管理为切入点，帮助建设单位与施工企业整理项目数据，将预算、进度与成本管理关联起来，属于行业应用软件环节。",
+        "Toone develops construction project software connecting estimating, schedules and cost management for owners and contractors."
+      ],
+      "products": [
+        "造价软件、项目管理、成本控制、工程数据管理",
+        "Estimating, project management, cost control and engineering data"
+      ],
+      "local": [
+        "公司年报列明注册地与总部位于珠海市唐家湾镇港湾大道科技五路19号，主营项目管理软件。",
+        "Annual filings list headquarters and registration at 19 Keji 5th Road, Tangjiawan, Zhuhai."
+      ],
+      "chain": [
+        "工程造价 · 项目管理 · 行业实施",
+        "Estimating · Project control · Implementation"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "工程造价",
+          "Estimating"
+        ],
+        "description": [
+          "工程计价工具用于预算编制及造价核算。",
+          "Estimating tools support budgeting and costing."
+        ]
+      },
+      {
+        "title": [
+          "项目管理",
+          "Project control"
+        ],
+        "description": [
+          "通过项目软件汇总进度、合同和费用信息。",
+          "Brings schedules, contracts and costs together."
+        ]
+      },
+      {
+        "title": [
+          "行业实施",
+          "Implementation"
+        ],
+        "description": [
+          "结合工程管理流程提供软件实施与服务。",
+          "Adapts software to construction workflows."
+        ]
+      }
+    ],
+    "applications": [
+      "工程建设、基础设施、施工管理",
+      "Construction, infrastructure and contracting"
+    ],
+    "synergies": [
+      "可结合园区建设项目探索计价数据、进度管理与企业财务系统之间的衔接。",
+      "Explore estimating, schedule and finance integration for industrial park development."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "dongxin",
+    "shortName": "东信时代",
+    "fullName": "珠海市东信时代信息技术有限公司",
+    "labelEn": "Dongxin",
+    "sectors": [
+      "sw"
+    ],
+    "website": "https://www.donson.com.cn",
+    "sources": [
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/mpost_3672930.html",
+      "https://www.zhuhai-hitech.gov.cn/attachment/0/418/418173/3848208.pdf#page=1",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3698/post_3698926.html?jump=true"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "Dongxin",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.donson.com.cn/"
+    ],
+    "industryRoles": {
+      "sw": {
+        "node": 2,
+        "focus": [
+          "营销洞察 · 行业模型 · 应用服务",
+          "Insights · Domain models · Applications"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "东信时代在数字营销和行业人工智能方向开展业务。营赛产品围绕企业营销洞察和内容生产，将行业语料、数据分析与生成式模型应用到营销工作流程，属于软件图谱中的垂直模型与数据应用。",
+        "Dongxin applies marketing data and generative AI to campaign analysis and content workflows. Its marketing tools illustrate vertical model applications."
+      ],
+      "products": [
+        "营赛洞察、营销大模型、内容分析、营销技术",
+        "Yingsai Insights, marketing models, content analytics and martech"
+      ],
+      "local": [
+        "高新区数字集市列有珠海市东信时代信息技术有限公司及营赛洞察。集团模型在高新区发布，模型研发分工另核。",
+        "The zone directory lists the Zhuhai entity and Yingsai Insights. A local group launch does not establish which teams trained the model."
+      ],
+      "chain": [
+        "营销洞察 · 行业模型 · 应用服务",
+        "Insights · Domain models · Applications"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "营销洞察",
+          "Insights"
+        ],
+        "description": [
+          "营赛洞察用于整理市场与营销信息。",
+          "Yingsai Insights organises market and campaign information."
+        ]
+      },
+      {
+        "title": [
+          "行业模型",
+          "Domain models"
+        ],
+        "description": [
+          "集团发布营销垂域模型，支持营销任务分析。",
+          "The group introduced a model tailored to marketing."
+        ]
+      },
+      {
+        "title": [
+          "应用服务",
+          "Applications"
+        ],
+        "description": [
+          "面向品牌的内容策划和运营流程探索 AI 辅助。",
+          "AI tools support brand planning and content operations."
+        ]
+      }
+    ],
+    "applications": [
+      "品牌营销、企业增长、数字内容",
+      "Brand marketing, enterprise growth and digital content"
+    ],
+    "synergies": [
+      "可对接数据治理、行业模型测评与算力适配，明确营销数据授权和试点范围。",
+      "Explore data governance and model evaluation within authorised marketing pilots."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "sfsy",
+    "shortName": "水发兴业能源",
+    "fullName": "中国水发兴业能源集团有限公司",
+    "labelEn": "Shuifa Singyes",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.sfsyenergy.com/",
+    "sources": [
+      "https://www.sfsyenergy.com/index.php/overviewOwnship/?tid=163",
+      "https://www.sfsyenergy.com/index.php/overviewOwnship/?tid=165",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "stockCode": "00750.HK",
+    "founded": 1995,
+    "englishName": "China Shuifa Singyes Energy Holdings Limited",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.sfsyenergy.com/"
+    ],
+    "industryRoles": {
+      "energy": {
+        "node": 0,
+        "focus": [
+          "清洁能源 · 建筑光伏 · 能源服务",
+          "Clean energy · Building PV · Energy services"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "水发兴业能源是业务横跨清洁能源、绿色建筑及新材料的企业集团。能源业务覆盖项目开发、工程建设和运营管理，适合从光伏发电与建筑用能相结合的角度评估园区绿色供能需求。",
+        "China Shuifa Singyes Energy works across clean energy, green buildings and materials, connecting project development with engineering and operations."
+      ],
+      "products": [
+        "光伏发电、建筑光伏、绿色建筑、综合能源管理",
+        "PV generation, integrated solar, green buildings and energy management"
+      ],
+      "local": [
+        "集团官网列址高新区科技创新海岸金珠路9号。集团项目分布多地，具体投资与运营主体按项目核对。",
+        "The group lists 9 Jinzhu Road in the zone. Individual project owners and operators vary."
+      ],
+      "chain": [
+        "清洁能源 · 建筑光伏 · 能源服务",
+        "Clean energy · Building PV · Energy services"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "清洁能源",
+          "Clean energy"
+        ],
+        "description": [
+          "集团开展光伏等能源项目开发与投资。",
+          "Develops and invests in renewable projects."
+        ]
+      },
+      {
+        "title": [
+          "建筑光伏",
+          "Building PV"
+        ],
+        "description": [
+          "将光伏工程与建筑应用相结合，关注屋面和立面利用。",
+          "Integrates solar projects with roofs and façades."
+        ]
+      },
+      {
+        "title": [
+          "能源服务",
+          "Energy services"
+        ],
+        "description": [
+          "面向项目建设和运营环节提供工程管理服务。",
+          "Manages project engineering and operations."
+        ]
+      }
+    ],
+    "applications": [
+      "园区供能、公共建筑、分布式能源",
+      "Industrial parks, public buildings and distributed generation"
+    ],
+    "synergies": [
+      "可围绕工业屋顶荷载、日间负荷及储能配套，开展分布式光伏与园区微电网可行性研究。",
+      "Assess rooftop conditions, daytime loads and storage for campus microgrids."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "kortrong",
+    "shortName": "科创储能",
+    "fullName": "珠海科创储能科技有限公司",
+    "labelEn": "Kortrong",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.kortrong.com/",
+    "sources": [
+      "https://www.kortrong.com/list/130.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3928/post_3928712.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "Kortrong",
+    "localStatus": "local",
+    "profileSources": [
+      "https://mty360.com/resources/enterpriseDetail.html?id=4242363",
+      "https://www.kortrong.com/"
+    ],
+    "industryRoles": {
+      "energy": {
+        "node": 3,
+        "focus": [
+          "系统集成 · 工商业储能 · 微电网",
+          "System integration · Commercial storage · Microgrids"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "科创储能是广东科创新能源产业集团的储能研发与制造主体，聚焦电化学储能系统。产品与服务从储能设备延伸到微电网和综合能源场景，业务重点在系统集成、能量管理和工程应用。",
+        "Kortrong is a research and manufacturing business focused on electrochemical storage, integrating equipment, energy management and microgrid solutions."
+      ],
+      "products": [
+        "储能系统、工商业储能柜、能量管理、光储充一体化",
+        "Storage systems, commercial cabinets, energy management and solar-storage charging"
+      ],
+      "local": [
+        "企业公开地址为高新区新沙三路科创新型储能产业园，区内智能工厂名单列有科创储能。",
+        "The company lists its storage park on Xinsha 3rd Road and appears in the zone’s smart factory disclosure."
+      ],
+      "chain": [
+        "系统集成 · 工商业储能 · 微电网",
+        "System integration · Commercial storage · Microgrids"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "系统集成",
+          "System integration"
+        ],
+        "description": [
+          "将电池、变流和控制功能组合成储能设备。",
+          "Integrates batteries, conversion and control."
+        ]
+      },
+      {
+        "title": [
+          "工商业储能",
+          "Commercial storage"
+        ],
+        "description": [
+          "按负荷与场地组织用户侧储能及运维服务。",
+          "Matches behind-the-meter storage to site loads."
+        ]
+      },
+      {
+        "title": [
+          "微电网",
+          "Microgrids"
+        ],
+        "description": [
+          "结合光伏、储能和充电设施开展多能协同。",
+          "Coordinates photovoltaic generation, batteries and charging."
+        ]
+      }
+    ],
+    "applications": [
+      "电网侧储能、工业园区、绿色算力",
+      "Grid-scale storage, industrial parks and green computing"
+    ],
+    "synergies": [
+      "可匹配液冷、变流器、监测及系统测试企业，围绕项目负荷和验收标准组织验证。",
+      "Explore cooling, converters, monitoring and testing against project load profiles."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "enpower",
+    "shortName": "英搏尔",
+    "fullName": "珠海英搏尔电气股份有限公司",
+    "labelEn": "Enpower",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.enpower.com",
+    "sources": [
+      "https://static.cninfo.com.cn/finalpage/2026-08-29/1225532193.PDF#page=1",
+      "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-29/0868ed0f-0e42-400f-89d9-f417cda389d3.PDF#page=17",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3928/post_3928712.html"
+    ],
+    "logo": "assets/logos/enpower-white.svg",
+    "colorLogo": "assets/logos/enpower-color.svg",
+    "darkLogo": "assets/logos/enpower-white.svg",
+    "logoSource": "data/investments.json",
+    "stockCode": "300681.SZ",
+    "englishName": "Enpower",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.enpower.com/"
+    ],
+    "industryRoles": {
+      "energy": {
+        "node": 2,
+        "focus": [
+          "电驱动 · 电控系统 · 车载电源",
+          "Electric drives · Motor controls · Onboard power"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "英搏尔研发和制造新能源汽车驱动系统及电源系统。通过电机、电机控制器与功率转换单元的集成，满足不同整车平台对空间、重量和能效的要求，是本地功率电子向终端用能延伸的代表。",
+        "Enpower develops and manufactures electric drives and power systems, integrating motors, controls and power conversion around vehicle packaging and efficiency requirements."
+      ],
+      "products": [
+        "驱动电机、电机控制器、电驱总成、车载充电机、DC/DC",
+        "Motors, inverters, drive assemblies, onboard chargers and DC/DC converters"
+      ],
+      "local": [
+        "上市公司披露的办公地址为珠海高新区香山路3266号。核心业务为电驱和电源系统，其他应用按项目核实。",
+        "The company reports its office at 3266 Xiangshan Road. Other applications beyond vehicle power and drives require project confirmation."
+      ],
+      "chain": [
+        "电驱动 · 电控系统 · 车载电源",
+        "Electric drives · Motor controls · Onboard power"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "电驱动",
+          "Electric drives"
+        ],
+        "description": [
+          "电机和驱动总成承担动力输出。",
+          "Motors and drive assemblies provide traction."
+        ]
+      },
+      {
+        "title": [
+          "电控系统",
+          "Motor controls"
+        ],
+        "description": [
+          "电机控制器连接动力电池与驱动电机。",
+          "Controllers connect traction batteries and motors."
+        ]
+      },
+      {
+        "title": [
+          "车载电源",
+          "Onboard power"
+        ],
+        "description": [
+          "车载充电和直流转换产品服务不同电压平台。",
+          "Onboard chargers and converters support multiple voltage platforms."
+        ]
+      }
+    ],
+    "applications": [
+      "乘用车、商用车、电动装备",
+      "Passenger cars, commercial vehicles and electric equipment"
+    ],
+    "synergies": [
+      "可结合本地功率器件、精密结构件和电气检测资源开展模块散热与整机适配。",
+      "Explore power module cooling and integration with local device, mechanical and test teams."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "power",
+    "shortName": "博威电气",
+    "fullName": "珠海博威电气股份有限公司",
+    "labelEn": "Copowe",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.copowe.com",
+    "sources": [
+      "https://qccdata.qichacha.com/ReportData/PDF/8f93e5691d6185b5991272f79f72f6bf.pdf#page=6",
+      "https://top.chinaz.com/company/BoWeiDianQi.html",
+      "https://www.zhsme.org.cn/kfsys/equipment/view/1d1ee1d6-280c-4ca5-bf36-7763002af560"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "Copowe",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.copowe.com"
+    ],
+    "industryRoles": {
+      "energy": {
+        "node": 1,
+        "focus": [
+          "配电终端 · 配电自动化 · 成套设备",
+          "Field terminals · Distribution automation · Integrated equipment"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "博威电气围绕配电自动化系统开展软硬件研发、生产和服务。产品位于配电网设备与上层管理平台之间，通过终端采集、数据处理与控制功能，为配电设备的数字化运行提供支持。",
+        "Bowei develops hardware and software for distribution automation. Its terminals bridge physical distribution assets and management platforms."
+      ],
+      "products": [
+        "配电自动化终端、数据采集、配网测控、一二次融合设备",
+        "Distribution terminals, acquisition, grid control and integrated switchgear"
+      ],
+      "local": [
+        "企业披露办公地址为唐家湾金鼎金业一路128号，公开资料亦列有配网一二次融合成套设备检测实验室。",
+        "Disclosures list 128 Jinye 1st Road in Jinding and a laboratory for integrated distribution equipment."
+      ],
+      "chain": [
+        "配电终端 · 配电自动化 · 成套设备",
+        "Field terminals · Distribution automation · Integrated equipment"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "配电终端",
+          "Field terminals"
+        ],
+        "description": [
+          "终端负责配电设备信息采集和状态记录。",
+          "Terminals collect asset information."
+        ]
+      },
+      {
+        "title": [
+          "配电自动化",
+          "Distribution automation"
+        ],
+        "description": [
+          "软硬件配合支持配电设备的监控和管理。",
+          "Software and hardware support monitoring."
+        ]
+      },
+      {
+        "title": [
+          "成套设备",
+          "Integrated equipment"
+        ],
+        "description": [
+          "一二次融合设备涉及开关与测控功能的整体匹配。",
+          "Integrated equipment combines switchgear with metering and control."
+        ]
+      }
+    ],
+    "applications": [
+      "配电网、电力工程、智能园区",
+      "Distribution grids, power engineering and campuses"
+    ],
+    "synergies": [
+      "可与开关设备、测控模块和第三方检测企业协作，核对终端接口和型式试验范围。",
+      "Discuss interfaces and type testing with switchgear, measurement and independent test teams."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "wld",
+    "shortName": "万力达电气",
+    "fullName": "珠海万力达电气技术股份有限公司",
+    "labelEn": "Wanlida",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.zhwld.com/",
+    "sources": [
+      "https://www.zhwld.com/list/27.html",
+      "https://www.zhwld.com/list/8.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "founded": 2014,
+    "englishName": "Wanlida",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.zhwld.com/"
+    ],
+    "industryRoles": {
+      "energy": {
+        "node": 1,
+        "focus": [
+          "保护测控 · 电气自动化 · 智能管理",
+          "Protection · Automation · Management"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "万力达电气面向工业企业和电力用户提供智能供配电与自动化产品。以继电保护、测控装置和管理软件为基础，连接设备运行信息与企业电气管理需求，服务工业场站和供配电系统。",
+        "Wanlida supplies industrial power automation, connecting protection and monitoring devices to electrical management software at plants and substations."
+      ],
+      "products": [
+        "继电保护、测控装置、变电自动化、智能供配电",
+        "Protective relays, measurement units, station automation and smart distribution"
+      ],
+      "local": [
+        "珠海万力达电气技术股份有限公司为高新区公开的绿色工厂企业，按现有技术股份公司主体列示。",
+        "The zone’s green factory disclosure identifies Zhuhai Wanlida Electrical Technology as the local entity."
+      ],
+      "chain": [
+        "保护测控 · 电气自动化 · 智能管理",
+        "Protection · Automation · Management"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "保护测控",
+          "Protection"
+        ],
+        "description": [
+          "微机型继电保护测控装置用于电力设备管理。",
+          "Digital relays provide protection and measurement."
+        ]
+      },
+      {
+        "title": [
+          "电气自动化",
+          "Automation"
+        ],
+        "description": [
+          "站端系统集中呈现供配电设备的运行信息。",
+          "Station systems consolidate distribution data."
+        ]
+      },
+      {
+        "title": [
+          "智能管理",
+          "Management"
+        ],
+        "description": [
+          "管理软件为工业用户提供电气设备运行记录。",
+          "Software maintains operating records for industrial customers."
+        ]
+      }
+    ],
+    "applications": [
+      "工业供电、变电站、电力用户",
+      "Industrial power, substations and utility users"
+    ],
+    "synergies": [
+      "可对接工业传感、数据采集、测控单元与电气试验，结合场站类型梳理配套需求。",
+      "Explore sensors, data acquisition, test services and controller integration."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "pmac",
+    "shortName": "派诺科技",
+    "fullName": "珠海派诺科技股份有限公司",
+    "labelEn": "Pilot",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.pmac.com.cn/",
+    "sources": [
+      "https://www.pmac.com.cn/",
+      "https://v6-file.globalso.com/upload/p/503/file/2024-08/smartpiems-energy-management-system-software-brochure-chinese.pdf#page=1",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "stockCode": "920375.BJ",
+    "founded": 2000,
+    "englishName": "Zhuhai Pilot Technology Co., Ltd.",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.bse.cn/disclosure/2026/2026-04-28/23fb43f52ff84329b5bd0884cc3b0cef.pdf#page=6",
+      "https://www.pmac.com.cn/",
+      "https://dataclouds.cninfo.com.cn/sjother2/bse_onmarket/2026/20260428/235ccc94e0f6411497f0255fac349d47.pdf#page=6"
+    ],
+    "industryRoles": {
+      "energy": {
+        "node": 5,
+        "focus": [
+          "智能计量 · 能碳管理 · 光储充",
+          "Metering · Energy management · Integrated power"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "派诺科技提供智能用电与能源数字化产品，从计量仪表和设备数据采集延伸到能碳管理、储能及充电。其产品可在同一用能场景下连接设备层、管理平台和能源服务。",
+        "Pilot links power metering and equipment data with energy and carbon management, storage and charging services."
+      ],
+      "products": [
+        "智能电力仪表、能碳平台、充电系统、能源算法",
+        "Smart meters, carbon management, charging systems and energy analytics"
+      ],
+      "local": [
+        "公司总部位于高新区科技创新海岸，业务可对接电力仪表、能碳平台和综合能源应用。",
+        "Headquarters are on the zone’s Innovation Coast, with contacts for instruments, platforms and energy services."
+      ],
+      "chain": [
+        "智能计量 · 能碳管理 · 光储充",
+        "Metering · Energy management · Integrated power"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "智能计量",
+          "Metering"
+        ],
+        "description": [
+          "电力仪表采集建筑与园区负荷数据。",
+          "Meters capture building and campus demand."
+        ]
+      },
+      {
+        "title": [
+          "能碳管理",
+          "Energy management"
+        ],
+        "description": [
+          "平台汇集用能数据，支持统计与节能分析。",
+          "Software consolidates consumption and analyses efficiency."
+        ]
+      },
+      {
+        "title": [
+          "光储充",
+          "Integrated power"
+        ],
+        "description": [
+          "充电和储能系统衔接分布式能源应用。",
+          "Charging and storage link to distributed generation."
+        ]
+      }
+    ],
+    "applications": [
+      "工业园区、公共建筑、充电设施",
+      "Industrial sites, buildings and charging facilities"
+    ],
+    "synergies": [
+      "可与微电网、能源软件和充电设备团队按计量边界探索负荷响应、数据接口与节能评估。",
+      "Explore flexible demand and efficiency evaluation with microgrid and software providers."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "kap",
+    "shortName": "开普检测",
+    "fullName": "珠海开普检测技术有限公司",
+    "labelEn": "KETOP",
+    "sectors": [
+      "energy"
+    ],
+    "website": "https://www.ketop.cn/news_detail2-174-160-467.html",
+    "sources": [
+      "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482666.PDF#page=13",
+      "https://static.cninfo.com.cn/finalpage/2024-05-14/1220051525.PDF#page=2",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3725/post_3725911.html"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "KETOP",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.ketop.cn/news_detail2-174-160-467.html"
+    ],
+    "industryRoles": {
+      "energy": {
+        "node": 6,
+        "focus": [
+          "配电网检测 · 保护与自动化 · 工业控制",
+          "Distribution testing · Protection and automation · Industrial controls"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "珠海开普是许昌开普检测研究院股份有限公司的全资子公司，为电力设备和工业控制产品提供第三方检测服务。它承担产业链的验证环节，服务于产品开发、型式试验和系统级测试需求。",
+        "Zhuhai KETOP, a subsidiary of Xuchang KETOP Testing Research Institute, provides independent testing for electrical equipment and industrial control systems."
+      ],
+      "products": [
+        "配电设备测试、继电保护检测、自动化系统验证、电气试验",
+        "Distribution tests, relay assessment, automation validation and electrical tests"
+      ],
+      "local": [
+        "珠海检测基地于2023年一季度投运，依托国家智能配电网自动化设备及系统质量检验检测中心开展业务。",
+        "The Zhuhai base began operations in Q1 2023 with the national smart distribution automation testing centre."
+      ],
+      "chain": [
+        "配电网检测 · 保护与自动化 · 工业控制",
+        "Distribution testing · Protection and automation · Industrial controls"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "配电网检测",
+          "Distribution testing"
+        ],
+        "description": [
+          "为配网设备与系统开展检测。",
+          "Tests distribution devices and systems."
+        ]
+      },
+      {
+        "title": [
+          "保护与自动化",
+          "Protection and automation"
+        ],
+        "description": [
+          "覆盖继电保护、自动化装置和相关系统。",
+          "Assesses protective relays and automation products."
+        ]
+      },
+      {
+        "title": [
+          "工业控制",
+          "Industrial controls"
+        ],
+        "description": [
+          "提供电子电器和工业智能控制产品的试验服务。",
+          "Tests electrical and industrial control products."
+        ]
+      }
+    ],
+    "applications": [
+      "电网装备、工业控制、电子电器",
+      "Grid equipment, controls and electronics"
+    ],
+    "synergies": [
+      "可与配电终端、储能设备和电气厂商核对试验标准、资质覆盖范围与样品排期。",
+      "Check standards, accredited scope and sample schedules with equipment manufacturers."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "agibot",
+    "shortName": "智元机器人",
+    "fullName": "智元创新（上海）科技股份有限公司",
+    "labelEn": "AgiBot",
+    "sectors": [
+      "ai"
+    ],
+    "website": "https://www.agibot.com/",
+    "sources": [
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3875835.html",
+      "https://static.cninfo.com.cn/finalpage/2025-11-12/1224799547.PDF#page=2",
+      "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf#page=26"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "founded": 2023,
+    "englishName": "AgiBot",
+    "localStatus": "platform",
+    "profileSources": [
+      "https://www.agibot.com/"
+    ],
+    "industryRoles": {
+      "ai": {
+        "node": 6,
+        "focus": [
+          "机器人本体 · 数据与模型 · 场景集成",
+          "Robot platforms · Data and models · Integration"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "智元机器人研发具身智能机器人本体和应用软件，产品包括远征、灵犀等系列。企业把机器人平台与数据采集、模型训练和场景应用相结合，在珠海的合作重点是应用创新和实训验证。",
+        "AgiBot develops embodied robots, including the A and X series, and links hardware to data collection, model training and real-world evaluation."
+      ],
+      "products": [
+        "远征系列、灵犀系列、具身数据、操作任务验证",
+        "A series, X series, embodied datasets and task validation"
+      ],
+      "local": [
+        "与高新区及珠海科技产业集团共建的珠海具身智能应用创新中心已启用。珠海记录的是平台合作，不计集团外地制造产能。",
+        "The local innovation centre is operating with the zone and Zhuhai Technology Industry Group. The partnership concerns applications rather than local manufacturing capacity."
+      ],
+      "chain": [
+        "机器人本体 · 数据与模型 · 场景集成",
+        "Robot platforms · Data and models · Integration"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "机器人本体",
+          "Robot platforms"
+        ],
+        "description": [
+          "远征与灵犀系列面向不同操作与交互场景。",
+          "A and X platforms address manipulation and interaction."
+        ]
+      },
+      {
+        "title": [
+          "数据与模型",
+          "Data and models"
+        ],
+        "description": [
+          "采集真实任务数据供模型训练与评估。",
+          "Real-world tasks supply training and evaluation data."
+        ]
+      },
+      {
+        "title": [
+          "场景集成",
+          "Integration"
+        ],
+        "description": [
+          "将本体、软件和末端工具用于场景试验。",
+          "Combines platforms, software and tools in trials."
+        ]
+      }
+    ],
+    "applications": [
+      "工业操作、公共服务、教育实训",
+      "Industrial tasks, public services and training"
+    ],
+    "synergies": [
+      "可对接灵巧手、力觉传感、任务数据采集与模型评测，先确定可复现的验证任务。",
+      "Explore grippers, force sensing and model benchmarks using reproducible tasks."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "naruida",
+    "shortName": "纳睿雷达",
+    "fullName": "广东纳睿雷达科技股份有限公司",
+    "labelEn": "Naruida",
+    "sectors": [
+      "air"
+    ],
+    "website": "https://www.naruida.com/",
+    "sources": [
+      "https://www.naruida.com/About.html",
+      "https://static.cninfo.com.cn/finalpage/2024-04-20/1219697171.PDF#page=3",
+      "https://www.jwview.cn/cj/2026/12-07/10744524.shtml"
+    ],
+    "logo": "assets/logos/naruida-white.svg",
+    "colorLogo": "assets/logos/naruida-color.svg",
+    "darkLogo": "assets/logos/naruida-white.svg",
+    "logoSource": "data/investments.json",
+    "stockCode": "688522.SH",
+    "founded": 2014,
+    "englishName": "Naruida",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.naruida.com/"
+    ],
+    "industryRoles": {
+      "air": {
+        "node": 1,
+        "focus": [
+          "气象观测 · 数据处理 · 应用服务",
+          "Weather observation · Data processing · Applications"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "纳睿雷达以全极化多功能有源相控阵雷达技术为基础，提供雷达整机、配套软件和数据应用产品。在民用低空经济图谱中重点关注气象观测与环境信息服务，作为跨领域感知技术资源。",
+        "Naruida develops dual-polarisation active phased-array radar, supporting software and data products. Civil aviation links centre on weather observations and environmental information."
+      ],
+      "products": [
+        "天气雷达、全极化技术、气象软件、观测数据产品",
+        "Weather radar, polarimetry, meteorological software and data products"
+      ],
+      "local": [
+        "上市公司披露办公地址为珠海唐家湾港乐路2号，实际低空气象项目按公开合同或项目文件另核。",
+        "The listed company reports 2 Gangle Road, Tangjiawan. Specific aviation weather projects require separate confirmation."
+      ],
+      "chain": [
+        "气象观测 · 数据处理 · 应用服务",
+        "Weather observation · Data processing · Applications"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "气象观测",
+          "Weather observation"
+        ],
+        "description": [
+          "天气雷达为气象业务提供观测数据。",
+          "Weather radar provides meteorological observations."
+        ]
+      },
+      {
+        "title": [
+          "数据处理",
+          "Data processing"
+        ],
+        "description": [
+          "配套软件形成气象信息产品。",
+          "Software converts observations into weather products."
+        ]
+      },
+      {
+        "title": [
+          "应用服务",
+          "Applications"
+        ],
+        "description": [
+          "气象数据服务可衔接城市及行业用户。",
+          "Weather services support municipal and sector users."
+        ]
+      }
+    ],
+    "applications": [
+      "气象、水文、城市公共服务",
+      "Weather, hydrology and public services"
+    ],
+    "synergies": [
+      "可探索公共气象数据与民用飞行服务平台的合规信息共享和应用验证。",
+      "Explore authorised weather data sharing with civil aviation services."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "lz",
+    "shortName": "览众创新",
+    "fullName": "珠海览众创新科技有限公司",
+    "labelEn": "Lanzhong",
+    "sectors": [
+      "air"
+    ],
+    "website": null,
+    "sources": [
+      "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/mpost_3740352.html",
+      "https://www.jwview.cn/cj/2026/12-07/10744524.shtml"
+    ],
+    "logo": null,
+    "colorLogo": null,
+    "englishName": "Lanzhong",
+    "localStatus": "local",
+    "profileSources": [
+      "https://www.zhuhai-hitech.gov.cn/gxxw/gxdt/content/post_3962382.html"
+    ],
+    "industryRoles": {
+      "air": {
+        "node": 5,
+        "focus": [
+          "微型整机 · 产品设计 · 应用展示",
+          "Micro aircraft · Design · Demonstration"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "览众创新聚焦微型共轴无人飞行器，在珠海高新区公开活动中展示旋蜂系列产品。小型化平台强调便携与操作体验，在低空图谱中作为微型整机研发资源，产品阶段按公开展出资料记录。",
+        "Lanzhong develops miniature coaxial drones. Its Xuanfeng products have appeared in zone coverage, with maturity described at the level of publicly demonstrated products."
+      ],
+      "products": [
+        "旋蜂 X、微型无人机、共轴平台、便携式整机",
+        "Xuanfeng X, micro drones, coaxial platforms and portable aircraft"
+      ],
+      "local": [
+        "珠海高新区报道列出珠海览众创新科技有限公司及展出机型，未据此推定本地量产规模或出货数量。",
+        "The zone names the Zhuhai company and its exhibited models. Local production volumes are unconfirmed."
+      ],
+      "chain": [
+        "微型整机 · 产品设计 · 应用展示",
+        "Micro aircraft · Design · Demonstration"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "微型整机",
+          "Micro aircraft"
+        ],
+        "description": [
+          "围绕轻便型飞行平台开发小型无人机。",
+          "Develops compact aircraft for civil users."
+        ]
+      },
+      {
+        "title": [
+          "产品设计",
+          "Design"
+        ],
+        "description": [
+          "旋蜂系列强调便携收纳和用户体验。",
+          "The Xuanfeng family emphasises portability and handling."
+        ]
+      },
+      {
+        "title": [
+          "应用展示",
+          "Demonstration"
+        ],
+        "description": [
+          "通过公开展会展示机型和民用应用。",
+          "Public exhibitions demonstrate aircraft and applications."
+        ]
+      }
+    ],
+    "applications": [
+      "消费体验、科普展示、民用装备",
+      "Consumer experiences, education and civil equipment"
+    ],
+    "synergies": [
+      "可对接工业设计、精密装配质量评估、展陈和民用产品体验验证。",
+      "Explore industrial design, assembly quality assessment and civil demonstrations."
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "autel",
+    "shortName": "道通智能",
+    "fullName": "深圳市道通智能航空技术股份有限公司",
+    "labelEn": "Autel",
+    "sectors": [
+      "air"
+    ],
+    "website": "https://www.autelrobotics.cn/",
+    "sources": [
+      "https://www.zhuhai-hitech.gov.cn/zcyz/tzgx/cgal/content/post_3951547.html",
+      "https://www.autelrobotics.cn/"
+    ],
+    "logo": "assets/logos/autel-white.svg",
+    "colorLogo": "assets/logos/autel-color.svg",
+    "darkLogo": "assets/logos/autel-white.svg",
+    "logoSource": "https://app.autelrobotics.cn/statics/cdn/guanwang/icons/index/cn-logo.svg",
+    "logoChecked": "2026-12-13",
+    "englishName": "Autel",
+    "localStatus": "signed",
+    "profileSources": [
+      "https://www.autelrobotics.cn/"
+    ],
+    "industryRoles": {
+      "air": {
+        "node": 6,
+        "focus": [
+          "航拍产品 · 行业无人机 · 配套应用",
+          "Aerial imaging · Enterprise drones · Applications"
+        ]
+      }
+    },
+    "profile": {
+      "business": [
+        "道通智能是一家总部位于深圳的民用无人机企业，产品覆盖航拍、工业无人机与行业应用系统。企业面向不同作业场景提供飞行平台和配套软件。高新区资源按华南总部基地签约阶段展示。",
+        "Shenzhen-based Autel develops civil aerial imaging and industrial drone platforms with supporting software. Its regional headquarters project is listed at the agreement stage."
+      ],
+      "products": [
+        "EVO 系列、行业无人机、航拍影像、任务软件",
+        "EVO series, enterprise aircraft, aerial imaging and task software"
+      ],
+      "local": [
+        "高新区与深圳市道通智能航空技术股份有限公司签署战略合作框架协议。华南总部基地建设及投产尚须后续披露。",
+        "The zone signed a strategic framework with Autel. Construction and commissioning of the regional headquarters await further disclosure."
+      ],
+      "chain": [
+        "航拍产品 · 行业无人机 · 配套应用",
+        "Aerial imaging · Enterprise drones · Applications"
+      ]
+    },
+    "businessSegments": [
+      {
+        "title": [
+          "航拍产品",
+          "Aerial imaging"
+        ],
+        "description": [
+          "EVO 系列覆盖民用影像应用。",
+          "The EVO family supports civil imagery."
+        ]
+      },
+      {
+        "title": [
+          "行业无人机",
+          "Enterprise drones"
+        ],
+        "description": [
+          "面向工业巡检和测绘提供民用飞行平台。",
+          "Enterprise platforms support inspections and surveys."
+        ]
+      },
+      {
+        "title": [
+          "配套应用",
+          "Applications"
+        ],
+        "description": [
+          "软件服务衔接行业作业和数据管理。",
+          "Applications link field work with data management."
+        ]
+      }
+    ],
+    "applications": [
+      "航拍、巡检、地理测绘",
+      "Imaging, inspection and mapping"
+    ],
+    "synergies": [
+      "可围绕项目需求洽谈研发载体、民用产品测试及行业应用合作，避免预设交付进度。",
+      "Explore premises, civil testing and sector partnerships as the project develops."
+    ],
+    "lastVerified": "2026-12-13"
   }
 ]
