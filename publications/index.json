@@ -1,5 +1,5 @@
 {
-  "digest": "30f38940f1466e7198b2e35d48d6b5c00b7b87272487f56ddbf7e0051385d97e",
+  "digest": "fd526dae6de40511f3d167c145d25383a1a6bcf54709c679bfdaa47ea8b8ad36",
   "version": "4.3.0",
   "generated": "2026-12-13",
   "verified": "2026-12-13",
@@ -7,19 +7,19 @@
   "files": {
     "full-zh-wide.pdf": {
       "pages": 54,
-      "size": 9003970
+      "size": 9028575
     },
     "full-zh-a4.pdf": {
       "pages": 54,
-      "size": 8990460
+      "size": 9014197
     },
     "full-en-wide.pdf": {
       "pages": 58,
-      "size": 6975348
+      "size": 6998112
     },
     "full-en-a4.pdf": {
       "pages": 58,
-      "size": 6960749
+      "size": 6982853
     },
     "ic-zh-wide.pdf": {
       "pages": 16,
