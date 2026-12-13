@@ -417,6 +417,10 @@
     one('#innovation .resource-context')?.replaceChildren(label(r.lab),document.createTextNode(' · '),label(r.scenario));
     one('#capital .resource-context')?.replaceChildren(label(names[sector]),document.createTextNode(' · '),label('可对接天使投资与产业基金，按阶段准备融资规模、资金用途和股权结构。|Discuss angel and industrial funds with a stage-specific funding target, use of proceeds and cap table.'));
   }
+  const emblems=all('.universities .campus-mark');
+  emblems.forEach(mark=>mark.onclick=()=>{
+    emblems.forEach(el=>el.setAttribute('aria-pressed',el===mark&&el.getAttribute('aria-pressed')!=='true'));
+  });
   ['innovation','capital'].forEach(id=>one('#'+id+' h2').after(node('p',{class:'resource-context'})));
   document.addEventListener('guide:sector',()=>{sSelect.value=sectorKeys[sector];filter();renderMatch();syncLocalMap()});
   document.addEventListener('guide:advice',()=>{
@@ -465,12 +469,6 @@
     sites.replaceChildren(...resources[sector].parks.map(i=>btn(facilities[i].name,()=>openPark(i))));
   }
   syncLocalMap();
-  one('.land-policy').onclick=()=>{
-    const ctrl=one('.px-nav [data-id=general]');
-    if(ctrl&&Policy.valid(policies).some(m=>m.doc.id==='land')){
-      ctrl.click();document.dispatchEvent(new CustomEvent('guide:policyrequest',{detail:'instalments'}));
-    }else one('a[href="#support"]').click();
-  };
   if(sharedSector()>=0){sSelect.value=sectorKeys[sector];syncLocalMap()}
   filter();renderMatch();
 
