@@ -294,12 +294,13 @@
     const card=node('article',{class:'park','data-filters':f.groups});
     if(i<3||i===4)card.append(node('img',{src:f.photos[0],alt:tr(f.name),loading:'lazy'}));
     else card.append(node('div',{class:'facility-area'},label(f.size)));
-    card.append(node('h3',{},label(f.name)),node('button',{'data-park':i,type:'button'},label('查看园区 ↗|View park ↗')),node('div',{class:'parkcopy'},node('p',{},label(f.focus))));
+    card.append(node('h3',{},label(f.name)),node('button',{'data-park':i,type:'button'},label('查看园区|View park'),uiArrow()),node('div',{class:'parkcopy'},node('p',{},label(f.focus))));
     grid.append(card);
   });
   const browse=node('div',{class:'park-browse'});
   for(const dir of [-1,1]){
-    const arrow=btn(dir===1?'下一组 →|Next →':'← 上一组|← Previous',()=>grid.scrollBy({left:dir*grid.clientWidth*.82,behavior:reduced.matches?'auto':'smooth'}));
+    const arrow=btn(dir===1?'下一组|Next':'上一组|Previous',()=>grid.scrollBy({left:dir*grid.clientWidth*.82,behavior:reduced.matches?'auto':'smooth'}));
+    if(dir===1)withArrow(arrow,'right');else arrow.prepend(uiArrow('left'),' ');
     browse.append(arrow);
   }
   one('#facility-filters').append(browse);
@@ -369,7 +370,7 @@
   document.addEventListener('guide:parkdetails',({detail:i})=>{
     const f=facilities[i],gallery=node('div',{class:'facility-gallery'});
     f.photos.forEach((src,j)=>gallery.append(node('figure',{},node('img',{src,alt:tr(f.captions[j]),tabindex:'0',role:'button'}),node('figcaption',{},label(f.captions[j])))));
-    panel.querySelector('h3').after(gallery,facilityFacts(i),node('a',{class:'operator',href:f.url,target:'_blank',rel:'noopener'},label('园区公开介绍与图集 ↗|Park profile and imagery ↗')));
+    panel.querySelector('h3').after(gallery,facilityFacts(i),node('a',{class:'operator',href:f.url,target:'_blank',rel:'noopener'},label('园区公开介绍与图集|Park profile and imagery'),uiArrow()));
   });
   let policies=[];
   guideData('policies').then(d=>{policies=d;renderMatch()}).catch(()=>{});

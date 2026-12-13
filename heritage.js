@@ -53,12 +53,12 @@
     for(const cat of ['people','events','places','venues']){
       if(cat===item.category)continue;
       for(const row of db[cat].filter(x=>related(item,x)).slice(0,3))
-        connections.append(action(t(row.name)+' ↗',()=>show(row)));
+        connections.append(withArrow(action(t(row.name),()=>show(row))));
     }
-    if(item.archiveURL)connections.append(link(item.archiveURL,words('查阅人物档案 ↗','Open archive ↗')));panel.append(connections);
+    if(item.archiveURL)connections.append(withArrow(link(item.archiveURL,words('查阅人物档案','Open archive'))));panel.append(connections);
     if(['places','venues'].includes(item.category)){
       const query=item.id==='home'?'唐绍仪故居':item.name[0];
-      panel.append(link('https://uri.amap.com/search?keyword='+encodeURIComponent('珠海市 '+query)+'&city=珠海&callnative=0',words('在高德地图中查找 ↗','Find on Amap ↗')));
+      panel.append(withArrow(link('https://uri.amap.com/search?keyword='+encodeURIComponent('珠海市 '+query)+'&city=珠海&callnative=0',words('在高德地图中查找','Find on Amap'))));
     }
     panel.append(action(words('返回图鉴','Back to collection'),closeSheet,'archive-back'));
   }
@@ -70,7 +70,7 @@
     else if(key)box.append(picture(key));
     else box.append(make('div','archive-type',t(item.name)));
     const title=item.id==='today'?words('开放求新，崇文重教。','Openness, learning and discovery.'):t(item.name);
-    copy.append(make('small','',t(item.time)+'   /   '+t(item.place)),action(title+'  ↗',()=>show(item)),make('p','',item.id==='today'?words('从近代实业先驱，到今天的科技创新。','From industrial pioneers to the innovators of today.'):t(item.summary)));
+    copy.append(make('small','',t(item.time)+'   /   '+t(item.place)),withArrow(action(title,()=>show(item))),make('p','',item.id==='today'?words('从近代实业先驱，到今天的科技创新。','From industrial pioneers to the innovators of today.'):t(item.summary)));
     if(topic==='events')for(const id of item.relatedPeople){
       const p=db.people.find(x=>x.id===id);if(p)copy.append(action(t(p.name),()=>show(p),'person-link'));
     }
@@ -111,9 +111,10 @@
     const bar=make('div','archive-nav');
     const move=dir=>track.scrollBy({left:dir*track.clientWidth*.75,behavior:reduced.matches?'auto':'smooth'});
     bar.append(make('span','',topic==='living'?words('活着的文化  /  LIVING HERITAGE','LIVING HERITAGE'):t(labels[topic])+'   /   '+db[topic].length));
-    if(topic==='events')bar.append(action(words('探索人物 ↗','People ↗'),()=>select('people')),action(words('文化地标 ↗','Landmarks ↗'),()=>select('places')));
+    if(topic==='events')bar.append(withArrow(action(words('探索人物','People'),()=>select('people'))),withArrow(action(words('文化地标','Landmarks'),()=>select('places'))));
     for(const dir of [-1,1]){
-      const b=action(dir===1?'→':'←',()=>move(dir),'track-move');
+      const b=action('',()=>move(dir),'track-move');
+      b.append(uiArrow(dir===1?'right':'left'));
       b.setAttribute('aria-label',dir===1?words('下一组','Next group'):words('上一组','Previous group'));bar.append(b)
     }
     for(const [index,row] of db[topic].entries()){

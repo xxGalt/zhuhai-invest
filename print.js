@@ -7,6 +7,7 @@ const mode=query.get('mode'), special=mode==='sector', single=mode==='current',d
 const t=(z,e)=>Array.isArray(z)?z[+en]:e===undefined?z.split('|')[+en]:en?e:z;
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const photo=(path,cls='')=>'<img class="'+cls+'" src="'+esc(path)+'" alt="">';
+const linkArrow='<svg class="ui-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>';
 const base='https://xxgalt.github.io/zhuhai-invest/guide.html';
 const chunk=(arr,n,cb)=>{
  let i=0;
@@ -40,7 +41,7 @@ async function build(){
  document.title=(special?names[idx]:single&&active>1?title(active):t('珠海高新区招商画册','Invest in Zhuhai'))+' · 4.4';
  function page(n,heading,content,cls='',id=key){
    const el=document.createElement('section');el.className='page ch'+n+' '+cls;el.dataset.chapter=n;
-   el.innerHTML='<header><b>'+num(n)+' / 13</b><span>'+esc($('.folio',sections[n-1]).textContent.replace(/\d+\s*\/\s*13/,'').trim())+'</span><i></i> ZHUHAI　·　4.4</header><div class="body"><h1>'+esc(heading)+'</h1>'+content+'</div><footer><a href="'+link(n,id)+'">ZHUHAI HIGH-TECH ZONE　↗</a><span>'+t('数据核验','Data review')+' 2026.12.13　 /　'+t('生成','Published')+' '+day+'</span><strong></strong></footer>';
+   el.innerHTML='<header><b>'+num(n)+' / 13</b><span>'+esc($('.folio',sections[n-1]).textContent.replace(/\d+\s*\/\s*13/,'').trim())+'</span><i></i> ZHUHAI　·　4.4</header><div class="body"><h1>'+esc(heading)+'</h1>'+content+'</div><footer><a href="'+link(n,id)+'">ZHUHAI HIGH-TECH ZONE　'+linkArrow+'</a><span>'+t('数据核验','Data review')+' 2026.12.13　 /　'+t('生成','Published')+' '+day+'</span><strong></strong></footer>';
    for(const im of many('img',el)){im.removeAttribute('loading');im.removeAttribute('srcset')}
    many('.brand-colour, .contact-actions, .contact-qr span, .ctas, .map-controls, .archive-back',el).forEach(x=>x.remove());
    many('button',el).forEach(b=>{const span=document.createElement('div');span.className=b.className;span.append(...b.childNodes);b.replaceWith(span)});
@@ -50,11 +51,11 @@ async function build(){
  if(include(1))page(1,special?names[idx]:t('珠海高新区','Zhuhai High-Tech Zone'),'<p class="deck">'+t('珠海国家高新区　 /　','Zhuhai National High-Tech Zone　 /　')+(special?t('专项产业指南','Industry guide'):t('投资指南','Investment guide'))+'</p>'+photo('assets/coastline-2048.webp','panorama')+'<p class="edition">INDUSTRIAL INTELLIGENCE & COMPANY PROFILES EDITION</p>','cover');
  if(include(2))page(2,title(2),html('#overview .split')+html('#overview .why'));
  if(include(3))page(3,title(3),html('.bay-report'));
- if(include(4))page(4,title(4),'<div class="pair"><div><strong class="big">3+3+1</strong>'+html('#industry .split p')+photo('assets/industry.webp')+'</div><div>'+names.slice(0,7).map((name,i)=>'<a class="entry" href="'+link(5,keys[i])+'">'+num(i+1)+'　'+name+' ↗</a>').join('')+'</div></div>');
+ if(include(4))page(4,title(4),'<div class="pair"><div><strong class="big">3+3+1</strong>'+html('#industry .split p')+photo('assets/industry.webp')+'</div><div>'+names.slice(0,7).map((name,i)=>'<a class="entry" href="'+link(5,keys[i])+'">'+num(i+1)+'　'+name+' '+linkArrow+'</a>').join('')+'</div></div>');
  if(include(5))sectors.forEach((s,i)=>{
     if((special||single)&&i!==idx)return;
     w.selectSector(i,false);
-    const links=[6,7,10,13].map(n=>'<a href="'+link(n,keys[i])+'">'+title(n)+' ↗</a>').join('　');
+    const links=[6,7,10,13].map(n=>'<a href="'+link(n,keys[i])+'">'+title(n)+' '+linkArrow+'</a>').join('　');
     page(5,names[i],html('p',s)+html('.metrics',s)+html('.sector-map',s)+html('.record',s)+'<div class="refs">'+links+'</div>','industry',keys[i]);
     if(!single){
       const entries=many('.brand-trigger',s).map(b=>companies.find(c=>c.id===b.dataset.enterprise));
@@ -74,7 +75,7 @@ async function build(){
  }
  if(include(7)){
    let filtered=parks.filter((p,i)=>special?p.sectors.includes(key):!single||!query.get('parks')||query.get('parks').split(',').includes(String(i)));
-   chunk(filtered,3,rows=>page(7,title(7),'<div class="parks count'+rows.length+'">'+rows.map(p=>'<article>'+(p.photos[0]?photo(p.photos[0]):'<div class="area">'+t(p.size)+'</div>')+'<h3><a href="'+esc(p.url)+'">'+t(p.name)+' ↗</a></h3><b>'+t(p.focus)+'</b><p>'+t(p.address)+'</p><p>'+t(p.size)+'</p><p>'+t(p.spec)+'</p><p>'+t(p.status)+'</p></article>').join('')+'</div><p>'+t('面积含不同分期及子载体，不累加。可用面积、承重、供电和交期须按单元确认。','Areas overlap. Check availability, load limits, power and handover for each unit.')+'</p>'))
+   chunk(filtered,3,rows=>page(7,title(7),'<div class="parks count'+rows.length+'">'+rows.map(p=>'<article>'+(p.photos[0]?photo(p.photos[0]):'<div class="area">'+t(p.size)+'</div>')+'<h3><a href="'+esc(p.url)+'">'+t(p.name)+' '+linkArrow+'</a></h3><b>'+t(p.focus)+'</b><p>'+t(p.address)+'</p><p>'+t(p.size)+'</p><p>'+t(p.spec)+'</p><p>'+t(p.status)+'</p></article>').join('')+'</div><p>'+t('面积含不同分期及子载体，不累加。可用面积、承重、供电和交期须按单元确认。','Areas overlap. Check availability, load limits, power and handover for each unit.')+'</p>'))
  }
  if(include(8)){
    const terms=valid.filter(m=>['instalments','schedule'].includes(m.id));
@@ -118,7 +119,7 @@ async function build(){
      chunk(rows,id==='people'?4:3,items=>page(12,t(label),'<div class="archive '+id+' count'+items.length+'">'+items.map(x=>'<article>'+(x.image?art(x.image):'<div class="year">'+t(x.time)+'</div>')+'<h3>'+t(x.name)+'</h3><small>'+t(x.place)+'</small><p>'+t(x.summary)+'</p></article>').join('')+'</div>','history'))
    }
  }
- if(include(13))page(13,title(13),html('.contact-card')+'<a class="entry" href="'+base+'">xxgalt.github.io/zhuhai-invest　↗</a>');
+ if(include(13))page(13,title(13),html('.contact-card')+'<a class="entry" href="'+base+'">xxgalt.github.io/zhuhai-invest　'+linkArrow+'</a>');
  iframe.remove();
  if(!root.children.length)throw Error('No content');
  await Promise.all(many('main img',document).map(async im=>{try{await im.decode()}catch{throw Error('Image '+im.src)}}));

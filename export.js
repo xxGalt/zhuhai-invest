@@ -22,7 +22,8 @@ function showExport(mode='current'){
   group('lang',words('画册语言','Language'),{zh:'简体中文',en:'English'});
   group('format',words('页面规格','Format'),{wide:words('16:9 数字画册','16:9 digital'),a4:words('A4 横版','A4 landscape')});
   const status=make('p');status.role='status';
-  const download=make('a',words('下载 PDF ↓','Download PDF ↓')),preview=make('a',words('预览并保存为 PDF ↗','Preview & save as PDF ↗'));
+  const download=make('a',words('下载 PDF','Download PDF')),preview=make('a',words('预览并保存为 PDF','Preview & save as PDF'));
+  withArrow(download,'down');withArrow(preview);
   preview.target='_blank';preview.rel='noopener';
   const retry=make('button',words('重新加载','Retry'));
   let index,failed=false;
@@ -46,7 +47,8 @@ function showExport(mode='current'){
     const ready=!custom&&index?.version===release&&index.files[name]&&(!index.validThrough||index.validThrough>=Policy.today());
     download.hidden=!ready;
     if(ready){download.href='publications/'+name+'?v='+index.generated;download.download=name}
-    status.textContent=custom?words('打开预览，选择打印 → 存储为 PDF。','Open preview, then choose Print → Save as PDF.'):ready?index.generated+' · '+index.files[name].pages+words(' 页',' pages'):failed||index?words('下载版本暂不可用，请使用预览保存。','Use the preview to save this edition.'):words('正在检查画册…','Checking edition…');
+    if(custom)status.replaceChildren(words('打开预览，选择打印 ','Open preview, then choose Print '),uiArrow('right'),words(' 存储为 PDF。',' Save as PDF.'));
+    else status.textContent=ready?index.generated+' · '+index.files[name].pages+words(' 页',' pages'):failed||index?words('下载版本暂不可用，请使用预览保存。','Use the preview to save this edition.'):words('正在检查画册…','Checking edition…');
   }
   retry.onclick=init;box.showModal();init();
   document.dispatchEvent(new Event('guide:controls'));

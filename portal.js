@@ -1,6 +1,15 @@
 'use strict';
 const one = (selector, root = document) => root.querySelector(selector);
 const all = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+function uiArrow(direction=''){
+  const icon=one('#home .round .ui-arrow').cloneNode(true);
+  if(direction)icon.classList.add(direction);
+  return icon;
+}
+function withArrow(el,direction=''){
+  el.append(' ',uiArrow(direction));
+  return el;
+}
 const main = one('main');
 const release=new URL(document.currentScript.src).searchParams.get('v');
 const datasets=new Map();

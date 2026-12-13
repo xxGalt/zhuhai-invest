@@ -108,17 +108,30 @@
 }
 @media (prefers-reduced-motion:reduce){.universities .campus-mark img{transition:none}}
 .research-stats :is(i,strong){font:inherit}
-@media screen and (max-width:720px){
-  .universities{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .universities article{display:block}
-  .universities .campus-mark{display:block;margin-bottom:6px}
-  #home .coverfoot .round{
-    flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;font-size:0;color:#f0f6fd;
+svg.ui-arrow,#land .mapart small svg.ui-arrow{display:inline-block;position:static;vertical-align:-.1em;width:1em;height:1em;fill:none;stroke:currentColor;pointer-events:none}
+.mapart svg.ui-arrow>path{fill:none;stroke:currentColor;stroke-width:1.65}
+.ui-arrow.north{transform:rotate(-45deg)}
+.ui-arrow.right{transform:rotate(45deg)}
+.ui-arrow.down{transform:rotate(135deg)}
+.ui-arrow.left{transform:rotate(-135deg)}
+@media screen{
+  #home .coverfoot .round,.indexlist i,.archive-nav .track-move{
+    position:relative;display:grid;place-items:center;flex:none;padding:0;background:none;color:#f0f6fd
+  }
+  .indexlist i{width:30px;height:1em;align-self:center}
+  #home .coverfoot .round::before,.indexlist i::before,.archive-nav .track-move::before{
+    content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:30px;height:30px;box-sizing:border-box;border-radius:50%;pointer-events:none;
     border:1px solid #dfedff4d;background:linear-gradient(145deg,#f2f9ff26,#d6eaff08 60%,#ceeaff10),#12243850;
     box-shadow:inset 0 1px 1px #ffffff35,inset 0 -1px 3px #c6e7ff14,0 4px 12px #0002;
     -webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2)
   }
-  #home .coverfoot .round::before{content:"";width:20px;height:20px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0f6fd' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19 19 5M6 5h13v13'/%3E%3C/svg%3E")}
+  .round svg.ui-arrow,.indexlist i svg.ui-arrow,.track-move svg.ui-arrow{position:relative;width:16px;height:16px}
+}
+@media screen and (max-width:720px){
+  #home .coverfoot .round{width:44px;height:44px}
+  .universities{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .universities article{display:block}
+  .universities .campus-mark{display:block;margin-bottom:6px}
   .research-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;padding:10px 0 20px}
   .research-stats time{grid-column:1/-1;letter-spacing:.1em;font-size:12px}
   .research-stats i{display:none}
