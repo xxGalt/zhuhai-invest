@@ -58,7 +58,7 @@ await page.evaluate(async()=>{
   one('.compare-options input:not(:checked)').click()
   if(all('.comparison tr:first-child th').length!==4)throw Error('compare')
   showExport('full');one('#pdf-options').close()
-  navigate(11,{instant:true})
+  navigate(11,{instant:true});await window.heritageReady
   if(!one('#exhibit').children.length)throw Error('heritage')
   for(const tab of all('#heritage-tabs button'))tab.click()
   navigate(4,{instant:true})

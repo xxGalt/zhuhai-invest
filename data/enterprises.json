@@ -3235,8 +3235,8 @@
         "Package design · Wafer-level integration · Validation"
       ],
       "local": [
-        "2026年12月在珠海高新区发布九重异构平台 2.0 技术路线图和二期规划。规划内容与现阶段可交付服务分别核对。",
-        "In December 2026 the company presented the Jiuchong 2.0 roadmap and Phase II plans in the zone. Delivery scope requires separate confirmation."
+        "珠海高新区的12英寸晶圆级 TSV 立体集成项目已于2024年通线投产。2026年12月发布的九重异构平台 2.0 路线图及二期扩产规划，均未计入现有产能。",
+        "The 12-inch wafer-level TSV integration line in the zone began production in 2024. The Jiuchong 2.0 roadmap and Phase II expansion announced in December 2026 are excluded from present capacity."
       ]
     },
     "sources": [
@@ -3246,11 +3246,12 @@
     "lastChecked": "2026-12-13",
     "labelEn": "Tiancheng",
     "englishName": "Tiancheng",
-    "localStatus": "project",
+    "localStatus": "local",
     "profileSources": [
       "https://www.zhuhai.gov.cn/sjb/xw/yw/content/post_3966185.html",
       "https://exhibitors.semi-e.com/jtycn/zs2311.html",
-      "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d"
+      "https://www.zhsme.org.cn/news/getNewsByNewsId?newsId=b6788817-28db-468e-8acb-48501108277d",
+      "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3729433.html"
     ],
     "industryRoles": {
       "ic": {
@@ -3301,7 +3302,7 @@
       "重点可对接键合材料、基板、量测设备与先进封装测试，按样品和验证阶段讨论导入。",
       "Explore bonding materials, substrates, metrology and advanced package testing by sample stage."
     ],
-    "lastVerified": "2026-12-13"
+    "lastVerified": "2026-12-14"
   },
   {
     "id": "zhir",
@@ -3503,7 +3504,10 @@
     "founded": 2015,
     "englishName": "Chengfeng",
     "localStatus": "local",
-    "profileSources": [],
+    "profileSources": [
+      "https://www.zhuhai-hitech.gov.cn/gxxw/mtkt/content/post_3964662.html",
+      "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3879/post_3879171.html"
+    ],
     "industryRoles": {
       "ic": {
         "node": 2,
@@ -3523,8 +3527,8 @@
         "CFY501, DUV mask inspection, microscopy and pattern analysis"
       ],
       "local": [
-        "珠海企业在高新区产业活动中公开发布深紫外掩模版图形缺陷检测设备，发布信息不代表具体客户采购。",
-        "The Zhuhai company publicly introduced its DUV mask inspection tools. Customer orders are outside the announcement’s scope."
+        "珠海诚锋电子科技有限公司在高新区发布 CFY501 深紫外掩模版缺陷检测设备，用于检查芯片制造所用掩模版上的图形缺陷。",
+        "Zhuhai Chengfeng unveiled the CFY501 in the high-tech zone. It uses deep ultraviolet light to inspect pattern defects on semiconductor photomasks."
       ],
       "chain": [
         "光学成像 · 缺陷检测 · 检测设备",
@@ -3571,7 +3575,7 @@
       "可协调本地掩模版团队开展样片测试，并评估精密光学、运动平台与数据分析配套。",
       "Explore mask sample tests, precision optics, stages and analysis software."
     ],
-    "lastVerified": "2026-12-13"
+    "lastVerified": "2026-12-14"
   },
   {
     "id": "vergiga",
@@ -3592,7 +3596,8 @@
     "englishName": "Vergiga",
     "localStatus": "project",
     "profileSources": [
-      "https://vergiga.com/"
+      "https://vergiga.com/",
+      "https://ssthjj.zhuhai.gov.cn/attachment/0/444/444619/3946989.pdf#page=1"
     ],
     "industryRoles": {
       "ic": {
@@ -3613,8 +3618,8 @@
         "MOSFETs, IGBTs, WLCSP and wafer-level testing"
       ],
       "local": [
-        "珠海主体位于唐家湾金园二路333号。2026年改扩建环评批复涉及8英寸 WLCSP 工艺调整，改造进度另核。",
-        "The 2026 environmental approval for 333 Jinyuan 2nd Road covers changes to 8-inch WLCSP processing. Completion is unconfirmed."
+        "珠海主体位于唐家湾金园二路333号，业务涉及功率器件封装。8英寸晶圆级芯片尺寸封装（WLCSP）工艺调整于2026年取得改扩建环评批复，新增产能和投产时间尚待确认。",
+        "The Zhuhai site at 333 Jinyuan 2nd Road works on power device packaging. The 2026 environmental approval covers changes to 8-inch wafer-level chip-scale packaging (WLCSP). Added capacity and commissioning dates remain unconfirmed."
       ],
       "chain": [
         "功率开关 · 功率控制 · 封装工艺",
@@ -3661,7 +3666,7 @@
       "可对接封装耗材、电气测试及可靠性评价，核对具体产品与珠海产线的工艺匹配。",
       "Explore packaging consumables and electrical qualification against the local process scope."
     ],
-    "lastVerified": "2026-12-13"
+    "lastVerified": "2026-12-14"
   },
   {
     "id": "vlink",
@@ -4046,8 +4051,8 @@
       "https://www.zhuhai-hitech.gov.cn/attachment/0/418/418173/3848208.pdf#page=1",
       "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3698/post_3698926.html?jump=true"
     ],
-    "logo": null,
-    "colorLogo": null,
+    "logo": "assets/logos/dongxin-white.svg",
+    "colorLogo": "assets/logos/dongxin-color.svg",
     "englishName": "Dongxin",
     "localStatus": "local",
     "profileSources": [
@@ -4120,7 +4125,11 @@
       "可对接数据治理、行业模型测评与算力适配，明确营销数据授权和试点范围。",
       "Explore data governance and model evaluation within authorised marketing pilots."
     ],
-    "lastVerified": "2026-12-13"
+    "lastVerified": "2026-12-13",
+    "darkLogo": "assets/logos/dongxin-white.svg",
+    "logoSource": "https://www.donson.com.cn/static/modules/cms/images/logo.svg",
+    "logoChecked": "2026-12-14",
+    "rights": "企业官方标识，商标权属原权利人，仅用于识别。"
   },
   {
     "id": "sfsy",
@@ -4228,8 +4237,8 @@
       "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3928/post_3928712.html",
       "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3895/post_3895851.html"
     ],
-    "logo": null,
-    "colorLogo": null,
+    "logo": "assets/logos/kortrong-white.png",
+    "colorLogo": "assets/logos/kortrong-color.png",
     "englishName": "Kortrong",
     "localStatus": "local",
     "profileSources": [
@@ -4303,7 +4312,11 @@
       "可匹配液冷、变流器、监测及系统测试企业，围绕项目负荷和验收标准组织验证。",
       "Explore cooling, converters, monitoring and testing against project load profiles."
     ],
-    "lastVerified": "2026-12-13"
+    "lastVerified": "2026-12-13",
+    "darkLogo": "assets/logos/kortrong-white.png",
+    "logoSource": "https://www.kortrong.com/Template/Home/img/logo-c.png",
+    "logoChecked": "2026-12-14",
+    "rights": "企业官方标识，商标权属原权利人，仅用于识别。"
   },
   {
     "id": "enpower",
@@ -4777,8 +4790,8 @@
       "https://static.cninfo.com.cn/finalpage/2025-11-12/1224799547.PDF#page=2",
       "https://cms-tos.agibot.com/manuals/20261029/20261112/AGIBOT-Product-Brochure-ZH-20261029-16f7592ab69b.pdf#page=26"
     ],
-    "logo": null,
-    "colorLogo": null,
+    "logo": "assets/logos/agibot-white.png",
+    "colorLogo": "assets/logos/agibot-color.png",
     "founded": 2023,
     "englishName": "AgiBot",
     "localStatus": "platform",
@@ -4852,7 +4865,11 @@
       "可对接灵巧手、力觉传感、任务数据采集与模型评测，先确定可复现的验证任务。",
       "Explore grippers, force sensing and model benchmarks using reproducible tasks."
     ],
-    "lastVerified": "2026-12-13"
+    "lastVerified": "2026-12-13",
+    "darkLogo": "assets/logos/agibot-white.png",
+    "logoSource": "https://www.agibot.com/logo-en-reference-color.png",
+    "logoChecked": "2026-12-14",
+    "rights": "企业官方标识，商标权属原权利人，仅用于识别。"
   },
   {
     "id": "naruida",

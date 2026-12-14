@@ -38,8 +38,13 @@
         const mark=el('span',{class:'brand-mark-slot'}),pic=el('img',{src:item.darkLogo||item.logo,alt:'',decoding:'async',loading:'lazy'});
         pic.onerror=()=>{mark.remove();cell.classList.add('brand-text')}; mark.append(pic);
         if(item.darkLogo && item.colorLogo && item.colorLogo!==item.darkLogo){
-          const colour=el('img',{src:item.colorLogo,alt:'',class:'brand-colour',decoding:'async',loading:'lazy'});
-          colour.onload=()=>mark.classList.add('has-colour');mark.append(colour);
+          const reveal=()=>{
+            if(mark.children.length>1)return;
+            const colour=el('img',{alt:'',class:'brand-colour',decoding:'async'});
+            colour.onload=()=>mark.classList.add('has-colour');
+            mark.append(colour);colour.src=item.colorLogo;
+          };
+          for(const event of ['pointerenter','focusin','click'])cell.addEventListener(event,reveal,{once:true});
         }
         cell.append(mark);
       }else cell.className='brand-text';
@@ -276,7 +281,7 @@
         const b=button(t(profile[0]),()=>{
           sector=id;level=stage=topic=revenue='';
           if(id!=='general'&&typeof selectSector==='function')selectSector(rosterOrder.indexOf(id));
-          else if(id==='general'){const link=new URL(location.href);link.searchParams.set('policy','general');history.replaceState(null,'',link)}
+          else if(id==='general'){const link=new URL(location.href);link.searchParams.set('policy','general');if(!offline)history.replaceState(null,'',link)}
           render();document.dispatchEvent(new Event('guide:context'));
           const target=shell.querySelector('[aria-pressed="true"]');target.focus({preventScroll:true});
           if(nav.clientWidth<nav.scrollWidth)target.scrollIntoView({block:'nearest',inline:'nearest'});
@@ -408,6 +413,12 @@
     addEventListener('pageshow',refresh);document.addEventListener('visibilitychange',refresh);
   }
   dataFile('policies').then(mountPolicies).catch(e=>console.warn('Policy explorer:',e.message));
-  window.atlasReady=Promise.all(['enterprises','industry-chains','industry-metrics'].map(dataFile)).then(mountCharts);
-  window.atlasReady.catch(e=>console.warn('Industrial atlas:',e.message));
+  function ensureAtlas(){
+    if(!window.atlasReady){
+      window.atlasReady=Promise.all(['enterprises','industry-chains','industry-metrics'].map(dataFile)).then(mountCharts);
+      window.atlasReady.catch(e=>console.warn('Industrial atlas:',e.message));
+    }
+  }
+  nearChapter('ecosystem').then(ensureAtlas);
+  document.addEventListener('guide:visit',ensureAtlas);
 })();

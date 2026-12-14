@@ -10,7 +10,7 @@ const browser=await chromium.launch()
 const generated=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date())
 const docs=JSON.parse(fs.readFileSync('data/policies.json'))
 const dates=docs.flatMap(d=>[d,...d.measures]).flatMap(x=>[x.effectiveTo,...[x.effectiveFrom,x.repealedOn,x.suspendedOn].filter(Boolean).map(d=>new Date(Date.parse(d)-86400000).toISOString().slice(0,10))]).filter(d=>d>=generated).sort()
-const index={digest:process.env.INPUT_DIGEST,version:'4.4.0',generated,verified:'2026-12-13',validThrough:dates[0],files:{}}
+const index={digest:process.env.INPUT_DIGEST,version:'4.4.2',generated,verified:'2026-12-13',validThrough:dates[0],files:{}}
 const cache=new Map()
 const origin='http://127.0.0.1:8099/'
 const page=await browser.newPage({viewport:{width:1560,height:960}})

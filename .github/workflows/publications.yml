@@ -28,7 +28,7 @@ jobs:
       - name: Check content and policy calendar
         id: edition
         run: |
-          digest=$(git ls-files -s -- '*.html' '*.css' '*.js' '*.mjs' '*.svg' 'assets/**' 'data/**' | sha256sum | cut -d' ' -f1)
+          digest=$(git ls-files -s -- '*.html' '*.css' '*.js' '*.mjs' '*.svg' 'assets/**' ':(exclude)publications/**' 'data/**' | sha256sum | cut -d' ' -f1)
           echo "digest=$digest" >> "$GITHUB_OUTPUT"
           if [[ "${{ github.event_name }}" != workflow_dispatch ]] && [[ -f publications/index.json ]] && node -e 'const i=require("./publications/index.json");process.exit(i.digest===process.argv[1] && (!i.validThrough||i.validThrough>=process.argv[2])?0:1)' "$digest" "$(TZ=Asia/Shanghai date +%F)"; then
             echo "cached=yes" >> "$GITHUB_OUTPUT"
@@ -45,7 +45,7 @@ jobs:
           done
           cmp publications/index.json /tmp/manifest
           curl -fsSL "$site/guide.html?build=$GITHUB_SHA" -o /tmp/live
-          grep -q 'export.js?v=4.3.0' /tmp/live
+          grep -q 'export.js?v=4.4.2' /tmp/live
           for name in full-zh-wide full-en-a4 ic-zh-wide air-en-wide; do
             curl -fsSL --retry 2 "$site/publications/$name.pdf?build=$GITHUB_SHA" -o /tmp/book
             cmp "publications/$name.pdf" /tmp/book
@@ -55,7 +55,7 @@ jobs:
         run: |
           sudo apt-get update -qq >/dev/null
           sudo apt-get install -y fonts-noto-cjk poppler-utils webp imagemagick
-          npm install --no-save playwright@1.56.1
+          npm install --no-save playwright@1.56.1 qrcode-generator@1.4.4
           npx playwright install chromium
       - if: steps.edition.outputs.cached != 'yes'
         env:
@@ -65,6 +65,7 @@ jobs:
           python3 -m http.server 8099 --bind 127.0.0.1 >/tmp/http.log 2>&1 &
           node scripts/publish.mjs
           node scripts/visual.mjs
+          node scripts/offline.mjs
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/heritage publications

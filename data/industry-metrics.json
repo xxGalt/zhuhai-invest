@@ -63,7 +63,7 @@
   ],
   "optics": [
     {
-      "period": "4.3.1",
+      "period": "2025",
       "value": [
         "1平方公里",
         "1km²"
@@ -73,10 +73,9 @@
         "Compound semiconductor core"
       ],
       "sources": [
-        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3832/post_3832669.html"
       ],
-      "lastVerified": null,
-      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+      "lastVerified": "2026-12-14"
     },
     {
       "period": "2026-11",
@@ -376,10 +375,9 @@
         "2025 · value chain firms"
       ],
       "sources": [
-        "https://github.com/xxGalt/zhuhai-invest/blob/4d79f26cc54174f3c6f1e26a1e517e40ba2405f4/guide.html#L276-L574"
+        "https://www.zhuhai-hitech.gov.cn/zhgxkcj/gkmlpt/content/3/3849/post_3849176.html"
       ],
-      "lastVerified": null,
-      "basis": "4.3.1 · 原招商资料沿用，未重新查证"
+      "lastVerified": "2026-12-14"
     },
     {
       "period": "2026-11",

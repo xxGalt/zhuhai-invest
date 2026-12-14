@@ -28,7 +28,7 @@ async function build(){
  const loaded=new Promise(r=>iframe.onload=r);document.body.append(iframe);await loaded;
  const w=iframe.contentWindow,d=iframe.contentDocument,$=(sel,ctx=d)=>ctx.querySelector(sel),many=(sel,ctx=d)=>[...ctx.querySelectorAll(sel)];
  const [docs,inv,h,companies]=await Promise.all(['policies','investments','heritage','enterprises'].map(n=>w.guideData(n)));
- await w.atlasReady;
+ await Promise.all([w.atlasReady,w.heritageReady]);
  const valid=Policy.valid(docs,day),parks=w.parkCatalog;
  const sections=many('main>section'),active=sections.findIndex(s=>s.id===query.get('chapter'))+1||1;
  const include=n=>single?active===n:!special||[1,2,3,5,6,7,9,10,13].includes(n);
@@ -38,10 +38,10 @@ async function build(){
  const title=n=>$('h2',sections[n-1])?.textContent.trim();
  const num=n=>String(n).padStart(2,'0');
  const link=(n,id=key)=>base+'?lang='+(en?'en':'zh')+'&sector='+id+(id==='general'?'&policy=general':'')+'#'+sections[n-1].id;
- document.title=(special?names[idx]:single&&active>1?title(active):t('珠海高新区招商画册','Invest in Zhuhai'))+' · 4.4';
+ document.title=(special?names[idx]:single&&active>1?title(active):t('珠海高新区招商画册','Invest in Zhuhai'))+' · 4.4.2';
  function page(n,heading,content,cls='',id=key){
    const el=document.createElement('section');el.className='page ch'+n+' '+cls;el.dataset.chapter=n;
-   el.innerHTML='<header><b>'+num(n)+' / 13</b><span>'+esc($('.folio',sections[n-1]).textContent.replace(/\d+\s*\/\s*13/,'').trim())+'</span><i></i> ZHUHAI　·　4.4</header><div class="body"><h1>'+esc(heading)+'</h1>'+content+'</div><footer><a href="'+link(n,id)+'">ZHUHAI HIGH-TECH ZONE　'+linkArrow+'</a><span>'+t('数据核验','Data review')+' 2026.12.13　 /　'+t('生成','Published')+' '+day+'</span><strong></strong></footer>';
+   el.innerHTML='<header><b>'+num(n)+' / 13</b><span>'+esc($('.folio',sections[n-1]).textContent.replace(/\d+\s*\/\s*13/,'').trim())+'</span><i></i> ZHUHAI　·　4.4.2</header><div class="body"><h1>'+esc(heading)+'</h1>'+content+'</div><footer><a href="'+link(n,id)+'">ZHUHAI HIGH-TECH ZONE　'+linkArrow+'</a><span>'+t('数据核验','Data review')+' 2026.12.13　 /　'+t('生成','Published')+' '+day+'</span><strong></strong></footer>';
    for(const im of many('img',el)){im.removeAttribute('loading');im.removeAttribute('srcset')}
    many('.brand-colour, .contact-actions, .contact-qr span, .ctas, .map-controls, .archive-back',el).forEach(x=>x.remove());
    many('button',el).forEach(b=>{const span=document.createElement('div');span.className=b.className;span.append(...b.childNodes);b.replaceWith(span)});

@@ -292,18 +292,35 @@
   const grid=one('.parkgrid');
   facilities.forEach((f,i)=>{
     const card=node('article',{class:'park','data-filters':f.groups});
-    if(i<3||i===4)card.append(node('img',{src:f.photos[0],alt:tr(f.name),loading:'lazy'}));
+    if(i<3||i===4)card.append(node('img',{'data-src':f.photos[0],alt:tr(f.name),loading:'lazy'}));
     else card.append(node('div',{class:'facility-area'},label(f.size)));
     card.append(node('h3',{},label(f.name)),node('button',{'data-park':i,type:'button'},label('查看园区|View park'),uiArrow()),node('div',{class:'parkcopy'},node('p',{},label(f.focus))));
     grid.append(card);
   });
   const browse=node('div',{class:'park-browse'});
   for(const dir of [-1,1]){
-    const arrow=btn(dir===1?'下一组|Next':'上一组|Previous',()=>grid.scrollBy({left:dir*grid.clientWidth*.82,behavior:reduced.matches?'auto':'smooth'}));
+    const arrow=btn(dir===1?'下一组|Next':'上一组|Previous',()=>moveParks(dir));
     if(dir===1)withArrow(arrow,'right');else arrow.prepend(uiArrow('left'),' ');
     browse.append(arrow);
   }
   one('#facility-filters').append(browse);
+  function moveParks(dir){
+    const cards=all('.park:not([hidden])',grid);
+    if(cards.length<2)return;
+    const step=cards[1].offsetLeft-cards[0].offsetLeft;
+    grid.scrollBy({left:dir*step*Math.max(1,Math.floor(grid.clientWidth/step)),behavior:reduced.matches?'auto':'smooth'});
+  }
+  function syncBrowse(){
+    scrollEdges(grid);
+    browse.firstChild.disabled=!grid.classList.contains('more-left');
+    browse.lastChild.disabled=!grid.classList.contains('more-right');
+  }
+  grid.addEventListener('scroll',syncBrowse,{passive:true});
+  grid.addEventListener('keydown',e=>{
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();moveParks(e.key==='ArrowLeft'?-1:1)}
+  });
+  if(window.ResizeObserver)new ResizeObserver(syncBrowse).observe(grid);
+  nearChapter('space').then(()=>loadPhotos(grid));
   const processTypes={office:'研发办公|R&D offices',assembly:'设备装配|Equipment assembly',testing:'中试检测|Pilot testing',volume:'规模制造|Volume production',clean:'洁净工艺对接|Clean-process review'};
   const parkCards=all('#space .park');
   const parkName=i=>parkCards[i].querySelector('h3').textContent.trim();
@@ -363,7 +380,7 @@
     parkCards.forEach((p,i)=>{const f=facilities[i];p.hidden=(mode!=='0'&&!p.dataset.filters.split(' ').includes(mode))||
       (sSelect.value&&!f.sectors.includes(sSelect.value))||(pSelect.value&&!f.process.includes(pSelect.value))});
     browse.hidden=parkCards.filter(p=>!p.hidden).length<2;
-    grid.scrollLeft=0;parkEmpty.hidden=parkCards.some(p=>!p.hidden);compare();
+    grid.scrollLeft=0;syncBrowse();parkEmpty.hidden=parkCards.some(p=>!p.hidden);compare();
   }
   sSelect.onchange=()=>{if(sSelect.value)selectSector(sectorKeys.indexOf(sSelect.value));filter()};pSelect.onchange=filter;
   document.addEventListener('guide:parkfilter',filter);

@@ -11,9 +11,27 @@ function withArrow(el,direction=''){
   return el;
 }
 const main = one('main');
-const release=new URL(document.currentScript.src).searchParams.get('v');
+const offline=window.guideBundle;
+const release=offline?.version||new URL(document.currentScript.src).searchParams.get('v');
+function nearChapter(id){
+  return new Promise(resolve=>{
+    const index=chapters.findIndex(s=>s.id===id);
+    function check(){
+      if(offline||window!==top||current===index||current===index-1){
+        document.removeEventListener('guide:context',check);resolve();
+      }
+    }
+    document.addEventListener('guide:context',check);check();
+  });
+}
+function scrollEdges(el){
+  const left=Math.max(0,el.scrollLeft),end=el.scrollWidth-el.clientWidth;
+  el.classList.toggle('more-left',left>1);
+  el.classList.toggle('more-right',end-left>1);
+}
 const datasets=new Map();
 function guideData(name){
+  if(offline)return Promise.resolve(offline.data[name]);
   if(!datasets.has(name))datasets.set(name,fetch('data/'+name+'.json?v='+release)
     .then(r=>{if(!r.ok)throw Error(name+' '+r.status);return r.json()})
     .catch(err=>{datasets.delete(name);if(!one('.retry-data')){
@@ -62,7 +80,7 @@ function translate(root = document) {
 function setLanguage() {
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   translate();
-  document.title = words('珠海高新区 · 数字招商门户 4.4','Zhuhai High-Tech Zone · Investment Guide 4.4');
+  document.title = words('珠海高新区 · 数字招商门户 4.4.2','Zhuhai High-Tech Zone · Investment Guide 4.4.2');
   one('#lang').textContent = words('English','简体中文');
   updatePresentation();
   mark(current,false);
@@ -84,8 +102,22 @@ const progress = document.createElement('output');
 progress.className='reading-progress';
 one('header').insertBefore(progress,one('.bar'));
 one('#notice').textContent='';
+function loadPhotos(section){
+  if(!section)return;
+  for(const img of all('img[data-src]',section)){
+    if(img.dataset.srcset){img.srcset=img.dataset.srcset;delete img.dataset.srcset}
+    img.src=img.dataset.src;delete img.dataset.src;
+  }
+}
+if(window!==top||offline)loadPhotos(main);
+else{
+  const prime=()=>loadPhotos(chapters[1]);
+  for(const event of ['wheel','touchstart','keydown'])window.addEventListener(event,prime,{once:true,passive:true});
+}
 function mark(i,url=true) {
   current = i;
+  loadPhotos(chapters[i]);
+  if(i>0)loadPhotos(chapters[i+1]);
   dots.forEach((b,j) => {
     const label = chapterName(j);
     b.setAttribute('aria-current',String(i===j));
@@ -103,13 +135,23 @@ function indexFromHash() {
   const found = chapters.findIndex(s => s.id === (id==='contact'?'reach':id));
   return Math.max(0,found);
 }
-let destination=0, travel=0;
+let destination=0, travel=0, anchorFrame=0;
+function alignMobile(target){
+  cancelAnimationFrame(anchorFrame);
+  const align=()=>window.scrollTo(0,Math.round(scrollY+target.getBoundingClientRect().top));
+  align();
+  anchorFrame=requestAnimationFrame(()=>{
+    align();
+    anchorFrame=requestAnimationFrame(()=>{align();anchorFrame=0});
+  });
+}
 function stopAnimation() {
   cancelAnimationFrame(animation);main.style.opacity=''; moving=false;main.classList.remove('moving');
 }
 function navigate(index,options={}) {
   const i=Math.max(0,Math.min(chapters.length-1,index)), target=chapters[i];
   stopAnimation();queued=0;
+  loadPhotos(target);
   if(options.reset) target.scrollTop=0;
   destination=i;
   function arrive(){
@@ -117,7 +159,7 @@ function navigate(index,options={}) {
     if(options.history==='push'&&location.hash!==hash)history.pushState(null,'',hash);
     mark(i,options.history!=='silent');
   }
-  if(!desktopOn){arrive();target.scrollIntoView({behavior:'auto',block:'start'});return}
+  if(!desktopOn){arrive();alignMobile(target);return}
   const start=main.scrollTop, end=target.offsetTop-main.offsetTop;
   if(options.focus!==false){moving=true;target.focus({preventScroll:true});moving=false}
   if(reduced.matches||options.instant||Math.abs(end-start)<1){main.scrollTop=end;arrive();return}
@@ -162,13 +204,14 @@ let lastDelta=0,turnAt=-Infinity,queued=0,queueUntil=0;
 function inPanel(){return !!one('dialog[open]')||document.documentElement.classList.contains('policy-open')}
 function requestTurn(dir,now){
   if(moving){
+    if(dir===travel&&canScroll(chapters[destination],dir)){queued=0;return}
     if(dir===-travel){turnAt=now;navigate(destination+dir);return}
     queued=dir;queueUntil=now+620;return
   }
   turnAt=now;navigate(current+dir);
 }
 document.addEventListener('wheel',e=>{
-  if(!desktopOn||inPanel()||e.defaultPrevented||e.ctrlKey||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+  if(!desktopOn||inPanel()||e.shiftKey||e.defaultPrevented||e.ctrlKey||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
   if(e.target.closest('input,select,textarea,[contenteditable=true],.mapart.zoomed'))return;
   if(e.target.closest('.tabs,.archive-track,.table-scroll,.parkgrid,.px-nav,#shelf')&&Math.abs(e.deltaX)>4)return;
   e.preventDefault();
@@ -206,9 +249,9 @@ document.addEventListener('keydown',e=>{
 });
 let scrollFrame=0;
 window.addEventListener('scroll',()=>{
-  if(desktopOn||inPanel()||scrollFrame)return;
+  if(desktopOn||inPanel()||scrollFrame||anchorFrame)return;
   scrollFrame=requestAnimationFrame(()=>{
-    scrollFrame=0;
+    scrollFrame=0;if(anchorFrame||desktopOn||inPanel())return;
     const i=chapters.reduce((last,s,j)=>s.getBoundingClientRect().top<=innerHeight*.38?j:last,0);
     if(i!==current)mark(i);
   });
@@ -225,7 +268,7 @@ window.addEventListener('resize',()=>{if(desktopOn)navigate(current,{instant:tru
 function selectSector(i,updateURL=true){
   if(i<0||i>=sectorKeys.length)return;
   sector=i;visitState.track=i;
-  if(updateURL){
+  if(updateURL&&!offline){
     const link=new URL(location.href);link.searchParams.set('sector',sectorKeys[i]);link.searchParams.delete('policy');
     history.replaceState(null,'',link);
   }
@@ -245,7 +288,7 @@ function filterParks(i){
 }
 function openSheet(type){
   if(moving)navigate(current,{instant:true,focus:false});
-  if(!dialog.open){lastFocus=document.activeElement;if(dialog.showModal)dialog.showModal();else dialog.setAttribute('open','');document.body.classList.add('modal')}
+  if(!dialog.open)lastFocus=document.activeElement;
   panel.replaceChildren();dialogType=type;
   if(type==='menu'||type==='visit')panel.append(one('#'+type+'view').content.cloneNode(true));
   else if(type==='contact')panel.append(one('.contact-card',one('#reach')).cloneNode(true));
@@ -260,24 +303,40 @@ function openSheet(type){
   }else{
     const wechat=type==='wechat',title=document.createElement('h2'),im=document.createElement('img'),hint=document.createElement('p');
     title.textContent=wechat?words('添加招商联系人','Connect on WeChat'):words('分享投资指南','Share the investment guide');
-    im.src=wechat?'wechat-qr.svg':'assets/guide-qr.svg';im.className='largeqr';im.alt=title.textContent;
+    im.src=!wechat&&offline?offline.qr(shareBase()+'#'+chapters[current].id):wechat?'wechat-qr.svg':'assets/guide-qr.svg';im.className='largeqr';im.alt=title.textContent;
     hint.textContent=words('用微信扫一扫，或长按二维码保存、识别。','Scan in WeChat or press and hold the code to save it.');
     panel.append(title,im,hint);
     if(!wechat){const b=document.createElement('button');b.dataset.copyChapter='';b.textContent=words('复制当前章节链接','Copy chapter link');b.className='outline';panel.append(b)}
   }
-  translate(panel);
+  loadPhotos(panel);translate(panel);
   if(type==='visit' && visitState.park){
     const title=all('.park')[Number(visitState.park.slice(4))].querySelector('h3').textContent.trim();
     const note=document.createElement('p');note.dataset.selectedPark='';note.textContent=words('拟考察园区 · ','Selected facility · ')+title;
     panel.querySelector('h2').after(note);
   }
-  if(type==='visit'){for(const key of ['track','stage','need'])one('#'+key).value=visitState[key];if(visitState.generated)generate()}
-  dialog.scrollTop=0;one('[data-close]').focus({preventScroll:true});
+  if(type==='visit'){document.dispatchEvent(new Event('guide:visit'));for(const key of ['track','stage','need'])one('#'+key).value=visitState[key];if(visitState.generated)generate()}
+  if(!dialog.open){
+    try{dialog.showModal()}catch{dialog.setAttribute('open','');dialog.classList.add('sheet-fallback')}
+    document.body.classList.add('modal');
+  }
+  all('[data-menu]').forEach(b=>b.setAttribute('aria-expanded',String(type==='menu')));
+  dialog.scrollTop=0;one('[data-close]',dialog).focus({preventScroll:true});
 }
 function closeSheet(){if(dialog.close)dialog.close();else dialog.removeAttribute('open');document.body.classList.remove('modal');if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true})}
-dialog.addEventListener('close',()=>document.body.classList.remove('modal'));
+dialog.addEventListener('close',()=>{
+  if(dialog.open)return;
+  dialog.classList.remove('sheet-fallback');
+  document.body.classList.remove('modal');
+  all('[data-menu]').forEach(b=>b.setAttribute('aria-expanded','false'));
+});
 dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeSheet()}});
-function generate(){
+async function generate(){
+  const advice=one('#advice');
+  if(!one('.network')){
+    advice.textContent=words('正在匹配产业资料…','Matching sector information…');
+    try{await window.atlasReady}catch{advice.textContent=words('请重新加载资料','Reload the guide to retry');return}
+    if(!advice.isConnected||!dialog.open)return;
+  }
   for(const key of ['track','stage','need'])visitState[key]=+one('#'+key).value;
   visitState.generated=true;
   const sectorPanel=all('.sector')[visitState.track];
@@ -289,7 +348,13 @@ function generate(){
 }
 function toast(s){clearTimeout(noticeTimer);one('#notice').textContent=s;noticeTimer=setTimeout(()=>one('#notice').textContent='',2300)}
 function shareBase(){
- const u=new URL(location.href);u.hash='';u.searchParams.set('lang',english?'en':'zh');return u.href;
+ const u=new URL(offline?.site||location.href);u.hash='';u.searchParams.delete('export');
+ if(offline){
+   u.searchParams.set('sector',sectorKeys[sector]);
+   const h=one('#heritage');
+   if(h.dataset.topic){u.searchParams.set('heritage',h.dataset.topic);u.searchParams.set('entry',h.dataset.entry)}
+ }
+ u.searchParams.set('lang',english?'en':'zh');return u.href;
 }
 async function copyLink(chapter){
  const url=shareBase()+(chapter?'#'+chapters[current].id:'');
@@ -313,7 +378,7 @@ async function togglePresentation(){
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,a');if(!b)return;
  if(b.matches('a[href^="#"]')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){const index=chapters.findIndex(s=>'#'+s.id===b.hash);if(index<0)return;e.preventDefault();if(dialog.open)closeSheet();if(b.hasAttribute('data-sector-link'))selectSector(+b.dataset.sectorLink);navigate(index,{reset:true,history:'push'});return}
- if(b.id==='lang'){english=!english;history.replaceState(null,'',shareBase()+location.hash);try{localStorage.setItem('zhuhai-language',english?'en':'zh')}catch{}setLanguage();return}
+ if(b.id==='lang'){english=!english;if(!offline)history.replaceState(null,'',shareBase()+location.hash);try{localStorage.setItem('zhuhai-language',english?'en':'zh')}catch{}setLanguage();return}
  if(b.id==='present')togglePresentation();
  else if(b.hasAttribute('data-contact'))openSheet('contact');
  else if(b.hasAttribute('data-menu'))openSheet('menu');

@@ -5,7 +5,24 @@ function showExport(mode='current'){
   const make=(tag,txt)=>{const el=document.createElement(tag);el.textContent=txt||'';box.append(el);return el};
   const close=make('button','×');close.style.cssText='float:right;font-size:28px';close.onclick=()=>box.close();
   close.setAttribute('aria-label',words('关闭','Close'));
-  make('h2',words('导出 PDF','Export PDF'));
+  make('h2',words('导出与分享','Export & share'));
+  const copy=()=>{
+    const b=make('button',words('复制在线链接','Copy online link'));
+    b.className='share-link';b.onclick=()=>copyLink(true);
+  };
+  if(offline){
+    make('p',words('离线版 · 数据更新 ','Offline · Data updated ')+offline.generated);
+    const save=make('button',words('打印当前章节 / 保存为 PDF','Print chapter / Save as PDF'));
+    save.className='share-link';save.onclick=async()=>{
+      box.close();
+      if(current===4)await window.atlasReady;
+      if(current===11)await window.heritageReady;
+      await Promise.all(all('img',chapters[current]).filter(i=>i.offsetWidth).map(i=>{i.loading='eager';return i.decode().catch(()=>{})}));
+      window.print();
+    };
+    make('p',words('企业官网、在线地图和在线链接需要联网。','Company websites, maps and online links require internet access.'));
+    copy();box.showModal();return;
+  }
   function group(key,label,items){
     make('p',label);
     const bar=make('div');bar.className='export-tabs';
@@ -26,6 +43,11 @@ function showExport(mode='current'){
   withArrow(download,'down');withArrow(preview);
   preview.target='_blank';preview.rel='noopener';
   const retry=make('button',words('重新加载','Retry'));
+  const html=make('a',words('下载离线交互网页 HTML','Download offline HTML'));
+  html.download='zhuhai-invest-offline.html';html.hidden=true;
+  const meta=make('small');
+  make('p',words('下载后可在电脑浏览器中离线打开。手机文件预览可能不支持全部交互功能。','Open the downloaded file in a desktop browser. Mobile previews may not support every interaction.'));
+  copy();
   let index,failed=false;
   async function init(){
     failed=false;refresh();
@@ -33,6 +55,10 @@ function showExport(mode='current'){
     refresh();
   }
   function refresh(){
+    if(index?.offline&&index.version===release){
+      html.href='publications/'+html.download+'?v='+index.digest;
+      html.hidden=false;meta.textContent=(index.offline.size/1e6).toFixed(2)+' MB · '+index.generated;
+    }
     const custom=state.mode==='current';
     select.hidden=state.mode!=='sector';retry.hidden=!failed||custom;
     const q=new URLSearchParams(location.search);
@@ -46,7 +72,7 @@ function showExport(mode='current'){
     const name=[state.mode==='sector'?state.industry:'full',state.lang,state.format].join('-')+'.pdf';
     const ready=!custom&&index?.version===release&&index.files[name]&&(!index.validThrough||index.validThrough>=Policy.today());
     download.hidden=!ready;
-    if(ready){download.href='publications/'+name+'?v='+index.generated;download.download=name}
+    if(ready){download.href='publications/'+name+'?v='+index.digest;download.download=name}
     if(custom)status.replaceChildren(words('打开预览，选择打印 ','Open preview, then choose Print '),uiArrow('right'),words(' 存储为 PDF。',' Save as PDF.'));
     else status.textContent=ready?index.generated+' · '+index.files[name].pages+words(' 页',' pages'):failed||index?words('下载版本暂不可用，请使用预览保存。','Use the preview to save this edition.'):words('正在检查画册…','Checking edition…');
   }

@@ -21,7 +21,7 @@
   function select(key,id){
     topic=key;if(id)choices[key]=id;
     const u=new URL(location.href);
-    u.searchParams.set('heritage',key);u.searchParams.set('entry',choices[key]);history.replaceState(null,'',u);
+    u.searchParams.set('heritage',key);u.searchParams.set('entry',choices[key]);if(!offline)history.replaceState(null,'',u);
     render();emit('context');
   }
   function show(item){opened=item;openSheet('heritage')}
@@ -150,5 +150,5 @@
       activate();
     }catch(e){view.replaceChildren(action(words('重新加载人文图鉴','Reload collection'),init));console.warn(e)}
   }
-  init();
+  window.heritageReady=nearChapter('heritage').then(init);
 })();

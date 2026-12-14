@@ -2,22 +2,35 @@
   'use strict';
   const controls = new WeakMap();
   const selector = '.rail,.bar,.mobilebar,.tabs.sectors,.tabs.filters,#heritage-tabs,.cal-tabs,.export-tabs,.px-nav,.policy-level';
-  const resizing = typeof ResizeObserver==='function'?new ResizeObserver(entries=>entries.forEach(({target})=>position(target))):null;
+  const resizing = typeof ResizeObserver==='function'?new ResizeObserver(entries=>entries.forEach(({target})=>position(target.closest('.glass-group')))):null;
   const changes=new MutationObserver(records=>{
     const groups=new Set(records.map(r=>r.target.closest('.glass-group')));
     groups.forEach(group=>{if(group)position(group)});
   });
   let observed=[];
-  function position(group) {
+  function position(group,reveal=true) {
     const state = controls.get(group);
     if (!state || !group.clientWidth) return;
     const target = state.preview || group.querySelector('[aria-current="true"],[aria-pressed="true"]')
       || (group.matches('.mobilebar') && document.querySelector('#home.active') && group.querySelector('a'));
     group.classList.toggle('lit', Boolean(target));
+    if(group.matches('.sectors'))scrollEdges(group);
+    if(state.active!==target){
+      if(state.active&&!group.matches('.sectors'))resizing?.unobserve(state.active);
+      state.active=target;
+      if(target)resizing?.observe(target);
+    }
     if (!target) return;
-    if(group.matches('.tabs')&&!state.preview&&group.scrollWidth>group.clientWidth){
+    const tabs=group.matches('.tabs');
+    const layout=tabs && (state.lang!==document.documentElement.lang||state.width!==group.clientWidth);
+    if(layout){
+      state.lang=document.documentElement.lang;state.width=group.clientWidth;
+      group.classList.add('realign');
+      requestAnimationFrame(()=>group.classList.remove('realign'));
+    }
+    if(reveal&&tabs&&!state.preview&&group.scrollWidth>group.clientWidth){
       const left=target.offsetLeft-group.scrollLeft;
-      if(left<0||left+target.offsetWidth>group.clientWidth)group.scrollTo({left:target.offsetLeft-(group.clientWidth-target.offsetWidth)/2,behavior:reduced.matches?'auto':'smooth'});
+      if(left<12||left+target.offsetWidth>group.clientWidth-12)group.scrollTo({left:target.offsetLeft-(group.clientWidth-target.offsetWidth)/2,behavior:layout||reduced.matches?'auto':'smooth'});
     }
     group.style.setProperty('--sx', target.offsetLeft+'px');
     group.style.setProperty('--sy', target.offsetTop+'px');
@@ -29,6 +42,12 @@
     for (const group of document.querySelectorAll(selector)) {
       if (!controls.has(group)) {
         const state={preview:null};
+        if(group.matches('.sectors')){
+          const edges=()=>scrollEdges(group);
+          group.addEventListener('scrollend',()=>position(group,false));
+          group.addEventListener('scroll',edges,{passive:true});
+          group.addEventListener('transitionend',edges);
+        }
         controls.set(group,state);group.classList.add('glass-group');
         if (group.matches('.bar,.mobilebar')) {
           const preview=e=>{state.preview=e.target.closest('button,a');position(group)};
@@ -41,12 +60,18 @@
         observed.push(group);
         changes.observe(group,{attributes:true,subtree:true,attributeFilter:['aria-current','aria-pressed']});
         resizing?.observe(group);
+        if(group.matches('.sectors'))for(const b of group.children)resizing?.observe(b);
+        controls.get(group).active=null;
       }
       position(group);
     }
   }
-  ['guide:controls','guide:context','guide:language'].forEach(name=>document.addEventListener(name,connect));
-  window.addEventListener('resize',connect);document.fonts.ready.then(connect);connect();
+  let pending;
+  function schedule(){
+    cancelAnimationFrame(pending);pending=requestAnimationFrame(connect);
+  }
+  ['guide:controls','guide:context','guide:language'].forEach(name=>document.addEventListener(name,schedule));
+  window.addEventListener('resize',schedule);document.fonts.ready.then(schedule);connect();
 
   const area=document.querySelector('#portfolio');
   let selected;
@@ -77,7 +102,7 @@
       element('strong','case-outcome',text(c.display)),element('p','',text(c.business)),element('p','',text(c.outcome)),
       element('p','resource-note',text(c.disclosure)));
   });
-  guideData('investments').then(data=>{
+  nearChapter('capital').then(()=>guideData('investments')).then(data=>{
     function render(){
       const grid=element('div','portfolio-grid');
       const groups=[['并购案例','Acquisition'],['上市案例','Listings'],['成长型投资','Early & growth capital']];

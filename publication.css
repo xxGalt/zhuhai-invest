@@ -262,3 +262,48 @@ svg.ui-arrow,#land .mapart small svg.ui-arrow{display:inline-block;position:stat
   .atlas-cross .atlas-link{display:block;padding-block:6px}
   .atlas-cross .atlas-link small{display:block;line-height:1.5;color:#becbd5;margin-top:4px;font-size:12px}
 }
+
+@media screen{
+ #sheet.sheet-fallback{position:fixed;inset:0;z-index:9999;box-shadow:0 0 0 100vmax #050b13ba}
+ #sheet{overscroll-behavior:contain}
+ .bar #lang{padding-inline:13px}
+ .rail button span{right:calc(100% + 12px);pointer-events:none;white-space:nowrap;color:#f4f8ff;background:#111e2deb;transition:opacity .16s,transform .2s,visibility 0s .2s}
+ .rail button:is(:hover,:focus-visible) span{transition-delay:0s}
+ #space .parkgrid,.sectors.glass-group{
+   --edge-left:0px;--edge-right:0px;
+   --fade:linear-gradient(to right,transparent,#000 var(--edge-left),#000 calc(100% - var(--edge-right)),transparent);
+   -webkit-mask-image:var(--fade);mask-image:var(--fade);scrollbar-width:none;overscroll-behavior-x:contain
+ }
+ #space .parkgrid::-webkit-scrollbar,.sectors::-webkit-scrollbar{display:none}
+ #space .parkgrid.more-left,.sectors.glass-group.more-left{--edge-left:16px}
+ #space .parkgrid.more-right,.sectors.glass-group.more-right{--edge-right:16px}
+ .park-browse button:disabled{opacity:.35;cursor:default}
+ .sectors.glass-group button{padding-inline:clamp(10px,1vw,16px)}
+ #pdf-options .share-link{color:#bfe2fa;min-height:44px;text-decoration:underline}
+}
+@media screen and (min-width:1024px) and (max-height:850px){
+ #ecosystem .inner{padding-top:74px;padding-bottom:10px}
+ #ecosystem .folio{margin-bottom:6px}
+ #ecosystem h2{font-size:clamp(36px,5.5vh,46px);margin-bottom:6px}
+ #ecosystem .sectors{margin-bottom:6px}
+ #ecosystem .sector h3{margin:4px 0}
+ #ecosystem .network{margin:8px 0 4px;row-gap:4px}
+ #ecosystem .node-logos{margin:3px 0}
+ #ecosystem .atlas-node b{margin:2px 0}
+ #ecosystem .sector .record{padding:2px 0}
+ #ecosystem .atlas-options{gap:1px 13px}
+ #ecosystem .match-strip{padding-top:3px}
+}
+
+@media screen and (min-width:1024px) and (max-height:760px){
+ #ecosystem .inner{padding-block:69px 5px}
+ #ecosystem h2{margin-bottom:4px}
+ #ecosystem .network{margin:5px 0 2px;row-gap:2px}
+ #ecosystem .network .node{padding-block:4px 1px}
+ #ecosystem .sector .record .atlas-link{min-height:27px}
+}
+
+.sector-map[aria-busy=true]::before{content:"正在加载产业图谱…";display:block;padding:30px 0;color:var(--dim)}
+html:lang(en) .sector-map[aria-busy=true]::before{content:"Loading industry atlas…"}
+.tabs.glass-group.realign::before{transition:none}
+.sectors.glass-group{-webkit-text-size-adjust:100%;text-size-adjust:100%}
