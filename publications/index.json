@@ -1,65 +1,65 @@
 {
-  "digest": "2810d237a0b1e9475b3e4281179cd51e24bb44eecb6d4109feee9b99882aa609",
+  "digest": "d31c8aefee760b9a153bdd3d1b10dffdbc266732040e4661643fa6c2715157f3",
   "version": "4.4.2",
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "verified": "2026-12-13",
   "validThrough": "2026-12-31",
   "files": {
     "full-zh-wide.pdf": {
       "pages": 66,
-      "size": 9189571
+      "size": 9189544
     },
     "full-zh-a4.pdf": {
       "pages": 66,
-      "size": 9038503
+      "size": 9038482
     },
     "full-en-wide.pdf": {
       "pages": 70,
-      "size": 6172272
+      "size": 6172260
     },
     "full-en-a4.pdf": {
       "pages": 70,
-      "size": 6017387
+      "size": 6017358
     },
     "ic-zh-wide.pdf": {
       "pages": 19,
-      "size": 3484703
+      "size": 3484702
     },
     "ic-zh-a4.pdf": {
       "pages": 19,
-      "size": 3506628
+      "size": 3506630
     },
     "ic-en-wide.pdf": {
       "pages": 20,
-      "size": 1962386
+      "size": 1962389
     },
     "ic-en-a4.pdf": {
       "pages": 20,
-      "size": 1983820
+      "size": 1983821
     },
     "optics-zh-wide.pdf": {
       "pages": 16,
-      "size": 2920704
+      "size": 2920677
     },
     "optics-zh-a4.pdf": {
       "pages": 16,
-      "size": 2920221
+      "size": 2920190
     },
     "optics-en-wide.pdf": {
       "pages": 18,
-      "size": 1605439
+      "size": 1605438
     },
     "optics-en-a4.pdf": {
       "pages": 18,
-      "size": 1604749
+      "size": 1604757
     },
     "med-zh-wide.pdf": {
       "pages": 15,
-      "size": 3025264
+      "size": 3025266
     },
     "med-zh-a4.pdf": {
       "pages": 15,
-      "size": 2974870
+      "size": 2974873
     },
     "med-en-wide.pdf": {
       "pages": 17,
@@ -67,39 +67,39 @@
     },
     "med-en-a4.pdf": {
       "pages": 17,
-      "size": 1628914
+      "size": 1628915
     },
     "sw-zh-wide.pdf": {
       "pages": 16,
-      "size": 3179775
+      "size": 3179748
     },
     "sw-zh-a4.pdf": {
       "pages": 16,
-      "size": 3133157
+      "size": 3133127
     },
     "sw-en-wide.pdf": {
       "pages": 17,
-      "size": 1829726
+      "size": 1829729
     },
     "sw-en-a4.pdf": {
       "pages": 17,
-      "size": 1782682
+      "size": 1782683
     },
     "energy-zh-wide.pdf": {
       "pages": 16,
-      "size": 3042892
+      "size": 3042864
     },
     "energy-zh-a4.pdf": {
       "pages": 16,
-      "size": 3009678
+      "size": 3009647
     },
     "energy-en-wide.pdf": {
       "pages": 17,
-      "size": 1694494
+      "size": 1694493
     },
     "energy-en-a4.pdf": {
       "pages": 17,
-      "size": 1660431
+      "size": 1660438
     },
     "ai-zh-wide.pdf": {
       "pages": 17,
@@ -107,36 +107,36 @@
     },
     "ai-zh-a4.pdf": {
       "pages": 17,
-      "size": 3224425
+      "size": 3224426
     },
     "ai-en-wide.pdf": {
       "pages": 19,
-      "size": 1862250
+      "size": 1862254
     },
     "ai-en-a4.pdf": {
       "pages": 19,
-      "size": 1841038
+      "size": 1841041
     },
     "air-zh-wide.pdf": {
       "pages": 16,
-      "size": 3077421
+      "size": 3077393
     },
     "air-zh-a4.pdf": {
       "pages": 16,
-      "size": 3076398
+      "size": 3076370
     },
     "air-en-wide.pdf": {
       "pages": 17,
-      "size": 1611904
+      "size": 1611901
     },
     "air-en-a4.pdf": {
       "pages": 17,
-      "size": 1609594
+      "size": 1609593
     }
   },
   "offline": {
-    "size": 10038769,
-    "generated": "2026-12-14",
+    "size": 10040972,
+    "generated": "2026-12-16",
     "version": "4.4.2"
   }
 }
