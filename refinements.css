@@ -99,3 +99,43 @@
   #portfolio .capital-caption{font-size:clamp(12px,.97vw,16px)}
   #portfolio .lead-case .capital-result{font-size:clamp(33px,3.6vw,61px)}
 }
+
+/* Photographic edges only. The caption stays outside the glass layer. */
+@media screen {
+  #overview .split figure,#industry .split>div:first-child{
+    --side:9%;--sky:17%;--base:13%;isolation:isolate;
+  }
+  #overview .split figure{display:grid;grid-template-columns:minmax(0,1fr)}
+  #overview .split figure img,#overview .split figure::after{grid-area:1/1}
+  #industry .split>div:first-child{position:relative;--sky:23%;--photo-height:clamp(170px,29vh,380px)}
+  #industry .split>div>img{height:var(--photo-height)}
+  #industry .split>div:first-child::after{position:absolute;inset:auto 0 0;height:var(--photo-height)}
+  #overview .split figure img,#industry .split>div>img,#location .bay-report>img{
+    --fade-x:linear-gradient(to right,transparent,#000 var(--side),#000 calc(100% - var(--side)),transparent);
+    --fade-y:linear-gradient(transparent,#000 var(--sky),#000 calc(100% - var(--base)),transparent);
+    -webkit-mask-image:var(--fade-x),var(--fade-y);
+    -webkit-mask-composite:source-in;
+    mask-image:var(--fade-x),var(--fade-y);
+    mask-composite:intersect;
+  }
+  #overview .split figure::after,#industry .split>div:first-child::after{
+    content:"";pointer-events:none;z-index:1;
+    --rim:linear-gradient(to right,transparent,#0009 3%,transparent var(--side),transparent calc(100% - var(--side)),#0009 97%,transparent),
+          linear-gradient(transparent,#000a 5%,transparent var(--sky),transparent calc(100% - var(--base)),#0009 96%,transparent);
+    -webkit-mask-image:var(--rim);mask-image:var(--rim);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  }
+  /* Allow for object-fit:contain at the map's existing 65vh height limit. */
+  #location .bay-report>img{
+    --gutter:max(0px,50% - 65vh * 1024 / 1875);
+    --side:calc(var(--gutter) + 2%);
+    --sky:1.1%;--base:.8%;
+    --fade-x:linear-gradient(to right,transparent var(--gutter),#000 var(--side),#000 calc(100% - var(--side)),transparent calc(100% - var(--gutter)));
+  }
+  @media(max-width:900px){
+    #location .bay-report>img{--gutter:0px}
+    #overview .split figure::after,#industry .split>div:first-child::after{
+      -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+    }
+  }
+}
