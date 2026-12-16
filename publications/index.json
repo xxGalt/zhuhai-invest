@@ -1,5 +1,5 @@
 {
-  "digest": "d31c8aefee760b9a153bdd3d1b10dffdbc266732040e4661643fa6c2715157f3",
+  "digest": "df76430598aad138f57c5be87eb560fa93fc83e5bb50d8447f30db70f1f84158",
   "version": "4.4.2",
   "generated": "2026-12-16",
   "verified": "2026-12-13",
@@ -135,7 +135,7 @@
     }
   },
   "offline": {
-    "size": 10040972,
+    "size": 10042024,
     "generated": "2026-12-16",
     "version": "4.4.2"
   }

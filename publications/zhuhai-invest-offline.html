@@ -402,7 +402,28 @@ h2,.folio,.metric strong,.fundnum,.archive-mark,.comparison{font-variant-numeric
  .deck .coverhead h1{font-size:clamp(74px,min(10.3vw,15vh),180px);margin:2vh 0 1vh;letter-spacing:-.055em}
  html[lang=en].deck .coverhead h1{font-size:min(7.9vw,14vh)}
  .panorama{background:none}
- .panorama:after{display:none}
+ #home .panorama{
+   border-radius:0;
+   --cover-fade:linear-gradient(90deg,transparent,#0003 2%,#000e 5.5%,#000 7% 93%,#000e 94.5%,#0003 98%,transparent),
+                linear-gradient(transparent,#0002 5%,#000c 15%,#000 22% 86%,#000c 91%,#0002 97%,transparent);
+   -webkit-mask-image:var(--cover-fade);-webkit-mask-composite:source-in;
+   mask-image:var(--cover-fade);mask-composite:intersect;
+ }
+ /* Fade a single frosted edge layer to clear before the skyline. */
+ #home .panorama::after{
+   inset:0;background:none;
+   --rim:linear-gradient(90deg,#000,#0006 3%,transparent 7% 93%,#0006 97%,#000),
+         linear-gradient(#000,#0006 10%,transparent 22% 86%,#0006 94%,#000);
+   -webkit-mask-image:var(--rim);mask-image:var(--rim);
+   -webkit-backdrop-filter:blur(var(--frost,24px));backdrop-filter:blur(var(--frost,24px));
+ }
+ #home .coverfoot{border-top:0;padding-top:0}
+ @media(min-width:1024px) and (hover:hover) and (pointer:fine){
+   #home .panorama{margin-inline:calc(-.65 * var(--pad))}
+ }
+ @media(max-width:1023px),(pointer:coarse){
+   #home .panorama{--frost:10px}
+ }
  .panorama img{height:auto;min-height:0;max-height:46vh;object-fit:cover;object-position:center 63%}
  #overview .split figure img{height:auto;aspect-ratio:16/9;max-height:34vh;object-position:50% 51%}
  #overview figcaption{margin-top:7px}
